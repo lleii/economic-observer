@@ -347,7 +347,11 @@ def build_reading(output):
         if len({item["url"] for item in issue["items"]}) != len(issue["items"]):
             raise ValueError("阅读条目不能重复链接")
         for item in issue["items"]:
-            if item["published"] != issue["material"] or item["section"] not in (0, 1, 2):
+            published = iso(item["published"])
+            material = iso(issue["material"])
+            supplement = (item.get("recent_supplement") is True
+                          and material - timedelta(days=6) <= published < material)
+            if (published != material and not supplement) or item["section"] not in (0, 1, 2):
                 raise ValueError("阅读材料日期或来源分组错误")
             if urlsplit(item["url"]).scheme not in ("http", "https"):
                 raise ValueError("阅读原文链接无效")
@@ -369,7 +373,7 @@ def build_reading(output):
     for issue in readings:
         data = [issue] + [x for x in readings if x["date"] != issue["date"]]
         counts = [sum(x["section"] == n for x in issue["items"]) for n in range(3)]
-        notice = f'候选阅读版 · 材料日期 {issue["material"]} · 报刊 {counts[0]} 篇、中央部门 {counts[1]} 篇、机构媒体 {counts[2]} 篇。每板块目标至少{minimum}篇；不足部分保留缺口，不用旧文补数。'
+        notice = f'主要材料日期 {issue["material"]} · 报刊 {counts[0]} 篇、中央部门 {counts[1]} 篇、机构媒体 {counts[2]} 篇。每板块目标至少{minimum}篇；近7天补充材料单独标注，保留真实发布日期。'
         html = template.replace("__ISSUES__", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")).replace("__ARCHIVE__", archive).replace("__NOTICE__", escape(notice)).replace("__DATE__", issue["date"])
         snapshot = output / f'reading-{issue["date"]}.html'
         if not snapshot.exists():

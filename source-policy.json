@@ -3,7 +3,7 @@
   "preferred_independent_sources_per_section": 3,
   "single_source_dominance": "avoid",
   "same_publisher_subchannels_count_as_one": true,
-  "strict_previous_day": true,
+  "strict_previous_day": false,
   "exclude_publishers": [
     "经济观察报",
     "21世纪经济报道",
@@ -13,5 +13,8 @@
     "eeo.com.cn",
     "21jingji.com"
   ],
-  "never_fill_with_old_or_duplicate_articles": true
+  "primary_material_previous_day": true,
+  "recent_supplement_window_days": 7,
+  "require_recent_supplement_label": true,
+  "never_duplicate_articles": true
 }
