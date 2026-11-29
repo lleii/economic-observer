@@ -1,0 +1,17 @@
+{
+  "minimum_articles_per_section": 5,
+  "preferred_independent_sources_per_section": 3,
+  "single_source_dominance": "avoid",
+  "same_publisher_subchannels_count_as_one": true,
+  "strict_previous_day": true,
+  "exclude_publishers": [
+    "经济观察报",
+    "21世纪经济报道",
+    "21财经"
+  ],
+  "exclusion_domains": [
+    "eeo.com.cn",
+    "21jingji.com"
+  ],
+  "never_fill_with_old_or_duplicate_articles": true
+}

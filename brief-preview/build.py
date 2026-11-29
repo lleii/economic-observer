@@ -330,6 +330,9 @@ def main():
 
 
 def build_reading(output):
+    policy_path = ROOT.parent / "source-policy.json"
+    source_policy = json.loads(policy_path.read_text(encoding="utf-8")) if policy_path.exists() else {}
+    minimum = source_policy.get("minimum_articles_per_section", 5)
     folder = ROOT.parent / "reading-editions"
     if not folder.exists():
         return
@@ -341,6 +344,8 @@ def build_reading(output):
             raise ValueError("阅读期号与前一日材料日期不一致")
         if not issue["items"]:
             raise ValueError("不能发布空阅读期刊")
+        if len({item["url"] for item in issue["items"]}) != len(issue["items"]):
+            raise ValueError("阅读条目不能重复链接")
         for item in issue["items"]:
             if item["published"] != issue["material"] or item["section"] not in (0, 1, 2):
                 raise ValueError("阅读材料日期或来源分组错误")
@@ -348,6 +353,11 @@ def build_reading(output):
                 raise ValueError("阅读原文链接无效")
             if "经济观察报" in item["source"]:
                 raise ValueError("已排除该来源")
+            if any(name in item["source"] for name in source_policy.get("exclude_publishers", [])):
+                raise ValueError("阅读条目包含已排除来源")
+            host = urlsplit(item["url"]).hostname or ""
+            if any(host == domain or host.endswith("." + domain) for domain in source_policy.get("exclusion_domains", [])):
+                raise ValueError("阅读条目链接指向已排除来源")
         readings.append(issue)
     if not readings:
         return
@@ -359,7 +369,7 @@ def build_reading(output):
     for issue in readings:
         data = [issue] + [x for x in readings if x["date"] != issue["date"]]
         counts = [sum(x["section"] == n for x in issue["items"]) for n in range(3)]
-        notice = f'候选阅读版 · 材料日期 {issue["material"]} · 报刊 {counts[0]} 篇、中央部门 {counts[1]} 篇、机构媒体 {counts[2]} 篇。未达每类10篇；访问待复核状态随文显示。'
+        notice = f'候选阅读版 · 材料日期 {issue["material"]} · 报刊 {counts[0]} 篇、中央部门 {counts[1]} 篇、机构媒体 {counts[2]} 篇。每板块目标至少{minimum}篇；不足部分保留缺口，不用旧文补数。'
         html = template.replace("__ISSUES__", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")).replace("__ARCHIVE__", archive).replace("__NOTICE__", escape(notice)).replace("__DATE__", issue["date"])
         snapshot = output / f'reading-{issue["date"]}.html'
         if not snapshot.exists():
