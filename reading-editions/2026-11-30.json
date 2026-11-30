@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-30",
+  "material": "2026-11-29",
+  "status": "每日阅读",
+  "items": [
+    {
+      "title": "我国扩大有效投资潜力巨大",
+      "source": "求是",
+      "published": "2026-11-29",
+      "url": "https://www.qstheory.cn/20261129/9d242661553f4f5787f0425549d0384a/c.html",
+      "keywords": [
+        "算力",
+        "数字经济",
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已打开原站核验标题、日期与正文；本期暂不自动生成正文提炼。"
+    },
+    {
+      "title": "看促进亚太共同繁荣的生动故事（潮涌大湾区）",
+      "source": "人民日报",
+      "published": "2026-11-29",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193728.html",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已打开原站核验标题、日期与正文；本期暂不自动生成正文提炼。"
+    },
+    {
+      "title": "湾区立潮头 亚太共扬帆（观沧海）",
+      "source": "人民日报",
+      "published": "2026-11-29",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193729.html",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已打开原站核验标题、日期与正文；本期暂不自动生成正文提炼。"
+    },
+    {
+      "title": "总额平稳增长 需求向新升级",
+      "source": "光明日报",
+      "published": "2026-11-29",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202611/29/content_31574.html",
+      "keywords": [
+        "数字化转型",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已打开原站核验标题、日期与正文；本期暂不自动生成正文提炼。"
+    },
+    {
+      "title": "“合作是深圳的力量之源”",
+      "source": "人民日报",
+      "published": "2026-11-29",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202611/29/content_30193703.html",
+      "keywords": [
+        "供应链",
+        "算力",
+        "数字经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已打开原站核验标题、日期与正文；本期暂不自动生成正文提炼。"
+    },
+    {
+      "title": "太空数据中心在轨技术试验平台上线",
+      "source": "第一财经（据北京发布）",
+      "url": "https://www.yicai.com/news/103458660.html",
+      "published": "2026-11-28",
+      "section": 2,
+      "type": "技术进展报道",
+      "keywords": [
+        "算力基础设施",
+        "技术验证"
+      ],
+      "takeaway": "报道介绍辰光一号01星完成既定测试后转入在轨试验服务阶段；平台上线属于技术验证进展，不等于太空数据中心已商业化运营。",
+      "verification": "原文2026-11-28 18:56:33；事件发生时间为11月27日，与报道日期分别记录",
+      "recent_supplement": true
+    },
+    {
+      "title": "徐小庆｜AI泡沫：裂缝已现，崩塌未至",
+      "source": "财新网",
+      "url": "https://weekly.caixin.com/2026-11-28/102509509.html",
+      "published": "2026-11-28",
+      "section": 2,
+      "type": "专家评论",
+      "keywords": [
+        "AI投资",
+        "企业盈利"
+      ],
+      "takeaway": "徐小庆认为，应区分AI上中游的盈利增长与下游企业效率改善，不能仅凭当前估值判断AI投资是否存在泡沫。",
+      "verification": "原站日期及可读正文核对；财新期刊标注11月30日出版，网络提前刊发日期为11月28日",
+      "recent_supplement": true
+    },
+    {
+      "title": "专栏｜数据中心减速带来曙光",
+      "source": "财新网",
+      "url": "https://weekly.caixin.com/2026-11-28/102509513.html",
+      "published": "2026-11-28",
+      "section": 2,
+      "type": "专家评论",
+      "keywords": [
+        "数据中心",
+        "AI治理"
+      ],
+      "takeaway": "拉古拉姆·拉詹认为，数据中心建设放缓可能为社会和监管适应AI争取时间，并指出主流企业应用能力仍有局限；这是作者判断。",
+      "verification": "原站日期及可读正文核对；财新期刊标注11月30日出版，网络提前刊发日期为11月28日",
+      "recent_supplement": true
+    },
+    {
+      "title": "我国加快构建汽车行业智能制造标准体系",
+      "source": "第一财经（据央视新闻）",
+      "url": "https://www.yicai.com/brief/103458520.html",
+      "published": "2026-11-28",
+      "section": 2,
+      "type": "媒体报道",
+      "keywords": [
+        "智能制造",
+        "行业标准"
+      ],
+      "takeaway": "报道介绍汽车智能制造标准体系建设指南征求意见稿，涉及高质量数据、工业大模型及供应链协同；征求意见稿尚非最终标准。",
+      "verification": "原站日期及可读正文核对；财新期刊标注11月30日出版，网络提前刊发日期为11月28日",
+      "recent_supplement": true
+    },
+    {
+      "title": "亚太数智赋能创新发展合作平台启动建设",
+      "source": "第一财经（据央视新闻）",
+      "url": "https://www.yicai.com/brief/103458563.html",
+      "published": "2026-11-28",
+      "section": 2,
+      "type": "媒体报道",
+      "keywords": [
+        "数字经济",
+        "跨境合作"
+      ],
+      "takeaway": "报道介绍亚太数智合作平台启动建设，拟围绕数据设施、数据利用与产业转型开展合作，后续项目成效仍待观察。",
+      "verification": "原站日期及可读正文核对；财新期刊标注11月30日出版，网络提前刊发日期为11月28日",
+      "recent_supplement": true
+    },
+    {
+      "title": "国家数据局组织实施数字经济发展“十五五”行动计划",
+      "source": "国家数据局",
+      "published": "2026-11-24",
+      "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1124/20261124203714873213896_mobile.html",
+      "keywords": [
+        "数字经济",
+        "数据制度",
+        "企业转型"
+      ],
+      "takeaway": "行动计划将数据流通规则、价格形成和收益分配机制，与算力基础设施、产业链数智化转型同步部署，并提出到2030年的数字经济发展目标。",
+      "type": "部门发布",
+      "verification": "原文日期2026.11.24；正文第3段列明五方面任务，2030年指标为目标。",
+      "section": 1,
+      "recent_supplement": true
+    },
+    {
+      "title": "《分布式数字身份互通互认应用规定》答记者问",
+      "source": "国家网信办",
+      "published": "2026-11-27",
+      "url": "https://www.cac.gov.cn/2026-11/27/c_1797537998706695.htm",
+      "keywords": [
+        "数字身份",
+        "数据流通",
+        "制度建设"
+      ],
+      "takeaway": "解读提出推动金融、税务、交通、海关等领域身份互认，并规范凭证签发、授权使用及各方责任，为跨平台数据可信流通提供制度支撑。",
+      "type": "部门解读",
+      "verification": "原文2026年11月27日19:00；问2、问4说明各方责任、身份互认和数据授权使用。",
+      "section": 1,
+      "recent_supplement": true
+    },
+    {
+      "title": "《新一代通信网建设实施方案》解读",
+      "source": "工业和信息化部",
+      "published": "2026-11-26",
+      "url": "https://www.miit.gov.cn/jgsj/txs/gzdt/art/2026/art_24332ac106be4f28ac589c05439dcbe1.html",
+      "keywords": [
+        "通信网络",
+        "人工智能",
+        "算网协同"
+      ],
+      "takeaway": "方案要求通信网络更好承载人工智能应用，推进算网协同和工业网络建设，并统筹建设与应用、硬件投资与制度环境，支撑产业数字化发展。",
+      "type": "部门解读",
+      "verification": "原文发布时间2026-11-26 08:00；总体要求及重点任务明确AI承载、算网协同和工业网络。",
+      "section": 1,
+      "recent_supplement": true
+    },
+    {
+      "title": "我国将牵头制定全球首个油气生产物联网国际标准",
+      "source": "市场监管总局",
+      "published": "2026-11-25",
+      "url": "https://www.samr.gov.cn/xw/sj/art/2026/art_c06c3160720649f9a799d22fbb184ed0.html",
+      "keywords": [
+        "工业物联网",
+        "国际标准",
+        "能源数字化"
+      ],
+      "takeaway": "我国提出的油气生产物联网国际标准提案获批立项，拟回应设备兼容、数据互通和跨系统协同难题；立项尚不等于标准已发布或应用成效已实现。",
+      "type": "部门发布",
+      "verification": "原文2026-11-25 15:30；首段为成功立项，第三段列明现有标准不一与兼容协同问题。",
+      "section": 1,
+      "recent_supplement": true
+    },
+    {
+      "title": "商务部新闻发言人就欧盟宣布对混动汽车采取临时保障措施答记者问",
+      "source": "商务部",
+      "published": "2026-11-24",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_67a40650300a4ef396543f5964c7748b.html",
+      "keywords": [
+        "汽车产业",
+        "国际经贸",
+        "贸易规则"
+      ],
+      "takeaway": "针对欧盟拟对混动汽车采取临时保障措施，商务部要求遵守既有磋商共识与世贸规则，并强调稳定、可预期的贸易环境对汽车产业合作的重要性。",
+      "type": "部门回应",
+      "verification": "原文2026-11-24 16:27；欧方拟于12月1日采取措施，不写为已实施。",
+      "section": 1,
+      "recent_supplement": true
+    }
+  ]
+}
