@@ -1,5 +1,798 @@
 [
   {
+    "title": "重庆江津：建强物流枢纽 建好开放枢纽之城",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193748.html",
+    "tags": [
+      "产业经济",
+      "产业集群"
+    ],
+    "type": "新闻动态",
+    "summary": "江津区坚持通道经济与产业集群深度融合，锚定合金材料、汽车摩托车整车及零部件两大主导产业，同步培育三大特色产业。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "遥远的设想一步步成现实",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31622.html",
+    "tags": [
+      "企业创新",
+      "科技创新"
+    ],
+    "type": "新闻动态",
+    "summary": "从香港上车后可直接到河套深港科技创新合作区深圳园区，不必反复换乘，也不用在大雨中重新找车。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "超5亿人爱上户外运动（体育大看台·户外运动新观察）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193750.html",
+    "tags": [
+      "产业经济",
+      "人工智能",
+      "企业创新"
+    ],
+    "type": "新闻动态",
+    "summary": "2026年中国户外运动产业大会发布的《中国户外运动产业发展报告（2025—2026）》（以下简称《报告》）显示，截至“十四五”末，我国户外运动参与人数超过5亿。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "读懂奋斗与新生（工业旅游）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193762.html",
+    "tags": [
+      "智能技术",
+      "企业创新",
+      "人工智能",
+      "新质生产力"
+    ],
+    "type": "新闻动态",
+    "summary": "从新中国第一辆解放汽车驶下总装线，到飞行汽车逐梦蓝天、智能机器人赋能产线、AI智能体投入企业运营，中国一汽始终坚守“产业报国、工业强国”的初心使命。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "认清人机协作的非对称结构：走出人工智能焦虑的认识误区",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31666.html",
+    "tags": [
+      "人工智能",
+      "智能技术"
+    ],
+    "type": "观点评论",
+    "summary": "一位既具备扎实专业判断力、又理解技术机制的研究者，借助人工智能可以完成过去需要数人合作才能完成的工作；而那些对技术敬而远之的人，将在效率和视野上被迅速拉开差距。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "网络攻击接连发生，法国加码安全防护",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31647.html",
+    "tags": [
+      "人工智能",
+      "数字化转型",
+      "产业经济",
+      "数字技术"
+    ],
+    "type": "新闻动态",
+    "summary": "法国政府希望通过相关投入提高本国网络安全技术的自主研发能力，推动网络安全产业发展，进一步强化数字主权。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "知己、知位与知合",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193809.html",
+    "tags": [
+      "新质生产力",
+      "供应链",
+      "算力",
+      "企业创新"
+    ],
+    "type": "观点评论",
+    "summary": "当地选择发展算力产业，不是因为别人都在搞，而是因为国家需要低时延节点的机遇到来时，当地恰好接得住。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "用高水平法治护航新质生产力发展（有的放矢）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193826.html",
+    "tags": [
+      "新质生产力",
+      "企业创新",
+      "数据要素",
+      "人工智能"
+    ],
+    "type": "观点评论",
+    "summary": "扎实推动高质量发展，因地制宜发展新质生产力，必须更好发挥法治固根本、稳预期、利长远的保障作用，用高水平法治护航新质生产力加快发展。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "杭州余杭 畅通转化链条，让科技成果加速走向生产线",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193754.html",
+    "tags": [
+      "企业创新",
+      "人工智能",
+      "算力"
+    ],
+    "type": "新闻动态",
+    "summary": "锚定“打造全球创新策源地”目标，余杭区正依托高能级科创资源，加快贯通成果转化链条，推动科技成果加速从实验室走向生产线。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "服务业需要什么样的金融创新（财经观）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193766.html",
+    "tags": [
+      "供应链",
+      "数字化转型",
+      "数字技术"
+    ],
+    "type": "新闻动态",
+    "summary": "金融机构应加快数字化转型，推出“小快轻准”的线上化、智能化金融产品，提升服务效率、降低服务成本。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "智能赛场点亮科创梦想",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31653.html",
+    "tags": [
+      "人工智能",
+      "智能技术"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "文化如何更好走出去？",
+    "published": "2026-11-30",
+    "source": "求是",
+    "byline": "求是网",
+    "url": "https://www.qstheory.cn/20261130/d8d715c4d9fa4fadaa2089b13f2f3352/c.html",
+    "tags": [
+      "数据治理",
+      "企业创新",
+      "供应链"
+    ],
+    "type": "观点评论",
+    "summary": "一方面，世界各国特别是欧美加快了数字内容领域的立法进程，围绕数据安全、未成年人保护、内容审核、算法监管、数字税收等出台了一系列严格监管政策。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "持续优化营商环境 激发市场发展活力",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31631.html",
+    "tags": [
+      "数字经济",
+      "人工智能",
+      "产业经济",
+      "数字技术"
+    ],
+    "type": "新闻动态",
+    "summary": "聚焦数字贸易、绿色低碳、知识产权等前沿领域补齐规制短板，在政府采购、招标投标、标准制定中给予内外资一视同仁的入场券。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "投资中国 共赢未来",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31630.html",
+    "tags": [
+      "产业经济",
+      "企业创新",
+      "新质生产力",
+      "人工智能"
+    ],
+    "type": "新闻动态",
+    "summary": "广大外资企业积极把握我国产业升级和新质生产力的发展机遇，深度融入中国产业链、创新链，持续深耕中国、加码中国。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "我国核电领域首个自主可控三维工厂设计软件发布",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31626.html",
+    "tags": [
+      "供应链",
+      "产业链"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "弦歌不辍 薪火相传",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31635.html",
+    "tags": [
+      "产业经济",
+      "产业集群"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "山东师范大学齐鲁文化研究院：党建领航“有组织科研” 学术筑基育时代新人",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31613.html",
+    "tags": [
+      "企业创新",
+      "成果转化"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "守悠悠文脉 绘传承新篇",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31606.html",
+    "tags": [
+      "供应链",
+      "产业链"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "大力弘扬“两弹一星”精神 奋进科技强国新征程",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193740.html",
+    "tags": [
+      "人工智能",
+      "企业创新"
+    ],
+    "type": "新闻动态",
+    "summary": "坚持国家利益和人民利益至上，是中国工程科技根本的价值，科技发展为了人民、科技创新依靠人民、创新成果由人民共享。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "因地制宜，写好科技金融文章（财经深一度）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193767.html",
+    "tags": [
+      "企业创新",
+      "人工智能",
+      "算力",
+      "数据要素"
+    ],
+    "type": "新闻动态",
+    "summary": "目前，该行正把经验复制到多个境外人工智能数据中心融资项目，向算力租赁、算力供应链金融延伸。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "四川大学：育英才扎根西部沃土",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31624.html",
+    "tags": [
+      "产业经济",
+      "产业发展"
+    ],
+    "type": "新闻动态",
+    "summary": "学校立足磷肥自给自足、生猪蛋鸡疫病防控、农作物增产等产业发展需求和西部特殊生态难题，发挥特色优势，提供技术支撑，把论文写在巴蜀的田野山河之间。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "同心同行 湾区向新",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31620.html",
+    "tags": [
+      "企业创新",
+      "产业经济",
+      "人工智能",
+      "数字化转型"
+    ],
+    "type": "新闻动态",
+    "summary": "就拿粤港澳大湾区国家技术创新中心国际总部来说，从2024年8月成立，到今年6月底，已有数十家初创公司入驻，提出申请的科研团队有近百家。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "古典文学学术写作的难度重置",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31665.html",
+    "tags": [
+      "人工智能",
+      "智能技术"
+    ],
+    "type": "观点评论",
+    "summary": "复旦大学《2026人文社会科学智能发展蓝皮书》提出，要建构人机协同的新型学术生态，即人文社会科学与人工智能的“双向赋能，融合共生”。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "发挥先行先试优势 走出发展新路子",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31621.html",
+    "tags": [
+      "企业创新",
+      "产业经济",
+      "数字化转型",
+      "人工智能"
+    ],
+    "type": "新闻动态",
+    "summary": "当前，人工智能、量子信息、生物制造和聚变能技术系统性突破正在加速新一轮科技革命和产业革命进程，科技创新与产业创新融合发展成为重塑国际竞争格局的关键。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "去山野里寻找热爱（编辑手记）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193751.html",
+    "tags": [
+      "产业经济",
+      "产业发展"
+    ],
+    "type": "新闻动态",
+    "summary": "2023年举办首届中国户外运动产业大会并发布产业发展报告，一年又一年，不断更新的数据指向一个直观的现实：户外运动已不再小众，成了更多人的日常。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "十堰二汽留住“奋斗的记忆”",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193764.html",
+    "tags": [
+      "智能技术",
+      "数字化转型"
+    ],
+    "type": "新闻动态",
+    "summary": "宽敞洁净的整车装焊车间里，227台机器人有序运作，流水线上高效完成车身的自动焊接。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "公告（14-15版中缝）",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31662.html",
+    "tags": [
+      "产业经济",
+      "产业发展"
+    ],
+    "type": "新闻动态",
+    "summary": "本院受理的原告贵阳景浩恒达产业发展有限公司与被告陈良平、姚道粉、杨帆、邹安齐土地租赁合同纠纷一案，已审理终结。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "全方位夯实国家粮食安全根基（习近平经济思想实践调查报告）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193814.html",
+    "tags": [
+      "企业创新",
+      "新质生产力",
+      "供应链"
+    ],
+    "type": "新闻动态",
+    "summary": "这些重要论述深刻阐明了农业科技创新对于粮食稳产增产的重要意义，深刻揭示了必须加快解决我国农业领域面临的“卡脖子”问题，牢牢掌握粮食生产的主动权。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "以开放、创新、合作书写亚太共同体建设新篇章（高质量发展故事汇·第25期）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193827.html",
+    "tags": [
+      "供应链",
+      "人工智能",
+      "数字经济",
+      "产业经济"
+    ],
+    "type": "新闻动态",
+    "summary": "在工商界，中国贸促会与各方共同发起“亚太供应链合作平台”等联合倡议，推动更多经营主体接入区域合作网络。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "以习近平法治思想为指导推动法治理论创新（加快构建中国哲学社会科学自主知识体系）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193825.html",
+    "tags": [
+      "数字经济",
+      "人工智能"
+    ],
+    "type": "观点评论",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "以中华共生智慧推进全球伦理共识",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31642.html",
+    "tags": [
+      "人工智能",
+      "人工智能治理",
+      "数据治理",
+      "供应链"
+    ],
+    "type": "观点评论",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "从实验室到产业化，量子计算离我们还有多远（国际科技前沿）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193756.html",
+    "tags": [
+      "供应链",
+      "算力",
+      "企业创新",
+      "人工智能"
+    ],
+    "type": "新闻动态",
+    "summary": "强化企业创新主体作用、完善产业链协作，推动量子计算从“能用”走向“好用”，已成为全球共识。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "从三张表看开放新图景（活力中国调研行）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193783.html",
+    "tags": [
+      "供应链",
+      "人工智能",
+      "数据治理",
+      "产业经济"
+    ],
+    "type": "新闻动态",
+    "summary": "近年来，友谊关口岸搭建起高效快捷通关模式，融合人工智能、生物识别、数据交互等技术，实现证件读取、指纹采集、人脸识别和后台智能比对。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "从三张表看开放新图景（活力中国调研行）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193802.html",
+    "tags": [
+      "供应链",
+      "人工智能",
+      "数据治理",
+      "产业经济"
+    ],
+    "type": "新闻动态",
+    "summary": "近年来，友谊关口岸搭建起高效快捷通关模式，融合人工智能、生物识别、数据交互等技术，实现证件读取、指纹采集、人脸识别和后台智能比对。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "人工智能辅助写作的文献风险及应对策略",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31664.html",
+    "tags": [
+      "人工智能",
+      "数据要素"
+    ],
+    "type": "观点评论",
+    "summary": "近年来，古籍数字化让中国古典文学研究进入了前所未有的材料极大扩充时代，人工智能（AI）技术又让我们拥有了整合大量异质材料的超经验能力。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "人工智能是否会弱化文学研究者的主体性",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31663.html",
+    "tags": [
+      "人工智能",
+      "大模型"
+    ],
+    "type": "观点评论",
+    "summary": "近数十年来，搭乘技术飞速发展的快车，研究者们经历了纸质媒体、单机检索、网络媒介、人工智能（AI）等不同时代。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "为何推销电话总能“精准”打来？（百姓关注）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193820.html",
+    "tags": [
+      "数据要素",
+      "人工智能"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "中国记协举办第200期新闻茶座 聚焦亚太共同体建设",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31648.html",
+    "tags": [
+      "数字经济",
+      "供应链"
+    ],
+    "type": "新闻动态",
+    "summary": "APEC在推动亚太地区贸易投资自由化便利化、区域规则协调、全方位互联互通、数字经济合作、供应链韧性建设等方面发挥了重要作用，助力区域价值链升级。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "中国科技伦理学会在上海成立",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193742.html",
+    "tags": [
+      "人工智能",
+      "企业创新",
+      "智能技术"
+    ],
+    "type": "新闻动态",
+    "summary": "统筹科技创新与伦理风险防范，推动科技发展更好地服务人的尊严、权利与福祉，已成为科技强国建设必须回答的课题。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "中国微短剧，为何能“实名”火到海外",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31644.html",
+    "tags": [
+      "人工智能",
+      "产业经济",
+      "供应链"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "中国农业银行上海市分行 以高质量党建引领金融服务新发展",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193816.html",
+    "tags": [
+      "人工智能",
+      "大模型"
+    ],
+    "type": "新闻动态",
+    "summary": "截至2026年10月末，农行上海市分行已为超百家人工智能优质科技企业提供授信支持。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "中国共产党如何引领中国创造发展奇迹（国际论坛·读懂中国·读懂中国式现代化）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193801.html",
+    "tags": [
+      "新质生产力",
+      "企业创新"
+    ],
+    "type": "新闻动态",
+    "summary": "从推动高质量发展，到发展新质生产力、强化科技创新，一系列政策部署表明，中国正在根据发展阶段和现实条件的变化，积极培育新的增长动能、拓展新的发展空间。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "【光明时评】把全谷物请回餐桌",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31616.html",
+    "tags": [
+      "产业经济",
+      "产业发展"
+    ],
+    "type": "观点评论",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "《国际科技创新中心指数2026》发布",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193741.html",
+    "tags": [
+      "企业创新",
+      "产业经济"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "“想要一个深圳”背后的创新之道（人民时评）",
+    "published": "2026-11-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193807.html",
+    "tags": [
+      "智能技术",
+      "企业创新",
+      "新质生产力",
+      "供应链"
+    ],
+    "type": "观点评论",
+    "summary": "由原始创新驱动，以应用场景牵引，凭产业协同加速，充分发挥这些优势，进一步打通新质生产力发展的堵点卡点，中国科技创新的未来值得世人期待。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "“5G+工业互联网”项目批量落地",
+    "published": "2026-11-30",
+    "source": "经济日报",
+    "byline": "经济日报",
+    "url": "http://www.ce.cn/cysc/newmain/yc/jsxw/202611/t20261130_3312630.shtml",
+    "tags": [
+      "数字化转型",
+      "人工智能",
+      "产业经济",
+      "数字经济"
+    ],
+    "type": "新闻动态",
+    "summary": "此外，各城市常态化开展工业互联网一体化进园区“百城千园行”活动，推动优质服务商及产品资源信息跨区域共享。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "“5G+工业互联网”助“智造”显身手",
+    "published": "2026-11-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31632.html",
+    "tags": [
+      "数字化转型",
+      "人工智能",
+      "产业经济",
+      "数字经济"
+    ],
+    "type": "新闻动态",
+    "summary": "专家认为，“5G+工业互联网”发展正向规模化推广、体系化落地、价值化深耕迈进，展现出良好的发展前景和广阔的市场空间。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "让游客畅享“黔途”",
     "published": "2026-11-29",
     "source": "光明日报",
