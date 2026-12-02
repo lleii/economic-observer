@@ -504,6 +504,10 @@ def build_reading(output, legacy=None):
         notice = f'主要材料日期 {issue["material"]} · {overview}每板块目标至少{minimum}篇。近7天补充材料单独标注，保留真实发布日期。'
         if issue.get("status") == "历史简报":
             notice = f'{overview}原刊保留当期综合观察和精选。'
+        if issue.get("status") == "自动阅读":
+            notice += ' 本期由定时采集生成，所列材料已读取来源正文；正文摘句不代表人工编辑或 AI 研判。'
+            if not any(not item.get('recent_supplement') for item in issue['items']):
+                notice += ' 前一日暂无可发布的已核验新增材料，本期列示近期补充。'
         if issue.get("status") == "历史补录":
             missing = "、".join(f"{label} {minimum - count} 篇" for label, count in
                               zip(("报刊", "中央部门", "机构媒体"), counts) if count < minimum)

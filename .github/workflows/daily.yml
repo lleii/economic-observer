@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       collect:
-        description: 同时运行候选采集
+        description: 采集并生成今日阅读后发布
         type: boolean
         default: false
   schedule:
@@ -22,15 +22,28 @@ on:
       - 'brief-preview/theme.css'
       - 'data/govcn-policy-index.json'
       - 'data/miit-policy-additions.json'
+      - 'publish_reading.py'
+      - 'tests/**'
+      - 'main.py'
+      - 'govcn_policy.py'
+      - 'miit_policy.py'
+      - 'sources.yaml'
+      - 'source-policy.json'
       - '.github/workflows/daily.yml'
 
 permissions: {}
+
+concurrency:
+  group: economic-observer-publishing-${{ github.ref }}
+  cancel-in-progress: false
 
 jobs:
   collect:
     if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.collect == true)
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 40
+    outputs:
+      commit: ${{ steps.save.outputs.commit }}
     concurrency:
       group: economic-observer-collector
     permissions:
@@ -44,32 +57,57 @@ jobs:
           python-version: '3.12'
           cache: pip
       - run: pip install -r requirements.txt
+      - name: 检查自动发布规则
+        run: python -m unittest discover -s tests -v
       - name: 更新待审候选材料
         run: python main.py --candidate-pool --days 30
-      - name: 保存候选池与采集状态
+      - name: 生成今日阅读
+        run: |
+          ISSUE_DATE=$(python -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('Asia/Shanghai')).date())")
+          echo "ISSUE_DATE=$ISSUE_DATE" >> "$GITHUB_ENV"
+          python publish_reading.py --date "$ISSUE_DATE"
+      - name: 验证构建并保存新的原刊快照
+        run: |
+          mkdir -p preview-output
+          cp site-archive/*.html preview-output/
+          python brief-preview/build.py --issues editions --output preview-output
+          python publish_reading.py --date "$ISSUE_DATE" --save-snapshot-from preview-output
+      - name: 保存期刊、候选池与采集状态
+        id: save
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/candidates.json data/candidate_run.json
+          git add data/publication_run.json reading-editions/ site-archive/
           if [ -f data/govcn-policy-index.json ]; then git add data/govcn-policy-index.json; fi
           if ! git diff --cached --quiet; then
-            git commit -m "Update economic observatory candidates"
+            git commit -m "Publish daily reading and update policy candidates"
             git pull --rebase
             git push
           fi
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   build:
-    if: github.ref_name == github.event.repository.default_branch && github.event_name != 'schedule'
+    needs: collect
+    if: >-
+      always() && !cancelled() &&
+      github.ref_name == github.event.repository.default_branch &&
+      (needs.collect.result == 'success' || needs.collect.result == 'skipped')
     runs-on: ubuntu-latest
     permissions:
       contents: read
       pages: read
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ needs.collect.outputs.commit || github.sha }}
       - uses: actions/configure-pages@v5
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: 构建已审核日报及历史归档
+      - run: pip install -r requirements.txt
+      - name: 检查自动发布规则
+        run: python -m unittest discover -s tests -v
+      - name: 构建阅读期刊及历史归档
         run: |
           mkdir -p public
           cp site-archive/*.html public/

@@ -13,9 +13,10 @@
 - 正式政策文件在已配置的官网政策栏目中按标题里的成对 `《》` 收录。主题标签用于展示。国家发展改革委从「发展改革委令」翻页，并采集入选委令下挂的相关解读。解读使用各自的官网发布日期。
 - 本地执行采集时会刷新 `.crawler-progress.json`。运行 `python crawler_monitor.py`，可以在浏览器查看用时、来源、当前网页和进度。监控与爬虫可以通过 `--progress-file` 共享同一路径。
 
-- GitHub Actions 按 UTC 23:00（北京时间次日 07:00）调度采集。候选材料及运行情况写入 `data/candidates.json` 与 `data/candidate_run.json`。
+- GitHub Actions 按 UTC 23:00（北京时间次日 07:00）启动「采集 → 生成当日阅读 → 保存原刊 → 构建 → 部署」。定时队列和采集耗时可能使网页晚于 07:00 上线。候选材料及运行情况写入 `data/candidates.json` 与 `data/candidate_run.json`。
 - 自 2026-11-22 起，每日07:00期号使用前一天新文章：例如11月22日期号收录11月21日材料。新期设置 `previous_day_only: true`，构建时拒绝其他日期文章；日报日期与原文日期分别显示。
-- 完整日报的自动编辑发布由本地 Codex 每日任务执行，依赖本机任务运行环境与 GitHub 授权；GitHub Actions 的定时采集本身不会生成 AI 研判。发布成功以线上首页和当期独立页面为准。
+- 日常阅读版已由 GitHub Actions 在云端生成和发布，不依赖本机开机或本地 Codex 定时任务。`publish_reading.py` 沿用 `source-policy.json`，只发布已读取来源正文、日期与来源符合规则的条目；前一日材料优先，数量不足时按原规则补充近 7 天材料并标注真实日期。没有正文摘句的条目保留「暂未提取」。本流程不生成 AI 研判，也不把自动采集标为人工编辑审阅。
+- `data/publication_run.json` 记录期号、材料日期、文章数与补充条目数。失败或陈旧的采集结果不能创建新一期；同日期刊及原刊快照在重跑时保留。手动编辑仍可沿用原有期刊 JSON 与网页模板。
 - 编辑审阅最近 7–30 天材料，必要时引用更早的正式文件。依次判断主题相关性、政策和经济研究价值、信息增量与研究启发。重大正式政策走独立候选通道；80 分用于编辑参考。
 - 首页精读优先选正文有明确判断的理论文章及国家政策。正式文件、专家观点、报道与综合判断分别标示。地方材料只在有研究价值且有明确边界时用于精选或佐证。
 - 要核对原文、作者、发布日期、证据与结论。候选池由规则筛出，定时任务当前无需 AI API。完整日报由编辑审阅后发布，首页一直显示最新一期。
@@ -24,4 +25,4 @@
 
 - 历史日历和期号选择使用统一阅读布局。各期的原刊快照通过「查看原刊」入口保留。
 
-运行 `python brief-preview/build.py --issues editions --output public`，打开 `public/index.html`。Pages 工作流部署已审阅的日报与不可覆盖的日期快照。历史采集数据保存在 `data/items.json`。具体步骤见 [部署指南](DEPLOY_GUIDE.md)。
+运行 `python brief-preview/build.py --issues editions --output public`，打开 `public/index.html`。Pages 工作流部署阅读期刊与不可覆盖的日期快照。历史采集数据保存在 `data/items.json`。具体步骤见 [部署指南](DEPLOY_GUIDE.md)。
