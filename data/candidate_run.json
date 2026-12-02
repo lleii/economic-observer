@@ -1,39 +1,43 @@
 {
-  "updated": "2026-12-02T23:45:15.763430+08:00",
-  "total": 794,
+  "updated": "2026-12-03T01:57:26.466822+08:00",
+  "total": 800,
   "sources": [
     {
       "source": "人民日报",
-      "lists": 3,
-      "links": 259,
+      "lists": 2,
+      "links": 174,
       "checked": 75,
       "dated": 75,
-      "body": 69,
-      "accepted": 19,
+      "body": 64,
+      "accepted": 9,
       "other_origin": 0,
-      "warnings": []
+      "warnings": [
+        "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/03/node_01.html"
+      ]
     },
     {
       "source": "经济日报",
       "lists": 2,
       "links": 71,
-      "checked": 70,
-      "dated": 26,
-      "body": 26,
-      "accepted": 10,
+      "checked": 65,
+      "dated": 21,
+      "body": 21,
+      "accepted": 5,
       "other_origin": 44,
       "warnings": []
     },
     {
       "source": "光明日报",
-      "lists": 3,
-      "links": 211,
+      "lists": 2,
+      "links": 149,
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 23,
+      "accepted": 11,
       "other_origin": 0,
-      "warnings": []
+      "warnings": [
+        "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/03/node_01.html"
+      ]
     },
     {
       "source": "求是",
@@ -42,7 +46,7 @@
       "checked": 75,
       "dated": 38,
       "body": 38,
-      "accepted": 4,
+      "accepted": 3,
       "other_origin": 37,
       "warnings": []
     },
@@ -50,10 +54,10 @@
       "source": "中国政府网",
       "lists": 1,
       "links": 1119,
-      "checked": 10,
-      "dated": 10,
-      "body": 10,
-      "accepted": 10,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "other_origin": 0,
       "warnings": [],
       "unverified": 0
@@ -90,10 +94,10 @@
       "source": "工业和信息化部",
       "lists": 4,
       "links": 93,
-      "checked": 11,
-      "dated": 11,
-      "body": 11,
-      "accepted": 11,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "other_origin": 0,
       "warnings": [],
       "library_pages": 2,
