@@ -1,0 +1,21 @@
+{
+  "date": "2025-09-29",
+  "material": "2025-09-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央印发《中国共产党思想政治工作条例》",
+      "source": "中国政府网",
+      "published": "2025-09-28",
+      "url": "https://www.gov.cn/zhengce/202509/content_7042643.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "通知要求，各级党委（党组）要认真抓好《条例》的学习宣传和贯彻落实，加强对思想政治工作开展情况的督促检查，确保《条例》各项规定落到实处。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

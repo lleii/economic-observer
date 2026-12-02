@@ -1,0 +1,58 @@
+{
+  "date": "2025-11-11",
+  "material": "2025-11-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国智能算力规模居世界前列（科技视点·加快高水平科技自立自强）",
+      "source": "人民日报",
+      "published": "2025-11-10",
+      "url": "https://www.peopleapp.com/column/30050718336-500007193650",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "数字经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "图①：工作人员在安徽省宿州市算力产业园淮海人工智能计算中心机房查看服务器运行情况。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能技术照亮数智未来",
+      "source": "人民日报",
+      "published": "2025-11-10",
+      "url": "https://www.peopleapp.com/column/30050718271-500007193585",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "算力",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本次博览会上，许多机构、企业就展示了以人工智能为代表的数字技术促进经济社会发展的先进成果。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅印发《关于进一步促进民间投资发展的若干措施》的通知",
+      "source": "中国政府网",
+      "published": "2025-11-10",
+      "url": "https://www.gov.cn/zhengce/content/202511/content_7047643.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "数字化转型"
+      ],
+      "takeaway": "《关于进一步促进民间投资发展的若干措施》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

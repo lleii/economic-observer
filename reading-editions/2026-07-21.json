@@ -1,0 +1,84 @@
+{
+  "date": "2026-07-21",
+  "material": "2026-07-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "携手推动人工智能向上向善造福人类",
+      "source": "光明日报",
+      "published": "2026-07-20",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/20/content_19762.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "人工智能治理",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "习近平主席提出坚持以人为本、向上向善，倡导加强国际合作、完善全球人工智能治理体系，这对于引导人工智能健康发展、增进全人类福祉具有重要而深远的意义。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "强化人工智能的就业创造效应（专题深思）",
+      "source": "人民日报",
+      "published": "2026-07-20",
+      "url": "https://www.peopleapp.com/column/30052701644-500007605599",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，以人工智能为代表的颠覆性技术正深刻重塑经济社会形态，并对就业产生深远影响。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "世界人工智能合作组织未来将重点开展三方面工作",
+      "source": "人民日报",
+      "published": "2026-07-20",
+      "url": "https://www.peopleapp.com/column/30052701609-500007605564",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "三是致力于坚定捍卫联合国宪章宗旨和原则，支持更好地发挥联合国作用，落实《全球数字契约》和联合国可持续发展目标，在人工智能领域推动构建公正合理的全球治理体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "浙大发布新型科研大模型工具",
+      "source": "光明日报",
+      "published": "2026-07-20",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/20/content_19776.html",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "“让人工智能更好地增进人类福祉”（外媒看中国）",
+      "source": "人民日报",
+      "published": "2026-07-20",
+      "url": "https://www.peopleapp.com/column/30052701605-500007605560",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2026世界人工智能大会暨人工智能全球治理高级别会议期间，宇树科技人形机器人演示前空翻。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

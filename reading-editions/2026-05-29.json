@@ -1,0 +1,121 @@
+{
+  "date": "2026-05-29",
+  "material": "2026-05-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推进绿色算力与电力协同发展（提案提要）",
+      "source": "人民日报",
+      "published": "2026-05-28",
+      "url": "https://www.peopleapp.com/column/30052249139-500007515957",
+      "keywords": [
+        "算力",
+        "数字经济",
+        "人工智能",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "制定国家绿色算力与电力协同发展规划，推动形成“东部算力需求牵引、西部绿色电力支撑”的跨区域格局。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】人工智能如何为文化产业持续注入新动能",
+      "source": "光明日报",
+      "published": "2026-05-28",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/28/content_15176.html",
+      "keywords": [
+        "人工智能",
+        "数字经济",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "从2024年《政府工作报告》部署“人工智能+”行动，到2026年中央政治局会议明确全面推进该项战略，人工智能已从前沿技术概念上升为国家顶层发展布局。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "去年我国已建成四十二个万卡级智算集群",
+      "source": "人民日报",
+      "published": "2026-05-28",
+      "url": "https://www.peopleapp.com/column/30052249044-500007515862",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "报告显示，2025年，我国已建成42个万卡级智算集群，全国算力中心总用电量达1700亿千瓦时。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "全力培育具身智能产业生态",
+      "source": "人民日报",
+      "published": "2026-05-28",
+      "url": "https://www.peopleapp.com/column/30052249125-500007515943",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "产业经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为天津市制造业的重要承载区，天津经开区以具身智能技术突破传统产业升级瓶颈，培育产业新的增长点，全面提升具身智能产业竞争力。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "做强产业链，形成“乘法效应”",
+      "source": "人民日报",
+      "published": "2026-05-28",
+      "url": "https://www.peopleapp.com/column/30052249127-500007515945",
+      "keywords": [
+        "供应链",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于印发《城市更新“十五五”规划》的通知",
+      "source": "中国政府网",
+      "published": "2026-05-28",
+      "url": "https://www.gov.cn/zhengce/content/202605/content_7070539.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数字化转型",
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "为贯彻落实党中央、国务院关于高质量推进城市更新的决策部署，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，制定本规划。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于开展第三次全国残疾人抽样调查的通知",
+      "source": "中国政府网",
+      "published": "2026-05-28",
+      "url": "https://www.gov.cn/zhengce/content/202605/content_7070514.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "根据《中华人民共和国残疾人保障法》、《中华人民共和国统计法》有关规定，国务院决定自2026年6月起开展第三次全国残疾人抽样调查。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

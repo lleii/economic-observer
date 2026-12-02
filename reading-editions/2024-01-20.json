@@ -1,0 +1,25 @@
+{
+  "date": "2024-01-20",
+  "material": "2024-01-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央 国务院关于表彰国家卓越工程师和国家卓越工程师团队的决定",
+      "source": "中国政府网",
+      "published": "2024-01-19",
+      "url": "https://www.gov.cn/zhengce/202401/content_6927131.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "数字技术"
+      ],
+      "takeaway": "工程师是推动工程科技发展的创新主体，是国家战略人才力量的重要组成部分，为推进新型工业化、推进中国式现代化提供了基础性、战略性人才支撑。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

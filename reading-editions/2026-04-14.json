@@ -1,0 +1,41 @@
+{
+  "date": "2026-04-14",
+  "material": "2026-04-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅 国务院办公厅关于推动行业协会商会深化改革的意见",
+      "source": "中国政府网",
+      "published": "2026-04-13",
+      "url": "https://www.gov.cn/zhengce/202604/content_7065411.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "新质生产力",
+        "产业经济"
+      ],
+      "takeaway": "为推动行业协会商会深化改革，促进行业协会商会规范健康发展，经党中央、国务院同意，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中华人民共和国反外国不当域外管辖条例",
+      "source": "中国政府网",
+      "published": "2026-04-13",
+      "url": "https://www.gov.cn/zhengce/content/202604/content_7065398.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数据安全"
+      ],
+      "takeaway": "《中华人民共和国反外国不当域外管辖条例》已经2026年3月27日国务院第82次常务会议通过，现予公布，自公布之日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

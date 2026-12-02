@@ -1,0 +1,68 @@
+{
+  "date": "2026-02-06",
+  "material": "2026-02-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动科技创新和产业创新深度融合",
+      "source": "人民日报",
+      "published": "2026-02-05",
+      "url": "https://www.peopleapp.com/column/30051371842-500007341621",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "推动科技创新和产业创新深度融合，需要注重顶层设计和战略牵引，通过机制创新破除壁垒，形成支撑科技创新和产业创新深度融合的常态化长效化体制机制。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "具身机器人将再登春晚舞台",
+      "source": "人民日报",
+      "published": "2026-02-05",
+      "url": "https://www.peopleapp.com/column/30051371806-500007341585",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "去年春晚，创意融合舞蹈《秧BOT》中，机器人与舞者共同呈现了一支别样的秧歌，受到好评。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "发挥企业科技创新主体作用（提案提要）",
+      "source": "人民日报",
+      "published": "2026-02-05",
+      "url": "https://www.peopleapp.com/column/30051371874-500007341653",
+      "keywords": [
+        "企业创新",
+        "数据要素",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于修改和废止部分行政法规的决定",
+      "source": "中国政府网",
+      "published": "2026-02-05",
+      "url": "https://www.gov.cn/zhengce/content/202602/content_7057147.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改和废止部分行政法规的决定》已经2026年1月16日国务院第78次常务会议通过，现予公布，自2026年3月20日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

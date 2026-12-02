@@ -1,0 +1,68 @@
+{
+  "date": "2025-05-19",
+  "material": "2025-05-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "算力互联网试验网建设正式启动",
+      "source": "光明日报",
+      "published": "2025-05-18",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-05/18/nw.D110000gmrb_20250518_4-01.htm",
+      "keywords": [
+        "算力",
+        "数字经济",
+        "人工智能",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中国信通院副院长王志勤介绍，算力互联网是落实国家关于加快形成全国一体化算力体系重点任务要求，推动我国算力产业提质增效、加快培育新质生产力的具体实践。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "第二期人工智能能力建设研讨班在京举行",
+      "source": "人民日报",
+      "published": "2025-05-18",
+      "url": "https://www.peopleapp.com/column/30049095327-500006265003",
+      "keywords": [
+        "人工智能",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "来自34个国家和国际地区组织的37名代表围绕全球人工智能公平普惠发展、推动人工智能国际合作等议题深入交流，并在北京参访相关企业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人形机器人加速“进化”（新时代画卷）",
+      "source": "人民日报",
+      "published": "2025-05-18",
+      "url": "https://www.peopleapp.com/column/30049095344-500006265020",
+      "keywords": [
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "上海首座人形机器人量产工厂——上海智元新创技术有限公司一期工厂近期实现大规模量产。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院印发《党政机关厉行节约反对浪费条例》",
+      "source": "中国政府网",
+      "published": "2025-05-18",
+      "url": "https://www.gov.cn/zhengce/202505/content_7024131.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "各地区各部门在执行《条例》中的重要情况和建议，要及时报告党中央、国务院。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

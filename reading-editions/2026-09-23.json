@@ -1,0 +1,39 @@
+{
+  "date": "2026-09-23",
+  "material": "2026-09-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中国智能算力规模今年预计增长87.9%",
+      "source": "人民日报",
+      "published": "2026-09-22",
+      "url": "https://www.peopleapp.com/column/30053196112-500007709771",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者谷业凯）21日，国际数据公司（IDC）与浪潮信息联合发布《2026年中国人工智能计算力发展评估报告》。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】坚持以新一代智能制造为主攻方向",
+      "source": "光明日报",
+      "published": "2026-09-22",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202609/22/content_25643.html",
+      "keywords": [
+        "数字化转型",
+        "产业经济",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "把新一代智能制造，作为发展先进制造业的主攻方向，是我国制造业动能向新、结构向优，切实承载立国之本、强国之基重任的关键所在。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

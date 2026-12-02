@@ -1,0 +1,57 @@
+{
+  "date": "2026-06-09",
+  "material": "2026-06-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "完善全球数据治理 让数据红利更好造福各国人民（人民要论）",
+      "source": "人民日报",
+      "published": "2026-06-08",
+      "url": "https://www.peopleapp.com/column/30052341414-500007534584",
+      "keywords": [
+        "数据治理",
+        "数字经济",
+        "数据要素",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "为此，要完善全球数据治理，推动构建更加公平、开放、安全、包容的全球数据治理体系，让数据红利更好造福各国人民。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国家数据局关于印发《关于推进行业高质量数据集建设行动的实施方案》的通知",
+      "source": "国家数据局",
+      "published": "2026-06-08",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0608/20260608172117399715004_pc.html",
+      "keywords": [
+        "数据要素",
+        "高质量数据集"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "国务院关于印发《现代化应急体系建设“十五五”规划》的通知",
+      "source": "中国政府网",
+      "published": "2026-06-08",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7071451.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "供应链",
+        "算力"
+      ],
+      "takeaway": "现将《现代化应急体系建设“十五五”规划》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "date": "2026-10-09",
+  "material": "2026-10-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "编织机器人电子皮肤成为可能",
+      "source": "光明日报",
+      "published": "2026-10-08",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202610/08/content_26774.html",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本报上海10月7日电（记者颜维琦） 你知道吗，复杂的电路系统也可以“纺”进柔软的纤维里，编织机器人电子皮肤成为可能。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "携手开创全球人工智能普惠合作新未来（国际论坛）",
+      "source": "人民日报",
+      "published": "2026-10-08",
+      "url": "https://www.peopleapp.com/column/30053296444-500007730105",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中国坚持以开放促创新、以合作促发展，愿同各方一道把握人工智能发展的历史性机遇，推动智能技术更好赋能千行百业、惠及千家万户。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "上海电气加快建设国家人工智能应用中试基地加速向智能制造、服务型制造迭代跨越",
+      "source": "人民日报",
+      "published": "2026-10-08",
+      "url": "https://www.peopleapp.com/column/30053296515-500007730176",
+      "keywords": [
+        "人工智能",
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "【光明论坛】推动“人工智能＋实体经济”从技术赋能走向产业共生",
+      "source": "光明日报",
+      "published": "2026-10-08",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202610/08/content_26767.html",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "智能经济",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "加快技术迭代创新是人工智能产业化和规模化发展的关键，是推动人工智能与实体经济深度融合的引擎。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《国家残疾预防行动计划（2026—2030年）》的批复",
+      "source": "中国政府网",
+      "published": "2026-10-08",
+      "url": "https://www.gov.cn/zhengce/content/202610/content_7082737.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你委《关于报送〈国家残疾预防行动计划（2026—2030年）（送审稿）〉的请示》（残工委发〔2026〕5号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

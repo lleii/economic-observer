@@ -1,0 +1,58 @@
+{
+  "date": "2026-06-03",
+  "material": "2026-06-02",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "全国政协“委员科学讲堂”以“浅谈‘打造智能经济新形态’”为题举办科普讲座",
+      "source": "人民日报",
+      "published": "2026-06-02",
+      "url": "https://www.peopleapp.com/column/30052286534-500007524410",
+      "keywords": [
+        "数字经济",
+        "智能经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于印发《加快农业农村现代化“十五五”规划》的通知",
+      "source": "中国政府网",
+      "published": "2026-06-02",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7070901.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "数字化转型",
+        "数据要素"
+      ],
+      "takeaway": "现将《加快农业农村现代化“十五五”规划》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "张帆：AI技术进步、就业、税收与社保",
+      "source": "北大国发院",
+      "published": "2026-06-02",
+      "url": "https://nsd.pku.edu.cn/sylm/gd/7a4a4d4469da49869d72842c2225dc9c.htm",
+      "keywords": [
+        "智能技术",
+        "产业经济",
+        "人工智能",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "不过，由于AI在各领域的应用存在硬件上的限制（AI与物理世界的对接），AI技术进步可能在一些领域存在滞后，给政策反应留下一定空间。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

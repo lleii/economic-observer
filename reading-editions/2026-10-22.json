@@ -1,0 +1,74 @@
+{
+  "date": "2026-10-22",
+  "material": "2026-10-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "草原云谷培育智算热土",
+      "source": "人民日报",
+      "published": "2026-10-21",
+      "url": "https://www.peopleapp.com/column/30053387116-500007749693",
+      "keywords": [
+        "算力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "目前，全市已签约数据中心项目超百个，投运算力达19万PFLOPS（每秒千万亿次浮点运算），智算占比超过90%。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】推动科技成果转化 高校须挺膺担当",
+      "source": "光明日报",
+      "published": "2026-10-21",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202610/21/content_27897.html",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "人工智能",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "成果转化的核心逻辑，是实现从技术价值到经济价值的跃迁，本质是技术商业化，需要完成技术可行性验证、市场需求匹配和商业模式设计。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "丁薛祥在河北雄安新区出席国家数据集团有限公司成立大会并调研",
+      "source": "人民日报",
+      "published": "2026-10-21",
+      "url": "https://www.peopleapp.com/column/30053387068-500007749645",
+      "keywords": [
+        "数据要素",
+        "人工智能",
+        "产业经济",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于推动科技创新和产业创新深度融合的意见",
+      "source": "中国政府网",
+      "published": "2026-10-21",
+      "url": "https://www.gov.cn/zhengce/202610/content_7083930.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "供应链",
+        "人工智能"
+      ],
+      "takeaway": "为推动科技创新和产业创新深度融合，经党中央、国务院同意，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

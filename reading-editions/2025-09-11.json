@@ -1,0 +1,71 @@
+{
+  "date": "2025-09-11",
+  "material": "2025-09-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中国银行安徽省分行：聚力金融产品服务创新 助力人工智能产业发展",
+      "source": "人民日报",
+      "published": "2025-09-10",
+      "url": "https://www.peopleapp.com/column/30050222269-500007080902",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "为充分赋能人工智能产业链发展，持续提升对人工智能产业链主体的金融服务能力，中国银行安徽省分行成功落地中国银行系统内首单中银科创算力贷。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "我国已发布机器人领域国家标准126项",
+      "source": "光明日报",
+      "published": "2025-09-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-09/10/nw.D110000gmrb_20250910_3-07.htm",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "产业经济",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "国务院关于新建黄岩岛国家级自然保护区的批复",
+      "source": "中国政府网",
+      "published": "2025-09-10",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7039976.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "建立黄岩岛国家级自然保护区，是维护黄岩岛自然生态系统多样性、稳定性、持续性的重要保障。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《医疗卫生强基工程实施方案》的批复",
+      "source": "中国政府网",
+      "published": "2025-09-10",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7039977.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数字化转型",
+        "人工智能"
+      ],
+      "takeaway": "你们《关于报送〈医疗卫生强基工程实施方案（修改稿）〉的请示》（国卫规划报〔2025〕69号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

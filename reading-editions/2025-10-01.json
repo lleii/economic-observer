@@ -1,0 +1,54 @@
+{
+  "date": "2025-10-01",
+  "material": "2025-09-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "第四届全球数字贸易博览会在浙江杭州闭幕",
+      "source": "人民日报",
+      "published": "2025-09-30",
+      "url": "https://www.peopleapp.com/column/30050407008-500007119417",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "智能技术",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本届数贸会以“数字贸易+人工智能”为主线，人工智能展区比往年扩容一倍，设置具身智能、智能体、数商、大模型4大板块，集聚了超330家人工智能企业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于在政府采购中实施本国产品标准及相关政策的通知",
+      "source": "中国政府网",
+      "published": "2025-09-30",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7042999.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "产品应当在中国境内生产，即在中华人民共和国关境内实现从原材料、组件到产品的属性改变。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "黄卓、周鼎：全面推动人工智能产业发展和赋能应用",
+      "source": "北大国发院",
+      "published": "2025-09-30",
+      "url": "https://nsd.pku.edu.cn/sylm/gd/542428.htm",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "智能经济",
+        "企业创新"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "暂未提取",
+      "verification": "已核对出版方原网页的正文与发布日期。"
+    }
+  ]
+}

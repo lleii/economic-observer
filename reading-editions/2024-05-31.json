@@ -1,0 +1,55 @@
+{
+  "date": "2024-05-31",
+  "material": "2024-05-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "发展新质生产力 加速推进原始创新",
+      "source": "光明日报",
+      "published": "2024-05-30",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-05/30/nw.D110000gmrb_20240530_2-16.htm",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "原始创新是我国加快实现高水平科技自立自强的关键所在，对破解重点产业“卡脖子”难题，发展新质生产力具有重要意义。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 摸清数据资源底数，释放数据要素价值潜能",
+      "source": "国家数据局",
+      "published": "2024-05-30",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/0830/20240830190958798716841_pc.html",
+      "keywords": [
+        "数据要素",
+        "数据资源"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "国务院关于修改《国家科学技术奖励条例》的决定",
+      "source": "中国政府网",
+      "published": "2024-05-30",
+      "url": "https://www.gov.cn/zhengce/content/202405/content_6954576.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "takeaway": "《国务院关于修改〈国家科学技术奖励条例〉的决定》已经2024年5月11日国务院第32次常务会议通过，现予公布，自公布之日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

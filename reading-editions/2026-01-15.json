@@ -1,0 +1,36 @@
+{
+  "date": "2026-01-15",
+  "material": "2026-01-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "大模型让高炉更“聪明”",
+      "source": "人民日报",
+      "published": "2026-01-14",
+      "url": "https://www.peopleapp.com/column/30051208494-500007305427",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2024年起，宝钢股份引入AI技术构建大模型，逐步解决精准预测炉温的难题，为钢铁行业智能化转型提供了“经验变数据、模糊变精准”的宝钢方案。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "到2028年工业互联网平台应用普及率达55%以上",
+      "source": "人民日报",
+      "published": "2026-01-14",
+      "url": "https://www.peopleapp.com/column/30051208491-500007305424",
+      "keywords": [
+        "数字化转型",
+        "工业互联网"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

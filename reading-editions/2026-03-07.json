@@ -1,0 +1,24 @@
+{
+  "date": "2026-03-07",
+  "material": "2026-03-06",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院办公厅关于加强基层消防工作的意见",
+      "source": "中国政府网",
+      "published": "2026-03-06",
+      "url": "https://www.gov.cn/zhengce/content/202603/content_7061164.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "数字技术"
+      ],
+      "takeaway": "为加强和改进基层消防工作，营造良好消防安全环境，更好保障经济社会高质量发展、人民群众安居乐业，经国务院同意，现提出以下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

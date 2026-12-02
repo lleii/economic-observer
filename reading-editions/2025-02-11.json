@@ -1,0 +1,85 @@
+{
+  "date": "2025-02-11",
+  "material": "2025-02-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国智能机器人产业企业超45万家",
+      "source": "人民日报",
+      "published": "2025-02-10",
+      "url": "https://www.peopleapp.com/column/30048216578-500006084722",
+      "keywords": [
+        "智能技术",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "东部地区凭借其得天独厚的区位优势、雄厚的科研实力以及完善的产业链配套，吸引了近2/3的智能机器人产业企业，企业数量占比高达66.06%。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "物流仓储 机器人显身手（新春走基层·探访新质生产力）",
+      "source": "人民日报",
+      "published": "2025-02-10",
+      "url": "https://www.peopleapp.com/column/30048216545-500006084689",
+      "keywords": [
+        "智能技术",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在园区1号库二层出库区，100多个身形小巧的“地狼”智能搬运机器人在灵活地穿梭行走。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "北京专精特新中小企业数量突破一万家",
+      "source": "人民日报",
+      "published": "2025-02-10",
+      "url": "https://www.peopleapp.com/column/30048216575-500006084719",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "新质生产力",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，北京市构建了“创新型中小企业—市级专精特新—国家级小巨人—制造业单项冠军—隐形冠军”的梯度培育格局，推动形成大中小企业融通的“生态雨林”式创新发展体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "潜心钻研 青年科研人员打头阵（新春走基层·探访新质生产力）",
+      "source": "人民日报",
+      "published": "2025-02-10",
+      "url": "https://www.peopleapp.com/column/30048216542-500006084686",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "公共安全视频图像信息系统管理条例",
+      "source": "中国政府网",
+      "published": "2025-02-10",
+      "url": "https://www.gov.cn/zhengce/content/202502/content_7003024.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "企业创新"
+      ],
+      "takeaway": "《公共安全视频图像信息系统管理条例》已经2024年12月16日国务院第48次常务会议通过，现予公布，自2025年4月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

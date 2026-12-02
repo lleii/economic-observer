@@ -1,0 +1,57 @@
+{
+  "date": "2024-02-27",
+  "material": "2024-02-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "新材料产业进入发展加速期（科技视点·走近新质生产力①）",
+      "source": "人民日报",
+      "published": "2024-02-26",
+      "url": "https://www.peopleapp.com/column/30043565144-500005141171",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "习近平总书记强调，发展新质生产力是推动高质量发展的内在要求和重要着力点，必须继续做好创新这篇大文章，推动新质生产力加快发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "培育壮大优势特色产业链项目",
+      "source": "人民日报",
+      "published": "2024-02-26",
+      "url": "https://www.peopleapp.com/column/30043565071-500005141098",
+      "keywords": [
+        "供应链",
+        "算力",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "围绕算力、赋能、产业3个关键，贵安新区正培育壮大一批优势特色“东数西算”产业链项目，实现数据从“存起来”到“跑起来”“用起来”的转变。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《重庆市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-02-26",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6934302.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《重庆市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

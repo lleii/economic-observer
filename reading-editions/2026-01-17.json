@@ -1,0 +1,54 @@
+{
+  "date": "2026-01-17",
+  "material": "2026-01-16",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "科技创新，央企“头号任务”（记者手记）",
+      "source": "人民日报",
+      "published": "2026-01-16",
+      "url": "https://www.peopleapp.com/column/30051226426-500007309550",
+      "keywords": [
+        "企业创新",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中央企业是科技创新的国家队，更应当好表率，加大研发投入、升级科研平台、用好人才资源，助力科技创新“硬实力”明显提升。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国家档案局将实施“人工智能+档案”行动",
+      "source": "光明日报",
+      "published": "2026-01-16",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202601/16/content_4157.html",
+      "keywords": [
+        "人工智能",
+        "数字经济",
+        "数据要素",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本报北京1月15日电 记者王昊魁 从15日在京召开的全国档案局长馆长会议上获悉，“十五五”时期，国家档案局将实施“人工智能+档案”行动。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国内首台深海钻探与原位监测机器人问世",
+      "source": "光明日报",
+      "published": "2026-01-16",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202601/16/content_4158.html",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在刚结束的航次中，研发团队利用该机器人在南海完成了目标地层的原位实时监测，获得2000多组甲烷浓度、溶解氧和地层结构等数据，有助于更好地了解试采区的地质背景。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

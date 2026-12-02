@@ -1,0 +1,26 @@
+{
+  "date": "2025-09-05",
+  "material": "2025-09-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院办公厅关于释放体育消费潜力进一步推进体育产业高质量发展的意见",
+      "source": "中国政府网",
+      "published": "2025-09-04",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7039155.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "数据要素",
+        "人工智能",
+        "企业创新"
+      ],
+      "takeaway": "为贯彻落实党中央、国务院关于大力提振消费的决策部署，更好满足人民群众日益增长的美好生活需要，进一步推进体育产业高质量发展，经国务院同意，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

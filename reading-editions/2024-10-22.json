@@ -1,0 +1,26 @@
+{
+  "date": "2024-10-22",
+  "material": "2024-10-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央 国务院关于深化产业工人队伍建设改革的意见",
+      "source": "中国政府网",
+      "published": "2024-10-21",
+      "url": "https://www.gov.cn/zhengce/202410/content_6981895.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "新质生产力",
+        "数字技术"
+      ],
+      "takeaway": "产业工人是工人阶级的主体力量，是创造社会财富的中坚力量，是实施创新驱动发展战略、加快建设制造强国的骨干力量。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

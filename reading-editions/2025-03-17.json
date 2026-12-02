@@ -1,0 +1,40 @@
+{
+  "date": "2025-03-17",
+  "material": "2025-03-16",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "《人工智能生成合成内容标识办法》发布",
+      "source": "光明日报",
+      "published": "2025-03-16",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-03/16/nw.D110000gmrb_20250316_2-01.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，人工智能技术快速发展，为生成合成文字、图片、音频、视频等信息提供了便利工具，海量信息得以快速生成合成并在网络平台传播。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《提振消费专项行动方案》",
+      "source": "中国政府网",
+      "published": "2025-03-16",
+      "url": "https://www.gov.cn/zhengce/202503/content_7013809.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "供应链"
+      ],
+      "takeaway": "聚焦重点领域、重点群体开展专项技能培训行动，健全多元化投入机制，做好职业技能等级评价工作。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

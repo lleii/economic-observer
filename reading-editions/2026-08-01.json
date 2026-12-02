@@ -1,0 +1,122 @@
+{
+  "date": "2026-08-01",
+  "material": "2026-07-31",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "杭州高新区（滨江）锻造人工智能产业创新发展新引擎",
+      "source": "人民日报",
+      "published": "2026-07-31",
+      "url": "https://www.peopleapp.com/column/30052806951-500007627328",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "数字经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，人工智能创新成果正加速走出实验室，深度融入生产生活各类场景，成为驱动区域高质量发展的重要力量。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】让人工智能服务于人造福于民",
+      "source": "光明日报",
+      "published": "2026-07-31",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/31/content_20880.html",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "人工智能治理"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "在政策护航与技术创新双重驱动下，智能助残多点开花、成效显著，人工智能深度融入残障群体日常生活，有效破解各类民生痛点。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "因地制宜 让新质生产力落地生根（高质量发展故事汇·第21期）",
+      "source": "人民日报",
+      "published": "2026-07-31",
+      "url": "https://www.peopleapp.com/column/30052806934-500007627311",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年的《政府工作报告》提出，“坚持把发展经济的着力点放在实体经济上，因地制宜发展新质生产力，建设现代化产业体系”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "保险业加大新质生产力相关领域投资力度",
+      "source": "人民日报",
+      "published": "2026-07-30",
+      "url": "https://www.peopleapp.com/column/30052796874-500007625080",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "数字经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "《国家发展改革委关于修改、废止一批规章和行政规范性文件的决定》 2026年第45号令",
+      "source": "国家发展改革委",
+      "published": "2026-07-31",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202607/t20260731_1406815.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    },
+    {
+      "title": "国务院关于印发《知识产权保护和运用“十五五”规划》的通知",
+      "source": "中国政府网",
+      "published": "2026-07-31",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7077199.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "供应链",
+        "数字经济"
+      ],
+      "takeaway": "现将《知识产权保护和运用“十五五”规划》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于出境入境管理的规定",
+      "source": "中国政府网",
+      "published": "2026-07-31",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7077172.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数据安全"
+      ],
+      "takeaway": "《国务院关于出境入境管理的规定》已经2026年6月29日国务院第90次常务会议通过，现予公布，自2026年9月15日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

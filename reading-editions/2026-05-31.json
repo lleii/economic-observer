@@ -1,0 +1,52 @@
+{
+  "date": "2026-05-31",
+  "material": "2026-05-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "51个“人工智能+”能源高价值场景发布",
+      "source": "人民日报",
+      "published": "2026-05-30",
+      "url": "https://www.peopleapp.com/column/30052267937-500007520128",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "此前发布的《关于推进“人工智能+”能源高质量发展的实施意见》提出，加快能源应用场景赋能。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "算力服务加速迈向全球（大数据观察·智能经济新形态）",
+      "source": "人民日报",
+      "published": "2026-05-30",
+      "url": "https://www.peopleapp.com/column/30052267935-500007520126",
+      "keywords": [
+        "算力",
+        "数字经济",
+        "智能经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "会追问的人工智能，能为考古带来什么（博古知今）",
+      "source": "人民日报",
+      "published": "2026-05-30",
+      "url": "https://www.peopleapp.com/column/30052267951-500007520142",
+      "keywords": [
+        "人工智能",
+        "智能体"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

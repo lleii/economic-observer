@@ -1,0 +1,76 @@
+{
+  "date": "2026-06-23",
+  "material": "2026-06-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "三部门公布《网络数据安全风险评估办法》",
+      "source": "人民日报",
+      "published": "2026-06-22",
+      "url": "https://www.peopleapp.com/column/30052453961-500007557903",
+      "keywords": [
+        "数据治理",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "明确在国家数据安全工作协调机制指导下，国家网信部门会同国务院电信、公安等有关部门建立网络数据安全风险评估专项工作机制，指导、监督风险评估工作。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《可再生能源消费最低比重目标和可再生能源电力消纳责任权重制度实施办法》 2026年第42号令",
+      "source": "国家发展改革委",
+      "published": "2026-06-22",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202606/t20260612_1405837.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    },
+    {
+      "title": "国家能源局有关负责同志就《可再生能源消费最低比重目标和可再生能源电力消纳责任权重制度实施办法》答记者问",
+      "source": "国家发展改革委",
+      "published": "2026-06-22",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202606/t20260622_1406018.html",
+      "keywords": [
+        "供应链",
+        "算力",
+        "产业经济"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "多晶硅、锂离子电池制造等新能源领域制造业，是构建绿色能源产业链的关键环节和重要支撑。",
+      "source_rule": "ndrc_orders",
+      "related_policies": [
+        {
+          "title": "《可再生能源消费最低比重目标和可再生能源电力消纳责任权重制度实施办法》 2026年第42号令",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202606/t20260612_1405837.html"
+        }
+      ],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "一图读懂 | 可再生能源消费最低比重目标和可再生能源电力消纳责任权重制度实施办法",
+      "source": "国家发展改革委",
+      "published": "2026-06-22",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/zctj/202606/t20260612_1405841.html",
+      "keywords": [],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [
+        {
+          "title": "《可再生能源消费最低比重目标和可再生能源电力消纳责任权重制度实施办法》 2026年第42号令",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202606/t20260612_1405837.html"
+        }
+      ],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    }
+  ]
+}

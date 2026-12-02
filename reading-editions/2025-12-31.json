@@ -1,0 +1,37 @@
+{
+  "date": "2025-12-31",
+  "material": "2025-12-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中华人民共和国增值税法实施条例",
+      "source": "中国政府网",
+      "published": "2025-12-30",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7053149.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《中华人民共和国增值税法实施条例》已经2025年12月19日国务院第75次常务会议通过，现予公布，自2026年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于同意《长株潭生态绿心加快绿色转型发展实施方案》的函",
+      "source": "中国政府网",
+      "published": "2025-12-30",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7053148.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "新质生产力"
+      ],
+      "takeaway": "一、国务院原则同意《长株潭生态绿心加快绿色转型发展实施方案》（以下简称《方案》），请认真组织实施。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

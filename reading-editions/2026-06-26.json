@@ -1,0 +1,24 @@
+{
+  "date": "2026-06-26",
+  "material": "2026-06-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院办公厅关于进一步完善大中型水库移民后期扶持政策的通知",
+      "source": "中国政府网",
+      "published": "2026-06-25",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7073259.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "扶持标准仍为每人每年600元，能够直接发放给水库移民个人的应尽量发放到个人，也可以实行项目扶持，还可以采取两者结合的方式。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

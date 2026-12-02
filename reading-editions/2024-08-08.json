@@ -1,0 +1,55 @@
+{
+  "date": "2024-08-08",
+  "material": "2024-08-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "加速人工智能应用落地（观象台）",
+      "source": "人民日报",
+      "published": "2024-08-07",
+      "url": "https://www.peopleapp.com/column/30046152980-500005650576",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数字经济",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，人工智能领域迎来一场由生成式人工智能大模型引领的爆发式发展，智能时代正加速到来。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】共绘“一带一路”数字经济新蓝图",
+      "source": "光明日报",
+      "published": "2024-08-07",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-08/07/nw.D110000gmrb_20240807_1-02.htm",
+      "keywords": [
+        "数字经济",
+        "数字技术",
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "数字经济的发展离不开金融支持，技术研发、基础设施建设、产业升级等关键环节对资金需求极大。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《中新天津生态城建设国家绿色发展示范区实施方案（2024—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-08-07",
+      "url": "https://www.gov.cn/zhengce/content/202408/content_6966984.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "国家发展改革委《关于报送〈中新天津生态城建设国家绿色发展示范区实施方案（2024—2035年）〉的请示》（发改环资〔2024〕739号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

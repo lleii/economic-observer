@@ -1,0 +1,38 @@
+{
+  "date": "2024-11-26",
+  "material": "2024-11-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动交叉研究为科技创新增量提质（创新谈）",
+      "source": "人民日报",
+      "published": "2024-11-25",
+      "url": "https://www.peopleapp.com/column/30047468927-500005945229",
+      "keywords": [
+        "企业创新",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《粮食节约和反食品浪费行动方案》",
+      "source": "中国政府网",
+      "published": "2024-11-25",
+      "url": "https://www.gov.cn/zhengce/202411/content_6989265.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "takeaway": "牢固树立增产必须节约、节约就是增产的意识，坚持久久为功、常抓不懈、紧盯不放，聚焦重点领域和关键环节，切实降低粮食和食品损耗浪费。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "date": "2025-01-18",
+  "material": "2025-01-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "讲好面向大学生的人工智能“第一课”",
+      "source": "人民日报",
+      "published": "2025-01-17",
+      "url": "https://www.peopleapp.com/column/30048034515-500006053437",
+      "keywords": [
+        "人工智能",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2024年秋季学期以来，北邮人工智能课程团队精心制作的教材、课件、慕课视频等资源，广泛应用到市属高校人工智能通识课的通识基础、算法原理等板块。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "2024世界机器人大赛总决赛在河南郑州开幕",
+      "source": "光明日报",
+      "published": "2025-01-17",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-01/17/nw.D110000gmrb_20250117_6-08.htm",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "仿生机器人也“复古”（科技大观）",
+      "source": "人民日报",
+      "published": "2025-01-17",
+      "url": "https://www.peopleapp.com/column/30048034565-500006053487",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "针对这一难题，机器人研发者别出心裁地将仿生科技引入，打造了一个可供反复演练的实验“舞台”，通过不断调试和优化，逐步还原出最接近历史真相的“演出”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "咸阳高新区 做好转提促 发展新质生产力",
+      "source": "人民日报",
+      "published": "2025-01-17",
+      "url": "https://www.peopleapp.com/column/30048034550-500006053472",
+      "keywords": [
+        "新质生产力",
+        "数字化转型",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "《关于完善数据流通安全治理 更好促进数据要素市场化价值化的实施方案》答记者问",
+      "source": "国家数据局",
+      "published": "2025-01-17",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcjd/0116/20250116173255404822977_pc.html",
+      "keywords": [
+        "数据要素",
+        "数据流通"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "国务院关于《乌鲁木齐市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-17",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6999495.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "你们关于报请批准《乌鲁木齐市国土空间总体规划（ 2021—2035年 ）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《拉萨市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-17",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6999494.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于报请批准《拉萨市国土空间总体规划（ 2021—2035年 ）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2024-03-07",
+  "material": "2024-03-06",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "因地制宜发展新质生产力",
+      "source": "人民日报",
+      "published": "2024-03-06",
+      "url": "https://www.peopleapp.com/column/30043706053-500005186651",
+      "keywords": [
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "发展新质生产力不是忽视、放弃传统产业，要防止一哄而上、泡沫化，也不要搞一种模式。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国人寿不断优化金融供给 全面服务新质生产力发展",
+      "source": "人民日报",
+      "published": "2024-03-06",
+      "url": "https://www.peopleapp.com/column/30043706079-500005186678",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "发展新质生产力是推动高质量发展的内在要求和重要着力点，必须继续做好创新这篇大文章，推动新质生产力加快发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "智云健康：以数智化技术创新助力医疗行业转型升级",
+      "source": "人民日报",
+      "published": "2024-03-06",
+      "url": "https://www.peopleapp.com/column/30043706087-500005186685",
+      "keywords": [
+        "数字化转型",
+        "企业创新",
+        "数字经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《河南省国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-03-06",
+      "url": "https://www.gov.cn/zhengce/content/202403/content_6937110.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于报请批准《河南省国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

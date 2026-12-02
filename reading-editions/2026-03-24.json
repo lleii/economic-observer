@@ -1,0 +1,22 @@
+{
+  "date": "2026-03-24",
+  "material": "2026-03-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】使用大模型要有批判性思维",
+      "source": "光明日报",
+      "published": "2026-03-23",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202603/23/content_9134.html",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "人工智能飞速融入日常，大模型作为人工智能最主要的阶段性成果，已成为人们获取信息、辅助决策、创作内容的重要工具。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2024-12-24",
+  "material": "2024-12-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "黑龙江强化企业科技创新主体地位",
+      "source": "人民日报",
+      "published": "2024-12-23",
+      "url": "https://www.peopleapp.com/column/30047786494-500006008063",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "江西省安义县：探索推广“铝型材产业链一件事”服务",
+      "source": "人民日报",
+      "published": "2024-12-23",
+      "url": "https://www.peopleapp.com/column/30047786563-500006008132",
+      "keywords": [
+        "供应链",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于加快建设统一开放的交通运输市场的意见",
+      "source": "中国政府网",
+      "published": "2024-12-23",
+      "url": "https://www.gov.cn/zhengce/202412/content_6994162.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "供应链",
+        "数据要素",
+        "企业创新"
+      ],
+      "takeaway": "统一开放的交通运输市场是有效衔接供需、促进国民经济循环畅通的重要基础。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

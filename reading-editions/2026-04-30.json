@@ -1,0 +1,35 @@
+{
+  "date": "2026-04-30",
+  "material": "2026-04-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "2025年我国用于人工智能训练和推理的数据总量同比增长42.86%",
+      "source": "人民日报",
+      "published": "2026-04-29",
+      "url": "https://www.peopleapp.com/column/30052020696-500007467636",
+      "keywords": [
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "专家解读 | 邬贺铨：发挥数据要素乘数效应，推动我国数字经济健康发展并服务全球",
+      "source": "国家数据局",
+      "published": "2026-04-29",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/0429/20260429133557149406600_pc.html",
+      "keywords": [
+        "数据要素",
+        "数字经济"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    }
+  ]
+}

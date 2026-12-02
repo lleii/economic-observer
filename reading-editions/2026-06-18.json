@@ -1,0 +1,72 @@
+{
+  "date": "2026-06-18",
+  "material": "2026-06-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "润泽科技：夯实算力底座 锻造民族品牌",
+      "source": "人民日报",
+      "published": "2026-06-17",
+      "url": "https://www.peopleapp.com/column/30052417288-500007550491",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "数字经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "把算力热度转化为产业厚度",
+      "source": "人民日报",
+      "published": "2026-06-17",
+      "url": "https://www.peopleapp.com/column/30052417280-500007550483",
+      "keywords": [
+        "算力",
+        "智能技术",
+        "人工智能",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于印发《实施就业优先战略“十五五”规划》的通知",
+      "source": "中国政府网",
+      "published": "2026-06-17",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7072481.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "人工智能",
+        "新质生产力",
+        "企业创新"
+      ],
+      "takeaway": "现将《实施就业优先战略“十五五”规划》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于浙江、福建、山东等3省国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+      "source": "中国政府网",
+      "published": "2026-06-17",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7072483.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《自然资源部、生态环境部关于报请批准浙江、福建、山东等3省国家级自然保护区和国家级风景名胜区整合优化方案的请示》（自然资发〔2026〕79号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -2,12 +2,14 @@
 from __future__ import annotations
 
 import argparse
+from calendar import Calendar
 from datetime import date, timedelta
 from hashlib import sha256
 from html import escape
 import json
 from pathlib import Path
 import re
+import unicodedata
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent
@@ -132,6 +134,13 @@ def page(title, active, content, style, selected="today.html", *, push=False, fi
         ("today", selected, "今日推送" if push else "今日精选"),
         ("archive", "archive.html", "历史归档"),
     )
+    footer = "综合观察与重要判断为基于所列材料的 AI 辅助研判。原文出处及材料性质随文标注。"
+    if active in ("archive", "govcn-policy"):
+        links = (("home", "index.html", "每日阅读"), links[2])
+        footer = "按期号日期归档。每期保留独立阅读页。"
+    if active == "govcn-policy":
+        links += (("govcn-policy", "govcn-policies.html", "中国政府网最新政策"),)
+        footer = "标题与发布日期来自中国政府网「最新政策」栏目。"
     navigation = []
     for key, href, label in links:
         current = ' aria-current="page"' if key == active else ""
@@ -151,7 +160,7 @@ def page(title, active, content, style, selected="today.html", *, push=False, fi
 <p>数字经济、数字技术与企业发展 · 国家经济战略与政策观察</p></div></header>
 <div class="wrap"><nav aria-label="主导航">{''.join(navigation)}</nav>
 <main>{content}</main>
-<footer>综合观察与重要判断为基于所列材料的 AI 辅助研判。原文出处及材料性质随文标注。</footer></div>
+<footer>{footer}</footer></div>
 </body></html>
 """
 
@@ -270,6 +279,72 @@ def write(path, content):
     temporary.replace(path)
 
 
+def build_archive(output, style):
+    publications = {}
+    for prefix, label in (("reading-", "阅读"), ("economic-brief-", "简报")):
+        for path in output.glob(f"{prefix}*.html"):
+            day = iso(path.stem.removeprefix(prefix))
+            publications.setdefault(day, []).append((path.name, label))
+    for path in output.glob('issue-*.html'):
+        publications.setdefault(iso(path.stem.removeprefix('issue-')), [])
+
+    months = sorted({day.replace(day=1) for day in publications})
+
+    def month_path(month):
+        return f"archive-{month:%Y-%m}.html"
+
+    def month_label(month):
+        return f"{month.year} 年 {month.month} 月"
+
+    def day_cell(month, day_of_month):
+        if not day_of_month:
+            return "<td></td>"
+        day = month.replace(day=day_of_month)
+        editions = publications.get(day, [])
+        date_label = f"{day.year} 年 {day.month} 月 {day.day} 日"
+        number = f'<time datetime="{day}">{day.day}</time>'
+        if (output / f'issue-{day}.html').is_file():
+            return (f'<td><a class="archive-day" href="issue-{day}.html" '
+                    f'aria-label="{date_label} 阅读">{number}</a></td>')
+        if len(editions) == 1:
+            url, label = editions[0]
+            return (f'<td><a class="archive-day" href="{url}" '
+                    f'aria-label="{date_label} {label}">{number}</a></td>')
+        if editions:
+            links = "".join(f'<a href="{url}" aria-label="{date_label} {label}">{label}</a>'
+                            for url, label in editions)
+            return f'<td><div class="archive-day archive-day-multiple">{number}{links}</div></td>'
+        return f'<td class="archive-no-issue">{number}</td>'
+
+    weekdays = "".join(f'<th scope="col">{day}</th>' for day in "一二三四五六日")
+    calendar = Calendar()
+    policy_link = ('<a href="govcn-policies.html">浏览中国政府网最新政策</a>'
+                   if (output / "govcn-policies.html").exists() else '')
+    for index, month in enumerate(months):
+        title = month_label(month)
+        month_links = []
+        for other in reversed(months):
+            current = ' aria-current="page"' if other == month else ""
+            month_links.append(f'<li><a href="{month_path(other)}"{current}>{month_label(other)}</a></li>')
+        earlier = (f'<a rel="prev" href="{month_path(months[index - 1])}">更早月份</a>'
+                   if index else '<span>更早月份</span>')
+        later = (f'<a rel="next" href="{month_path(months[index + 1])}">较新月份</a>'
+                 if index + 1 < len(months) else '<span>较新月份</span>')
+        weeks = calendar.monthdayscalendar(month.year, month.month)
+        rows = "".join("<tr>" + "".join(day_cell(month, day) for day in week) + "</tr>"
+                       for week in weeks)
+        content = f'''<h1>历史归档</h1>
+<p class="archive-intro">点击高亮日期，阅读当期内容。</p>{policy_link}
+<div class="archive-controls">{earlier}<h2 id="archive-month">{title}</h2>{later}</div>
+<details class="archive-months"><summary>选择月份</summary><ul>{''.join(month_links)}</ul></details>
+<table class="archive-calendar" aria-labelledby="archive-month">
+<thead><tr>{weekdays}</tr></thead><tbody>{rows}</tbody></table>'''
+        document = page(f"{title} · 历史归档", "archive", content, style, filename=month_path(month))
+        write(output / month_path(month), document)
+        if index + 1 == len(months):
+            write(output / "archive.html", document)
+
+
 def build(issue_dir, output, style):
     issues = {}
     for path in sorted(issue_dir.glob("*.json")):
@@ -307,15 +382,9 @@ def build(issue_dir, output, style):
                 f'<h1>{label}</h1>' + render_selected(newest, "推送文章" if push else "精选文章"))
     write(output / "today.html", page(label, "today", selected, style, push=push,
                                      filename="today.html" if production else None))
-    archive_links = "".join(
-        f'<li><a href="{issue_path(day)}"><time datetime="{day}">{day}</time></a></li>'
-        for day in sorted(existing, reverse=True)
-    )
-    archive = f'<h1>历史归档</h1><ul class="date-list">{archive_links}</ul>'
-    write(output / "archive.html", page("历史归档", "archive", archive, style, push=push,
-                                       filename="archive.html" if production else None))
     write(output / "index.html", render_brief(newest, style))
     print(f"Rendered latest issue {latest} and {len(existing)} archived issue(s) in {output}")
+    return issues
 
 
 def main():
@@ -325,17 +394,69 @@ def main():
     args = parser.parse_args()
     if args.output.resolve() == ROOT.parent:
         parser.error("请使用独立预览目录")
-    build(args.issues, args.output, (ROOT / "theme.css").read_text(encoding="utf-8-sig"))
-    build_reading(args.output)
+    style = (ROOT / "theme.css").read_text(encoding="utf-8-sig")
+    legacy = build(args.issues, args.output, style)
+    build_govcn_catalog(args.output, style)
+    build_reading(args.output, legacy)
+    build_archive(args.output, style)
 
 
-def build_reading(output):
+def legacy_reading(issue):
+    def source_section(item):
+        source = item['source']
+        host = urlsplit(item['url']).hostname or ''
+        if re.search(r'人民日报|经济日报|光明日报|求是|新华社', source):
+            return 0
+        return 1 if host.endswith('.gov.cn') or '政策文件' in item['type'] else 2
+
+    rows = [dict(title=item['title'], source=item['source'], published=item['published'], url=item['url'],
+                 type=item['type'], keywords=item.get('keywords', []), section=source_section(item),
+                 takeaway=item.get('core') or item.get('evidence_basis') or '暂未提取')
+            for item in [*issue['selected'], *issue['support']]]
+    start, end = issue['window_start'], issue['window_end']
+    caption = f'材料日期：{start}' if start == end else f'材料范围：{start} 至 {end}'
+    return dict(date=issue['date'], material=end, material_caption=caption, status='历史简报', items=rows)
+
+
+def add_miit_policies(readings):
+    source = ROOT.parent / 'data' / 'miit-policy-additions.json'
+    if not source.is_file():
+        return readings
+    issues = {issue['date']: issue for issue in readings}
+
+    def title_key(item):
+        return re.sub(r'[\W_]+', '', unicodedata.normalize('NFKC', item['title'])), item['published']
+
+    def url_key(item):
+        parts = urlsplit(item['url'])
+        return parts.hostname, parts.path
+
+    for item in json.loads(source.read_text(encoding='utf-8-sig')):
+        day = iso(item['published'])
+        url = urlsplit(item['url'])
+        if (item['section'] != 1 or item['source'] != '工业和信息化部' or url.scheme not in ('http', 'https') or
+                url.username or not (url.hostname or '').endswith('.gov.cn')):
+            raise ValueError('工信部政策补录包含无效条目')
+        edition = (day + timedelta(days=1)).isoformat()
+        issue = issues.setdefault(edition, dict(date=edition, material=day.isoformat(), status='历史补录', items=[]))
+        policies = issue['items']
+        for index, row in enumerate(policies):
+            shared_title = (row['section'] == 1 and row.get('source_rule') != 'miit_library' and
+                            title_key(row) == title_key(item))
+            if url_key(row) == url_key(item) or shared_title:
+                policies[index] = {**item, 'takeaway': item['takeaway'] if item['takeaway'] != '暂未提取' else row['takeaway']}
+                break
+        else:
+            policies.append(item)
+        policies.sort(key=lambda row: (row['section'], -iso(row['published']).toordinal()))
+    return list(issues.values())
+
+
+def build_reading(output, legacy=None):
     policy_path = ROOT.parent / "source-policy.json"
     source_policy = json.loads(policy_path.read_text(encoding="utf-8")) if policy_path.exists() else {}
     minimum = source_policy.get("minimum_articles_per_section", 5)
     folder = ROOT.parent / "reading-editions"
-    if not folder.exists():
-        return
     readings = []
     for path in sorted(folder.glob("*.json"), reverse=True):
         issue = json.loads(path.read_text(encoding="utf-8-sig"))
@@ -363,25 +484,73 @@ def build_reading(output):
             if any(host == domain or host.endswith("." + domain) for domain in source_policy.get("exclusion_domains", [])):
                 raise ValueError("阅读条目链接指向已排除来源")
         readings.append(issue)
+    current_dates = {issue['date'] for issue in readings}
+    legacy = legacy or {}
+    readings.extend(legacy_reading(issue) for day, issue in legacy.items() if day not in current_dates)
+    readings = add_miit_policies(readings)
+    readings.sort(key=lambda issue: issue['date'], reverse=True)
     if not readings:
         return
     template = (ROOT / "reading-template.html").read_text(encoding="utf-8")
-    old_days = sorted(p.stem.removeprefix("economic-brief-") for p in output.glob("economic-brief-*.html"))
-    links = [(x["date"], f'reading-{x["date"]}.html') for x in readings]
-    links += [(day, issue_path(day)) for day in old_days]
-    archive = "".join(f'<a style="display:inline-block;margin:8px;color:#195f48" href="{url}">{day}</a>' for day, url in sorted(links, reverse=True))
+    archive = '<a href="archive.html">打开归档日历</a>'
+    govcn_link = ('<p class="policy-link"><a href="govcn-policies.html">浏览中国政府网最新政策</a></p>'
+                  if (output / "govcn-policies.html").exists() else '')
+    if (output / "five-policy-coverage.html").is_file():
+        govcn_link += '<p class="policy-link"><a href="five-policy-coverage.html">查询五个机关的政策档案</a></p>'
+    date_options = "".join(f'<option>{issue["date"]}</option>' for issue in readings)
     for issue in readings:
-        data = [issue] + [x for x in readings if x["date"] != issue["date"]]
         counts = [sum(x["section"] == n for x in issue["items"]) for n in range(3)]
-        notice = f'主要材料日期 {issue["material"]} · 报刊 {counts[0]} 篇、中央部门 {counts[1]} 篇、机构媒体 {counts[2]} 篇。每板块目标至少{minimum}篇；近7天补充材料单独标注，保留真实发布日期。'
-        html = template.replace("__ISSUES__", json.dumps(data, ensure_ascii=False).replace("<", "\\u003c")).replace("__ARCHIVE__", archive).replace("__NOTICE__", escape(notice)).replace("__DATE__", issue["date"])
-        snapshot = output / f'reading-{issue["date"]}.html'
-        if not snapshot.exists():
-            write(snapshot, html)
+        overview = f'报刊 {counts[0]} 篇、中央部门 {counts[1]} 篇、机构媒体 {counts[2]} 篇。'
+        notice = f'主要材料日期 {issue["material"]} · {overview}每板块目标至少{minimum}篇。近7天补充材料单独标注，保留真实发布日期。'
+        if issue.get("status") == "历史简报":
+            notice = f'{overview}原刊保留当期综合观察和精选。'
+        if issue.get("status") == "历史补录":
+            missing = "、".join(f"{label} {minimum - count} 篇" for label, count in
+                              zip(("报刊", "中央部门", "机构媒体"), counts) if count < minimum)
+            notice = "历史补录。" + notice
+            if missing:
+                notice += f" 本期距目标还差 {missing}。"
+        selected = date_options.replace(f'<option>{issue["date"]}</option>',
+                                        f'<option selected>{issue["date"]}</option>', 1)
+        html = (template.replace("__ISSUE__", json.dumps(issue, ensure_ascii=False).replace("<", "\\u003c"))
+                .replace("__READING_DATES__", selected).replace("__ARCHIVE__", archive)
+                .replace("__GOVCN_LINK__", govcn_link)
+                .replace("__NOTICE__", escape(notice)).replace("__DATE__", issue["date"]))
+        day = issue['date']
+        snapshot = output / f'reading-{day}.html'
+        if day in current_dates and not snapshot.exists():
+            write(snapshot, html.replace("__ORIGINAL_ISSUE__", ''))
+        originals = []
+        if day in legacy:
+            originals.append(f'<a href="{issue_path(day)}">查看原刊简报</a>')
+        if day in current_dates:
+            originals.append(f'<a href="{snapshot.name}">查看原刊阅读页</a>')
+        document = html.replace("__ORIGINAL_ISSUE__", ''.join(originals))
+        write(output / f'issue-{day}.html', document)
         if issue == readings[0]:
-            write(output / "index.html", html)
-            write(output / "today.html", html)
-            write(output / "archive.html", page("历史归档", "archive", '<h1>历史归档</h1>' + archive, (ROOT / "theme.css").read_text(encoding="utf-8-sig")))
+            write(output / "index.html", document)
+            write(output / "today.html", document)
+
+
+def build_govcn_catalog(output, style):
+    index = ROOT.parent / "data" / "govcn-policy-index.json"
+    if not index.is_file():
+        return
+    records = json.loads(index.read_text(encoding="utf-8-sig"))
+    if len({item['url'] for item in records}) != len(records):
+        raise ValueError("中国政府网政策目录存在重复链接")
+    for item in records:
+        iso(item['published'])
+        link = urlsplit(item['url'])
+        if (link.scheme not in ('http', 'https') or link.username or not link.hostname or
+                not (link.hostname == 'gov.cn' or link.hostname.endswith('.gov.cn'))):
+            raise ValueError("中国政府网政策目录包含无效链接")
+    records.sort(key=lambda item: item['published'], reverse=True)
+    template = (ROOT / "govcn-policy-catalog.html").read_text(encoding="utf-8")
+    data = json.dumps(records, ensure_ascii=False).replace("<", "\\u003c")
+    document = page("中国政府网最新政策", "govcn-policy", template.replace("__GOV_POLICY_RECORDS__", data),
+                    style, filename="govcn-policies.html")
+    write(output / "govcn-policies.html", document)
 
 
 if __name__ == "__main__":

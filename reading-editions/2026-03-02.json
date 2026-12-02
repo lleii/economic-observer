@@ -1,0 +1,21 @@
+{
+  "date": "2026-03-02",
+  "material": "2026-03-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中办印发关于做好“七一勋章”提名和全国“两优一先”推荐工作的通知",
+      "source": "中国政府网",
+      "published": "2026-03-01",
+      "url": "https://www.gov.cn/zhengce/202603/content_7060147.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《通知》指出，党中央决定，在中国共产党成立105周年之际，以中共中央名义颁授“七一勋章”，表彰全国优秀共产党员、全国优秀党务工作者和全国先进基层党组织。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

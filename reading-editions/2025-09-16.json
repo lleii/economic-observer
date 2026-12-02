@@ -1,0 +1,70 @@
+{
+  "date": "2025-09-16",
+  "material": "2025-09-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "贯通高校科技成果转化全链路（创新谈）",
+      "source": "人民日报",
+      "published": "2025-09-15",
+      "url": "https://www.peopleapp.com/column/30050267925-500007090248",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，科技创新与产业创新进入“量质齐升”发展阶段，但高校科技成果转化仍然存在转化基础较薄弱、转化资源不聚集、转化服务专业性不强等问题。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】网络基础设施筑起数字经济新底座",
+      "source": "光明日报",
+      "published": "2025-09-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-09/15/nw.D110000gmrb_20250915_4-02.htm",
+      "keywords": [
+        "数字经济",
+        "数字技术",
+        "数字化转型",
+        "数据要素"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "最大网络基础设施的建成有助于我国突破关键技术的“卡脖子”困境，形成自主可控的核心技术优势，建立起数字经济产业的第二创新生态。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "外国驻华外交领事机构中国籍雇员管理条例",
+      "source": "中国政府网",
+      "published": "2025-09-15",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7040749.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《外国驻华外交领事机构中国籍雇员管理条例》已经2025年7月31日国务院第65次常务会议通过，现予公布，自2026年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于进一步加强旅游市场综合监管的通知",
+      "source": "中国政府网",
+      "published": "2025-09-15",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7040751.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "数字化转型"
+      ],
+      "takeaway": "围绕旅游经营事前事中事后全流程监管，文化和旅游部牵头负责旅游市场综合监管的统筹、协调等工作。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

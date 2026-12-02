@@ -1,0 +1,70 @@
+{
+  "date": "2024-08-16",
+  "material": "2024-08-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "激活数据要素 推动新质生产力发展",
+      "source": "光明日报",
+      "published": "2024-08-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-08/15/nw.D110000gmrb_20240815_2-15.htm",
+      "keywords": [
+        "数据要素",
+        "新质生产力",
+        "数字经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "充分运用数字技术和数据要素，加快实现我国高水平科技自立自强，打好关键核心技术攻坚战，对于发展新质生产力十分重要。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "欧盟加强人工智能应用规范",
+      "source": "人民日报",
+      "published": "2024-08-15",
+      "url": "https://www.peopleapp.com/column/30046248830-500005672564",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "该法案规定，聊天机器人等人工智能系统必须明确告知用户他们在与机器互动，人工智能技术提供商必须确保合成的音频、视频、文本和图像内容能够被检测为人工智能生成的内容。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "大模型如何抢抓“新风口”",
+      "source": "光明日报",
+      "published": "2024-08-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-08/15/nw.D110000gmrb_20240815_1-15.htm",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "产业经济",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "截至目前，我国已完成备案并上线能为公众提供服务的生成式人工智能服务大模型180多个。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "为科技创新注入金融动能",
+      "source": "人民日报",
+      "published": "2024-08-15",
+      "url": "https://www.peopleapp.com/column/30046248816-500005672550",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

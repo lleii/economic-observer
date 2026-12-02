@@ -1,0 +1,37 @@
+{
+  "date": "2024-05-11",
+  "material": "2024-05-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "强化科技创新和产业创新深度融合 积极培育和发展新质生产力",
+      "source": "人民日报",
+      "published": "2024-05-10",
+      "url": "https://www.peopleapp.com/column/30044786766-500005384190",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "他表示，要深化产学研协同创新，强化企业在科技创新中的主体地位，提高科技成果转化和产业化水平。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于核定公布南海西北陆坡一号、二号沉船水下文物保护区的批复",
+      "source": "中国政府网",
+      "published": "2024-05-10",
+      "url": "https://www.gov.cn/zhengce/content/202405/content_6950281.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你部关于报请核定公布南海西北陆坡一号、二号沉船水下文物保护区的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

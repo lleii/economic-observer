@@ -1,0 +1,74 @@
+{
+  "date": "2024-11-28",
+  "material": "2024-11-27",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "华为云：构筑AI技术生态 助推智能经济发展",
+      "source": "人民日报",
+      "published": "2024-11-27",
+      "url": "https://www.peopleapp.com/column/30047496804-500005952717",
+      "keywords": [
+        "数字经济",
+        "智能经济",
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "华为云高度关注智能经济发展趋势，提前布局、向深发力，探索AI技术和应用的最前沿，着力抢占新一轮科技革命的先机。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "韩正出席第二届中国国际供应链促进博览会开幕式并致辞",
+      "source": "人民日报",
+      "published": "2024-11-27",
+      "url": "https://www.peopleapp.com/column/30047496749-500005952662",
+      "keywords": [
+        "供应链",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "韩正表示，习近平主席指出，维护全球产业链供应链韧性和稳定是推动世界经济发展的重要保障。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "科技创新和技术改造贷款加速落地",
+      "source": "人民日报",
+      "published": "2024-11-27",
+      "url": "https://www.peopleapp.com/column/30047496773-500005952686",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年4月，中国人民银行联合科技部等部门设立5000亿元科技创新和技术改造再贷款。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《有效降低全社会物流成本行动方案》",
+      "source": "中国政府网",
+      "published": "2024-11-27",
+      "url": "https://www.gov.cn/zhengce/202411/content_6989623.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "供应链",
+        "数字化转型",
+        "产业经济"
+      ],
+      "takeaway": "降低全社会物流成本是提高经济运行效率的重要举措，对构建高水平社会主义市场经济体制、加快构建新发展格局、推动高质量发展具有重要意义。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

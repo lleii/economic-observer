@@ -1,0 +1,74 @@
+{
+  "date": "2026-06-30",
+  "material": "2026-06-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让供应链成为共赢链",
+      "source": "人民日报",
+      "published": "2026-06-29",
+      "url": "https://www.peopleapp.com/column/30052512119-500007569841",
+      "keywords": [
+        "供应链",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "链博会已不仅是全球产业链供应链最新成果集中展示的平台，也成为外国企业连接中国机遇的窗口。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "当机器人取代铁锹（纵横）",
+      "source": "人民日报",
+      "published": "2026-06-29",
+      "url": "https://www.peopleapp.com/column/30052512075-500007569797",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "前不久的世界防治荒漠化与干旱日，一段视频火了——画面中，一台台机器人驶入沙海，竟像插秧机一样在沙漠里自动作业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "为全球供应链提供超大规模市场机遇（专家观点）",
+      "source": "人民日报",
+      "published": "2026-06-29",
+      "url": "https://www.peopleapp.com/column/30052512120-500007569842",
+      "keywords": [
+        "供应链",
+        "人工智能",
+        "企业创新",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为全球首个以供应链为主题的国家级展会，不断扩大的“朋友圈”、更强更足的“国际范”成为链博会与国家开放战略同频共振的生动写照。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于印发《教育发展“十五五”规划》的通知",
+      "source": "中国政府网",
+      "published": "2026-06-29",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7073640.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "供应链",
+        "产业经济"
+      ],
+      "takeaway": "为加快建设教育强国，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》和《教育强国建设规划纲要（2024—2035年）》，制定本规划。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

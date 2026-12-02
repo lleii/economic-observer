@@ -1,0 +1,55 @@
+{
+  "date": "2025-02-22",
+  "material": "2025-02-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "世界互联网大会人工智能专委会召开“人工智能赋能科学研究”研讨会",
+      "source": "人民日报",
+      "published": "2025-02-21",
+      "url": "https://www.peopleapp.com/column/30048313756-500006103138",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在科研领域，人工智能以数据为驱动、以模型为载体，正成为科学研究的加速器、技术创新的孵化器，开创了科研的新范式。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "加大人工智能人才支持力度",
+      "source": "人民日报",
+      "published": "2025-02-20",
+      "url": "https://www.peopleapp.com/column/30048304207-500006100983",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "国家数据局综合司 公安部办公厅关于印发《全国数据资源统计调查制度》的通知",
+      "source": "国家数据局",
+      "published": "2025-02-21",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0221/20250221142127617666200_pc.html",
+      "keywords": [
+        "数据要素",
+        "数字技术"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "一、报送时间和方式 1.本年度全国数据资源统计调查工作开展时间为2025年2月18日至3月14日。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

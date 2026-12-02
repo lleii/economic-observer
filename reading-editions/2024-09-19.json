@@ -1,0 +1,89 @@
+{
+  "date": "2024-09-19",
+  "material": "2024-09-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "破解高校科技成果转化难题",
+      "source": "光明日报",
+      "published": "2024-09-18",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-09/18/nw.D110000gmrb_20240918_2-08.htm",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "教育部以此为契机，提出以区域中心为枢纽、国家大学科技园为节点的‘中心+节点’高校科技成果转化体系的总体设想，将探索建设区域中心作为其中关键一环。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "发展数字经济意义重大（专题深思）",
+      "source": "人民日报",
+      "published": "2024-09-18",
+      "url": "https://www.peopleapp.com/column/30046637839-500005764041",
+      "keywords": [
+        "数字经济",
+        "数据要素",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "数字经济是以数据资源为关键要素，以现代信息网络为主要载体，以信息通信技术融合应用、全要素数字化转型为重要推动力的新经济形态。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【新闻随笔】用科技创新惠农兴农",
+      "source": "光明日报",
+      "published": "2024-09-18",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-09/18/nw.D110000gmrb_20240918_5-02.htm",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "产业经济",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "农业科技创新具有较强的应用性，要避免科研、生产“两张皮”，必须坚持面向国家战略需要、面向产业发展需要的研究导向。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "海南澄迈：加快培育发展新质生产力 推动县域经济高质量发展",
+      "source": "人民日报",
+      "published": "2024-09-18",
+      "url": "https://www.peopleapp.com/column/30046637836-500005764038",
+      "keywords": [
+        "新质生产力",
+        "数字经济",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《南京市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-09-18",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6975141.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《南京市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2024-05-24",
+  "material": "2024-05-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "光明乳业 发布系列创新产品 加速科研成果转化",
+      "source": "人民日报",
+      "published": "2024-05-23",
+      "url": "https://www.peopleapp.com/column/30044988404-500005425207",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "10多年来，光明乳业将企业优势资源与实验室研发资源结合，坚持“把论文写在产品上、研究做在工程中、成果转化在企业里”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】用好科技创新，丰富百姓餐桌",
+      "source": "光明日报",
+      "published": "2024-05-23",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-05/23/nw.D110000gmrb_20240523_3-02.htm",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "践行大食物观，就需要从科技创新方面找出路，通过科技创新提效率、扩来源、转方式，向森林要食物，向江河湖海要食物，向多维空间要“增量”。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "今年财政部将实施科技创新专项担保计划",
+      "source": "人民日报",
+      "published": "2024-05-23",
+      "url": "https://www.peopleapp.com/column/30044988362-500005425167",
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《新疆维吾尔自治区国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-05-23",
+      "url": "https://www.gov.cn/zhengce/content/202405/content_6953211.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "你们关于报请批准《新疆维吾尔自治区国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-07-12",
+  "material": "2026-07-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "科技创新助推数字化金融普惠发展",
+      "source": "人民日报",
+      "published": "2026-07-11",
+      "url": "https://www.peopleapp.com/column/30052625374-500007591091",
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为深化金融改革的产物，微众银行自诞生之日起便确立了“让金融普惠大众”的目标，致力于通过科技创新，破解金融服务不平衡、不充分的难题。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "加快推进“人工智能+人社”应用发展",
+      "source": "人民日报",
+      "published": "2026-07-11",
+      "url": "https://www.peopleapp.com/column/30052625358-500007591075",
+      "keywords": [
+        "人工智能",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

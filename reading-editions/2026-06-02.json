@@ -1,0 +1,55 @@
+{
+  "date": "2026-06-02",
+  "material": "2026-06-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动人工智能成为中美合作的新疆域（钟声）",
+      "source": "人民日报",
+      "published": "2026-06-01",
+      "url": "https://www.peopleapp.com/column/30052276584-500007522359",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "人工智能治理"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "在智能变革加速到来的背景下，中国和美国能否在人工智能领域加强交流合作，既关乎推动人工智能技术升级与应用普及，也关乎有效应对随之而来的风险挑战。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "全国一体化算力网怎么建（经济新方位·精准发力建好“六张网”）",
+      "source": "人民日报",
+      "published": "2026-06-01",
+      "url": "https://www.peopleapp.com/column/30052276577-500007522352",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "“十五五”规划纲要提出，深入推进东数西算工程，构建多层次算力设施体系和全国一体化算力网。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于对外投资的规定",
+      "source": "中国政府网",
+      "published": "2026-06-01",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7070755.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "数据治理"
+      ],
+      "takeaway": "《国务院关于对外投资的规定》已经2026年4月17日国务院第83次常务会议通过，现予公布，自2026年7月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

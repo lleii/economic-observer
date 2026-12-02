@@ -1,0 +1,23 @@
+{
+  "date": "2024-04-27",
+  "material": "2024-04-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国际邮轮在中华人民共和国港口靠港补给的规定",
+      "source": "中国政府网",
+      "published": "2024-04-26",
+      "url": "https://www.gov.cn/zhengce/content/202404/content_6947737.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能"
+      ],
+      "takeaway": "《国际邮轮在中华人民共和国港口靠港补给的规定》已经2024年3月22日国务院第29次常务会议通过，现予公布，自2024年6月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

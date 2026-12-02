@@ -1,0 +1,70 @@
+{
+  "date": "2026-01-06",
+  "material": "2026-01-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "加强安全监管，促进人工智能健康发展（法治聚焦）",
+      "source": "人民日报",
+      "published": "2026-01-05",
+      "url": "https://www.peopleapp.com/column/30051137855-500007290928",
+      "keywords": [
+        "人工智能",
+        "数据要素",
+        "智能技术",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中央网信办网络法治局有关负责人表示，本次修法回应现实关切，明确支持人工智能发展的措施和安全规定，优化网络安全法律责任，有助于积极应对网络安全风险挑战。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "创新创造催生新质生产力（新年谈“新”·五位科技工作者谈创新发展）",
+      "source": "人民日报",
+      "published": "2026-01-05",
+      "url": "https://www.peopleapp.com/column/30051137891-500007290964",
+      "keywords": [
+        "新质生产力",
+        "人工智能",
+        "企业创新",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "牵住科技创新这个“牛鼻子”，更多推动生产方式变革、赋能人民美好生活的新质生产力将加速汇聚，为高质量发展提供澎湃动力。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国—金砖国家新质生产力研究中心启动",
+      "source": "人民日报",
+      "published": "2026-01-05",
+      "url": "https://www.peopleapp.com/column/30051137825-500007290898",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者温竞华）记者4日从科技部获悉：中国—金砖国家新质生产力研究中心日前在京启动。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《国家低温雨雪冰冻灾害应急预案》的通知",
+      "source": "中国政府网",
+      "published": "2026-01-05",
+      "url": "https://www.gov.cn/zhengce/content/202601/content_7053944.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国家低温雨雪冰冻灾害应急预案》已经国务院同意，现印发给你们，请结合实际认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

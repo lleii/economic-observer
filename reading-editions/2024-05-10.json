@@ -1,0 +1,86 @@
+{
+  "date": "2024-05-10",
+  "material": "2024-05-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "百度智能云携手上海交通大学 探索大模型科研应用 助力“人工智能驱动的科学研究”",
+      "source": "人民日报",
+      "published": "2024-05-09",
+      "url": "https://www.peopleapp.com/column/30044770632-500005380666",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "算力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "Science科学数据开源开放平台，将大模型和科学研究紧密结合，助力推动前沿科技创新，构建人工智能支撑基础和前沿科学研究的新范式。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "发展新质生产力是推动高质量发展的内在要求和重要着力点（人民要论）",
+      "source": "人民日报",
+      "published": "2024-05-09",
+      "url": "https://www.peopleapp.com/column/30044770611-500005380645",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "去年以来，习近平总书记围绕新质生产力作出一系列重要论述，强调“发展新质生产力是推动高质量发展的内在要求和重要着力点”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "防范发展新质生产力中的认识误区",
+      "source": "人民日报",
+      "published": "2024-05-09",
+      "url": "https://www.peopleapp.com/column/30044770596-500005380630",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于印发《国务院2024年度立法工作计划》的通知",
+      "source": "中国政府网",
+      "published": "2024-05-09",
+      "url": "https://www.gov.cn/zhengce/content/202405/content_6950093.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "数据治理"
+      ],
+      "takeaway": "《国务院2024年度立法工作计划》已经党中央、国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于调整完善工业产品生产许可证管理目录的决定",
+      "source": "中国政府网",
+      "published": "2024-05-09",
+      "url": "https://www.gov.cn/zhengce/content/202405/content_6950015.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "调整后，实施工业产品生产许可证管理的产品共计14类27个品种，由省级工业产品生产许可证主管部门负责实施，相关审批权限不得下放。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

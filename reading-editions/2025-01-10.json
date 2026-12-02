@@ -1,0 +1,91 @@
+{
+  "date": "2025-01-10",
+  "material": "2025-01-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "为数字经济筑牢人才之基（议政建言）",
+      "source": "人民日报",
+      "published": "2025-01-09",
+      "url": "https://www.peopleapp.com/column/30047961307-500006040079",
+      "keywords": [
+        "数字经济",
+        "数字化转型",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "但我们也要看到，我国数字人才队伍建设仍面临人才缺口大、人才素质与数字产业岗位需求不匹配、企业数字化转型缺乏专业对口人才等问题，筑牢数字经济人才之基任重而道远。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "上海推进“人工智能+”行动",
+      "source": "人民日报",
+      "published": "2025-01-09",
+      "url": "https://www.peopleapp.com/column/30047961271-500006040043",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "产业经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "上海徐汇区抓住人工智能技术变革趋势和产业风口，构建了“一核引领、三圈辐射、多点支撑”的人工智能产业发展新格局。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《厦门市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-09",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6997452.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《厦门市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《郑州市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-09",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6997450.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《郑州市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《长春市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-09",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6997448.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《长春市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

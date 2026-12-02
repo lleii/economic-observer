@@ -1,0 +1,54 @@
+{
+  "date": "2026-01-29",
+  "material": "2026-01-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国将高水平推进三大国际科技创新中心建设",
+      "source": "光明日报",
+      "published": "2026-01-28",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202601/28/content_5056.html",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2026年，我国将高水平推进三大国际科技创新中心建设，加快建设区域科技创新中心，打造辐射带动区域高质量发展的创新增长极，因地制宜发展新质生产力。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以人为本、充满活力的科技创新国度（我眼中的中国）",
+      "source": "人民日报",
+      "published": "2026-01-28",
+      "url": "https://www.peopleapp.com/column/30051316197-500007328676",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于印发《政务移动互联网应用程序规范化管理办法》的通知",
+      "source": "中国政府网",
+      "published": "2026-01-28",
+      "url": "https://www.gov.cn/zhengce/content/202601/content_7056374.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数据安全"
+      ],
+      "takeaway": "《政务移动互联网应用程序规范化管理办法》已经国务院同意，现印发给你们，请结合实际认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "date": "2024-11-14",
+  "material": "2024-11-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "一家企业和中试平台的双向奔赴（走进产业地标·在高新区感受新质生产力）",
+      "source": "人民日报",
+      "published": "2024-11-13",
+      "url": "https://www.peopleapp.com/column/30047329640-500005911683",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "记者日前走进其中的4家高新区，了解当地以科技创新推动产业创新的做法与成效，感受新质生产力蓬勃发展的良好态势。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《宁波市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-11-13",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6986717.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《宁波市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《南宁市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-11-13",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6986715.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《南宁市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《青岛市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-11-13",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6986713.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《青岛市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《中国（浙江）自由贸易试验区大宗商品资源配置枢纽建设方案》的批复",
+      "source": "中国政府网",
+      "published": "2024-11-13",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6986711.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于《中国（浙江）自由贸易试验区大宗商品资源配置枢纽建设方案》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

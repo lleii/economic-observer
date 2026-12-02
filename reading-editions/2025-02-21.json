@@ -1,0 +1,83 @@
+{
+  "date": "2025-02-21",
+  "material": "2025-02-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国家公共数据资源登记平台将上线",
+      "source": "人民日报",
+      "published": "2025-02-20",
+      "url": "https://www.peopleapp.com/column/30048304220-500006100996",
+      "keywords": [
+        "数据要素",
+        "公共数据"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "【光明论坛】推进科技创新与产业创新深度融合",
+      "source": "光明日报",
+      "published": "2025-02-20",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-02/20/nw.D110000gmrb_20250220_2-02.htm",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "供应链",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "类似企业的创新实践表明，强化企业创新主体地位、构建“投入—产出—转化”的良性循环机制是推动科技创新与产业创新深度融合的关键所在。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“人工智能+”，如何加速跑（议政）",
+      "source": "人民日报",
+      "published": "2025-02-20",
+      "url": "https://www.peopleapp.com/column/30048304257-500006101033",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "智能经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "图①：2024世界人工智能大会暨人工智能全球治理高级别会议召开期间，工作人员在展示手势控制机器人操作流程。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "科技创新和制度创新双轮驱动新旧动能转换（深入学习贯彻习近平新时代中国特色社会主义思想）",
+      "source": "人民日报",
+      "published": "2025-02-20",
+      "url": "https://www.peopleapp.com/column/30048304203-500006100979",
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国内首个人工智能儿科医生正式“上岗”",
+      "source": "人民日报",
+      "published": "2025-02-20",
+      "url": "https://www.peopleapp.com/column/30048304211-500006100987",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

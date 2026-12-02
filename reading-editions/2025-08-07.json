@@ -1,0 +1,70 @@
+{
+  "date": "2025-08-07",
+  "material": "2025-08-06",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "非洲国家加快农业数字化转型（国际视点）",
+      "source": "人民日报",
+      "published": "2025-08-06",
+      "url": "https://www.peopleapp.com/column/30049890525-500006418697",
+      "keywords": [
+        "数字化转型",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，不少非洲国家农业数字化转型的步伐持续加快，数字技术正深刻改变着这片大陆的农业生态。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以普惠包容的人工智能发展和治理弥合数字鸿沟",
+      "source": "人民日报",
+      "published": "2025-08-06",
+      "url": "https://www.peopleapp.com/column/30049890500-500006418672",
+      "keywords": [
+        "人工智能",
+        "数字技术",
+        "智能技术",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "随着新一轮科技革命和产业变革兴起和演化，以人工智能为代表的数字技术迅猛发展，深刻影响着全球政治经济格局的演进。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“技术创新是企业的命根子”（记者手记）",
+      "source": "人民日报",
+      "published": "2025-08-06",
+      "url": "https://www.peopleapp.com/column/30049890538-500006418710",
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《整治形式主义为基层减负若干规定》",
+      "source": "中国政府网",
+      "published": "2025-08-06",
+      "url": "https://www.gov.cn/zhengce/202508/content_7035439.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "基层是贯彻落实党中央决策部署的“最后一公里”，不能被形式主义、官僚主义束缚手脚。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

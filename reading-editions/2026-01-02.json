@@ -1,0 +1,40 @@
+{
+  "date": "2026-01-02",
+  "material": "2026-01-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "一套人工智能巡园系统推广超200万亩（经济新方位·新场景新动能）",
+      "source": "人民日报",
+      "published": "2025-12-30",
+      "url": "https://www.peopleapp.com/column/30051096842-500007281991",
+      "keywords": [
+        "人工智能",
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "前11月数字经济核心产业销售收入同比增10%",
+      "source": "人民日报",
+      "published": "2025-12-26",
+      "url": "https://www.peopleapp.com/column/30051071212-500007275887",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    }
+  ]
+}

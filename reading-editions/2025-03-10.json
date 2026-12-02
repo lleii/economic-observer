@@ -1,0 +1,52 @@
+{
+  "date": "2025-03-10",
+  "material": "2025-03-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "人工智能助手成报道“搭子”（两会V现扬）",
+      "source": "人民日报",
+      "published": "2025-03-09",
+      "url": "https://www.peopleapp.com/column/30048458388-500006133396",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为一名参与全国两会报道的摄影记者，以往我主要根据个人经验选择拍摄点位和角度，这次人工智能（AI）助手成了我的报道“搭子”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "加快建设创新浙江 因地制宜发展新质生产力",
+      "source": "人民日报",
+      "published": "2025-03-09",
+      "url": "https://www.peopleapp.com/column/30048458384-500006133392",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中国平安：数字化转型提升服务质效 金融科技助力高质量发展",
+      "source": "人民日报",
+      "published": "2025-03-09",
+      "url": "https://www.peopleapp.com/column/30048458395-500006133403",
+      "keywords": [
+        "数字化转型",
+        "数字技术",
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

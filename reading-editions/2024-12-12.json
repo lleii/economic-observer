@@ -1,0 +1,67 @@
+{
+  "date": "2024-12-12",
+  "material": "2024-12-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "全球机器人产业加快创新发展（国际视点）",
+      "source": "人民日报",
+      "published": "2024-12-11",
+      "url": "https://www.peopleapp.com/column/30047657174-500005984919",
+      "keywords": [
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "业内人士认为，当前全球机器人产业创新活跃，具有很大市场潜力和发展空间，预计未来仍将保持发展势头。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "新质生产力稳步发展​",
+      "source": "人民日报",
+      "published": "2024-12-11",
+      "url": "https://www.peopleapp.com/column/30047657109-500005984854",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "12月9日召开的中共中央政治局会议强调，要以科技创新引领新质生产力发展，建设现代化产业体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《中国遏制与防治艾滋病规划（2024—2030年）》的通知",
+      "source": "中国政府网",
+      "published": "2024-12-11",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6992032.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《中国遏制与防治艾滋病规划（2024—2030年）》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于同意《浙江省义乌市深化国际贸易综合改革总体方案》的函",
+      "source": "中国政府网",
+      "published": "2024-12-11",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6992025.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "一、国务院原则同意《浙江省义乌市深化国际贸易综合改革总体方案》（以下简称《方案》），请认真组织实施。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

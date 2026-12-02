@@ -1,0 +1,37 @@
+{
+  "date": "2025-08-12",
+  "material": "2025-08-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "机器人又学了哪些新本领（经济聚焦）",
+      "source": "人民日报",
+      "published": "2025-08-11",
+      "url": "https://www.peopleapp.com/column/30049936021-500006427560",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "随着信息化、工业化不断融合，以机器人科技为代表的智能产业蓬勃兴起，前景广阔、潜力巨大，正以前所未有的广度和深度融入生产生活。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央印发《中国共产党党校（行政学院）工作条例》",
+      "source": "中国政府网",
+      "published": "2025-08-11",
+      "url": "https://www.gov.cn/zhengce/202508/content_7036045.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "各级党校（行政学院）要认真贯彻落实《条例》，坚持党校姓党根本原则，自觉服务党和国家工作大局，更好为党育才、为党献策，推动新时代党校（行政学院）事业高质量发展。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

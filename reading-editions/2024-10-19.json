@@ -1,0 +1,52 @@
+{
+  "date": "2024-10-19",
+  "material": "2024-10-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "弘扬科学精神积极投身科技创新 为促进中外科技交流推动科技进步贡献青春力量",
+      "source": "人民日报",
+      "published": "2024-10-18",
+      "url": "https://www.peopleapp.com/column/30047006336-500005842164",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "希望你们弘扬科学精神，积极投身科技创新，为促进中外科技交流、推动科技进步贡献青春力量。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "河北算力缘何“跑得快”",
+      "source": "光明日报",
+      "published": "2024-10-18",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-10/18/nw.D110000gmrb_20241018_1-08.htm",
+      "keywords": [
+        "算力",
+        "数字经济",
+        "人工智能",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于解决拖欠企业账款问题的意见》",
+      "source": "中国政府网",
+      "published": "2024-10-18",
+      "url": "https://www.gov.cn/zhengce/202410/content_6981402.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "要健全防范化解大型企业拖欠中小企业账款的制度机制，并加强执法监督。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

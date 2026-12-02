@@ -1,0 +1,82 @@
+{
+  "date": "2026-01-30",
+  "material": "2026-01-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "辽宁推行科技成果转化尽职免责机制",
+      "source": "人民日报",
+      "published": "2026-01-29",
+      "url": "https://www.peopleapp.com/column/30051324465-500007330371",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "辽宁将尽职免责机制与成果转化收益分配、职称评审、绩效考核、评优评先等激励政策衔接，让科研人员能在转化失败时得到保护，也能在转化成功时获得回报。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "探访全国首家人形机器人7S店（奋进“十五五”·一线见闻）",
+      "source": "人民日报",
+      "published": "2026-01-29",
+      "url": "https://www.peopleapp.com/column/30051324450-500007330356",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "湖北武汉，上午10点，两台1.3米高的人形机器人准时行动起来：踩准节拍，旋转跳动。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "提升国有企业创新能力（深入学习贯彻习近平新时代中国特色社会主义思想·学习《习近平经济文选》第一卷专家谈）",
+      "source": "人民日报",
+      "published": "2026-01-29",
+      "url": "https://www.peopleapp.com/column/30051324493-500007330399",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于同意将湖南省芷江侗族自治县列为国家历史文化名城的批复",
+      "source": "中国政府网",
+      "published": "2026-01-29",
+      "url": "https://www.gov.cn/zhengce/content/202601/content_7056519.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "芷江侗族自治县历史悠久、文化厚重，文化遗产资源丰富，传统格局和历史风貌保存较好，地域特色鲜明，具有重要的历史文化价值。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《加快培育服务消费新增长点工作方案》的通知",
+      "source": "中国政府网",
+      "published": "2026-01-29",
+      "url": "https://www.gov.cn/zhengce/content/202601/content_7056518.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新"
+      ],
+      "takeaway": "《加快培育服务消费新增长点工作方案》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

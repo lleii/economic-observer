@@ -1,0 +1,73 @@
+{
+  "date": "2024-01-24",
+  "material": "2024-01-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以数字经济高质量发展促进共同富裕",
+      "source": "光明日报",
+      "published": "2024-01-23",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-01/23/nw.D110000gmrb_20240123_2-11.htm",
+      "keywords": [
+        "数字经济",
+        "数据要素",
+        "数字技术",
+        "数字化转型"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "在数字经济时代，对数据的应用和驾驭能力是数字化转型的关键，相关产业链各环节都需有数据管理与运营机制的良好支撑，以解决数据存储、流通、应用等一系列问题。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "党建赋能产业链",
+      "source": "人民日报",
+      "published": "2024-01-23",
+      "url": "https://www.peopleapp.com/column/30035430280-500005136983",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《云南省国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-01-23",
+      "url": "https://www.gov.cn/zhengce/content/202401/content_6927716.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "takeaway": "你们关于报请批准《云南省国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《四川省国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-01-23",
+      "url": "https://www.gov.cn/zhengce/content/202401/content_6927711.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "takeaway": "你们关于报请批准《四川省国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

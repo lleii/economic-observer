@@ -1,0 +1,74 @@
+{
+  "date": "2024-02-10",
+  "material": "2024-02-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明论坛】围绕发展新质生产力布局产业链",
+      "source": "光明日报",
+      "published": "2024-02-09",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-02/09/nw.D110000gmrb_20240209_1-10.htm",
+      "keywords": [
+        "供应链",
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "作为产业链上的“领头雁”，链主企业是产业创新的主体，更是推动新质生产力发展的主力军。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《北京城市副中心建设国家绿色发展示范区实施方案》的批复",
+      "source": "中国政府网",
+      "published": "2024-02-09",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6931110.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "国家发展改革委《关于报送〈北京城市副中心建设国家绿色发展示范区实施方案〉的请示》（发改环资〔2023〕1214号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《长江经济带—长江流域国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-02-09",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6931103.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "takeaway": "你部关于报请批准《长江经济带—长江流域国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于加快构建废弃物循环利用体系的意见",
+      "source": "中国政府网",
+      "published": "2024-02-09",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6931079.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "智能技术",
+        "供应链"
+      ],
+      "takeaway": "构建废弃物循环利用体系是实施全面节约战略、保障国家资源安全、积极稳妥推进碳达峰碳中和、加快发展方式绿色转型的重要举措。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

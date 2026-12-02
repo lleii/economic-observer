@@ -1,0 +1,68 @@
+{
+  "date": "2026-08-19",
+  "material": "2026-08-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让人工智能这匹千里马跑得又快又稳（新知新觉）",
+      "source": "人民日报",
+      "published": "2026-08-18",
+      "url": "https://www.peopleapp.com/column/30052953768-500007654726",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "同时，人工智能技术正在广泛渗透到经济社会发展各领域，成为推动新一轮科技革命和产业变革加速发展、培育和发展新质生产力的核心引擎。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】激励更多有志青年勇挑科技创新大梁",
+      "source": "光明日报",
+      "published": "2026-08-18",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/18/content_22492.html",
+      "keywords": [
+        "企业创新",
+        "算力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "只有让青年在“无人区”敢拼、在“深水区”敢闯、在“卡脖子”处敢做，才能在科技创新下一个阶段拥有“说了算”的底气。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "2056台机器人将在北京同场竞技",
+      "source": "光明日报",
+      "published": "2026-08-18",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/18/content_22476.html",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "赛事期间，来自六大洲、16个国家的666支队伍、2056台机器人将同台竞技，为观众带来一场科技盛宴。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于修改《住房公积金管理条例》的决定",
+      "source": "中国政府网",
+      "published": "2026-08-18",
+      "url": "https://www.gov.cn/zhengce/content/202608/content_7078477.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改〈住房公积金管理条例〉的决定》已经2026年7月31日国务院第93次常务会议通过，现予公布，自2026年9月20日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

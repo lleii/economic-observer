@@ -1,0 +1,84 @@
+{
+  "date": "2024-03-30",
+  "material": "2024-03-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "金黄玉米串起“黄金产业”（经济聚焦·农业全产业链标准化）",
+      "source": "人民日报",
+      "published": "2024-03-29",
+      "url": "https://www.peopleapp.com/column/30044118228-500005262193",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "立足优质种业资源和地理条件优势，吉林长春公主岭市积极推进玉米全产业链标准化建设。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】加快创新型人才培养 赋能新质生产力发展",
+      "source": "光明日报",
+      "published": "2024-03-29",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-03/29/nw.D110000gmrb_20240329_1-02.htm",
+      "keywords": [
+        "新质生产力",
+        "人工智能",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "新质生产力是以科技创新为主导的生产力，是依靠创新驱动形成的高科技、高效能、高质量的生产力。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "聚焦发展新质生产力",
+      "source": "人民日报",
+      "published": "2024-03-29",
+      "url": "https://www.peopleapp.com/column/30044118205-500005262170",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "因地制宜加快发展新质生产力",
+      "source": "人民日报",
+      "published": "2024-03-27",
+      "url": "https://www.peopleapp.com/column/30044080122-500005253590",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "国务院关于《中国—上海合作组织冰雪体育示范区建设总体方案》的批复",
+      "source": "中国政府网",
+      "published": "2024-03-29",
+      "url": "https://www.gov.cn/zhengce/content/202403/content_6942272.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于《中国—上海合作组织冰雪体育示范区建设总体方案》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

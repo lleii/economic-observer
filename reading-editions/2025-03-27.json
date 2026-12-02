@@ -1,0 +1,86 @@
+{
+  "date": "2025-03-27",
+  "material": "2025-03-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国首项数字化转型领域参考架构国家标准发布",
+      "source": "人民日报",
+      "published": "2025-03-26",
+      "url": "https://www.peopleapp.com/column/30048615029-500006165715",
+      "keywords": [
+        "数字化转型",
+        "数字经济",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这是我国研制发布的首个数字化转型领域基础架构类国家标准，对数字化转型领域标准化建设具有重大意义。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能生成的图片，受著作权法保护吗？（新闻看法）",
+      "source": "人民日报",
+      "published": "2025-03-26",
+      "url": "https://www.peopleapp.com/column/30048615082-500006165768",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "如今，在AI（人工智能）大模型中输入提示词，就可以获得文字、图片、代码等内容产出。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "vivo连续4年成为博鳌亚洲论坛战略合作伙伴 以科技创新赋能美好未来",
+      "source": "人民日报",
+      "published": "2025-03-26",
+      "url": "https://www.peopleapp.com/column/30048615071-500006165757",
+      "keywords": [
+        "企业创新",
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为连续4年携手博鳌亚洲论坛的战略合作伙伴，vivo与行业同仁共探发展共赢的新路径，分享以科技创新赋能未来生活的思考与行动。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“中国科技创新能力稳步提升”",
+      "source": "人民日报",
+      "published": "2025-03-26",
+      "url": "https://www.peopleapp.com/column/30048615041-500006165727",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅转发商务部《关于支持国际消费中心城市培育建设的若干措施》的通知",
+      "source": "中国政府网",
+      "published": "2025-03-26",
+      "url": "https://www.gov.cn/zhengce/content/202503/content_7015727.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能"
+      ],
+      "takeaway": "商务部《关于支持国际消费中心城市培育建设的若干措施》已经国务院同意，现转发给你们，请认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

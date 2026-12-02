@@ -1,0 +1,36 @@
+{
+  "date": "2024-06-19",
+  "material": "2024-06-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "先立后破培育新质生产力",
+      "source": "人民日报",
+      "published": "2024-06-18",
+      "url": "https://www.peopleapp.com/column/30045402422-500005499537",
+      "keywords": [
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "发展新质生产力，必须坚持稳步推进，做好新旧模式、产业之间的衔接和切换，避免急功近利、盲目求新。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于做好全国民族团结进步模范推荐评选工作的通知》",
+      "source": "中国政府网",
+      "published": "2024-06-18",
+      "url": "https://www.gov.cn/zhengce/202406/content_6957949.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《通知》指出，党中央、国务院决定，今年首次以党中央、国务院名义开展全国民族团结进步模范表彰。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-08-08",
+  "material": "2026-08-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "“先投后股”何以促进科技成果转化（人民眼·科技创新）",
+      "source": "人民日报",
+      "published": "2026-08-07",
+      "url": "https://www.peopleapp.com/column/30052866877-500007638909",
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在这一阶段，更好发挥财政资金作用，弥补市场失灵，对推动更多原创性技术跨越成果转化鸿沟，具有重要意义。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】贯通创新、治理和共享 护航人工智能行稳致远",
+      "source": "光明日报",
+      "published": "2026-08-07",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/07/content_21603.html",
+      "keywords": [
+        "人工智能",
+        "数据要素",
+        "智能技术",
+        "人工智能治理"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "高校和科研机构应推动联合研究、人才共育、标准协同和文明互鉴，使更多国家参与人工智能发展进程。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "木薯产业垂类大模型在海口发布",
+      "source": "光明日报",
+      "published": "2026-08-07",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/07/content_21586.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    }
+  ]
+}

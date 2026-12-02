@@ -1,0 +1,21 @@
+{
+  "date": "2024-02-02",
+  "material": "2024-02-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于做好春节前后低温雨雪冰冻灾害防范应对工作的通知》",
+      "source": "中国政府网",
+      "published": "2024-02-01",
+      "url": "https://www.gov.cn/zhengce/202402/content_6929488.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为有效做好春节前后低温雨雪冰冻灾害防范应对工作，经党中央、国务院同意，现将有关事项通知如下。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

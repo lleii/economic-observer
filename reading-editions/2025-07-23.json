@@ -1,0 +1,24 @@
+{
+  "date": "2025-07-23",
+  "material": "2025-07-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "农村公路条例",
+      "source": "中国政府网",
+      "published": "2025-07-22",
+      "url": "https://www.gov.cn/zhengce/content/202507/content_7033173.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "《农村公路条例》已经2025年6月27日国务院第62次常务会议通过，现予公布，自2025年9月15日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

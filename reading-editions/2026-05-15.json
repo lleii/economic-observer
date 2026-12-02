@@ -1,0 +1,39 @@
+{
+  "date": "2026-05-15",
+  "material": "2026-05-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "给智能体应用装上“制度护栏”",
+      "source": "光明日报",
+      "published": "2026-05-14",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/14/content_13643.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "《实施意见》明确要求“确保用户对智能体自主决策享有知情权和最终决策权”，正是将人的主体性摆在了核心位置。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "从“数智化”转型看经济社会发展新机遇（读者点题·共同关注）",
+      "source": "人民日报",
+      "published": "2026-05-14",
+      "url": "https://www.peopleapp.com/column/30052127799-500007491156",
+      "keywords": [
+        "数字化转型",
+        "人工智能",
+        "算力",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

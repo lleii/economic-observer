@@ -1,0 +1,53 @@
+{
+  "date": "2025-03-05",
+  "material": "2025-03-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "非洲国家加快人工智能应用",
+      "source": "人民日报",
+      "published": "2025-03-04",
+      "url": "https://www.peopleapp.com/column/30048408737-500006123981",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "智能经济",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "非洲多国政府通过发布国家战略、加大政策支持、加强基础设施建设、强化地区合作等，持续推动人工智能产业发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【新闻随笔】养老机器人：标准落地，未来已来",
+      "source": "光明日报",
+      "published": "2025-03-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-03/04/nw.D110000gmrb_20250304_4-10.htm",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "该项标准依据老年人生理和行为特点，为各类养老机器人的产品设计、制造、测试和认证等提供基准，将引领全球养老机器人产业健康发展。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人形机器人工厂协同实训",
+      "source": "人民日报",
+      "published": "2025-03-04",
+      "url": "https://www.peopleapp.com/column/30048408692-500006123936",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2025-01-11",
+  "material": "2025-01-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国基本构建起三级中医药科技创新平台体系",
+      "source": "人民日报",
+      "published": "2025-01-10",
+      "url": "https://www.peopleapp.com/column/30047971803-500006041872",
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "目前，已经基本构建起覆盖“国家—行业—地方”三级中医药科技创新平台体系，各省级平台建设数量超过1200个。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意在北京市暂时调整实施有关行政法规和经国务院批准的部门规章规定的批复",
+      "source": "中国政府网",
+      "published": "2025-01-10",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6997776.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于在北京市暂时调整实施有关行政法规和经国务院批准的部门规章规定的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

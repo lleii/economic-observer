@@ -1,0 +1,53 @@
+{
+  "date": "2025-04-10",
+  "material": "2025-04-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】人工智能创造消费新热点",
+      "source": "光明日报",
+      "published": "2025-04-09",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-04/09/nw.D110000gmrb_20250409_3-02.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "产业经济",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "一方面，不断投入研发资源，推动人工智能技术的进一步发展，如提升语音识别、图像识别、自然语言处理等技术的准确率和效率，提供更智能、更便捷的产品和服务。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“本源悟空”运行十亿级AI微调大模型",
+      "source": "人民日报",
+      "published": "2025-04-09",
+      "url": "https://www.peopleapp.com/column/30048739181-500006189675",
+      "keywords": [
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这一成果不仅验证了量子计算助力实现大模型轻量化的可行性，更为破解大模型“算力焦虑”开辟了新路径。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "婚姻登记条例",
+      "source": "中国政府网",
+      "published": "2025-04-09",
+      "url": "https://www.gov.cn/zhengce/content/202504/content_7017751.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《婚姻登记条例》已经2025年3月21日国务院第55次常务会议修订通过，现予公布，自2025年5月10日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

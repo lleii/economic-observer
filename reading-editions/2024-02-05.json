@@ -1,0 +1,55 @@
+{
+  "date": "2024-02-05",
+  "material": "2024-02-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "碳排放权交易管理暂行条例",
+      "source": "中国政府网",
+      "published": "2024-02-04",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6930137.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《碳排放权交易管理暂行条例》已经2024年1月5日国务院第23次常务会议通过，现予公布，自2024年5月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《陕西省国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-02-04",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6930041.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "制造业"
+      ],
+      "takeaway": "你们关于报请批准《陕西省国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《国家自然灾害救助应急预案》的通知",
+      "source": "中国政府网",
+      "published": "2024-02-04",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6930038.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "takeaway": "经国务院同意，现将修订后的《国家自然灾害救助应急预案》印发给你们，请结合实际认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

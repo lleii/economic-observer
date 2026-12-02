@@ -1,0 +1,43 @@
+{
+  "date": "2024-10-01",
+  "material": "2024-09-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院关于《成都市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-09-30",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6977829.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《成都市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "网络数据安全管理条例",
+      "source": "中国政府网",
+      "published": "2024-09-30",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6977766.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "人工智能",
+        "产业经济",
+        "供应链"
+      ],
+      "takeaway": "《网络数据安全管理条例》已经2024年8月30日国务院第40次常务会议通过，现予公布，自2025年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

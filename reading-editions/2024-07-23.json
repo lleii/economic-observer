@@ -1,0 +1,38 @@
+{
+  "date": "2024-07-23",
+  "material": "2024-07-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "促进数字经济可持续、包容性发展",
+      "source": "人民日报",
+      "published": "2024-07-22",
+      "url": "https://www.peopleapp.com/column/30045955578-500005604756",
+      "keywords": [
+        "数字经济",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中华人民共和国保守国家秘密法实施条例",
+      "source": "中国政府网",
+      "published": "2024-07-22",
+      "url": "https://www.gov.cn/zhengce/content/202407/content_6963933.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数据安全"
+      ],
+      "takeaway": "《中华人民共和国保守国家秘密法实施条例》已经2024年6月26日国务院第35次常务会议修订通过，现予公布，自2024年9月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

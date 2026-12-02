@@ -1,0 +1,116 @@
+{
+  "date": "2026-01-01",
+  "material": "2025-12-31",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "京东产发：构建全球仓网,为供应链筑基",
+      "source": "人民日报",
+      "published": "2025-12-31",
+      "url": "https://www.peopleapp.com/column/30051106077-500007283780",
+      "keywords": [
+        "供应链",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这些跨越时空的场景切片，共同勾勒出京东智能产发股份有限公司（简称“京东产发”）以物流基础设施服务产业发展的战略图景——构建全球仓网，为供应链筑基。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国积极助力全球南方国家数字经济发展",
+      "source": "人民日报",
+      "published": "2025-12-31",
+      "url": "https://www.peopleapp.com/column/30051106039-500007283742",
+      "keywords": [
+        "数字经济",
+        "数字技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "江苏：知识产权助力产业强链 科技创新融合产业创新",
+      "source": "人民日报",
+      "published": "2025-12-26",
+      "url": "https://www.peopleapp.com/column/30051071247-500007275922",
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "锚定打造具有全球影响力的产业科技创新中心目标，江苏省先行探索以知识产权助力产业强链工作。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "奋力谱写“十五五”数字中国建设新篇章",
+      "source": "人民日报",
+      "published": "2025-12-25",
+      "url": "https://www.peopleapp.com/column/30051062372-500007274000",
+      "keywords": [
+        "数字技术",
+        "数据要素",
+        "数字经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "党的十八大以来，习近平总书记深刻洞察数字时代发展大势和科技创新趋势，就数字中国建设提出一系列新思想新观点新论断，为深入推进数字中国建设指明了方向。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "大模型如何更懂“中国话”（“十五五”文化热词·推进文化和科技融合）",
+      "source": "人民日报",
+      "published": "2025-12-25",
+      "url": "https://www.peopleapp.com/column/30051062350-500007273978",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "人工智能大模型是一种与人类语言密切相关的技术，要让大模型深刻理解这一现象，离不开中文数据的持续供给。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《落实水资源刚性约束制度考核办法》的通知",
+      "source": "中国政府网",
+      "published": "2025-12-31",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7053461.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《落实水资源刚性约束制度考核办法》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国家数据局关于加强数据科技创新的实施意见",
+      "source": "国家数据局",
+      "published": "2025-12-27",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1227/20251227100433509018891_pc.html",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "recent_supplement": true
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-07-22",
+  "material": "2026-07-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "人工智能气象服务系统“风和”大语言模型发布",
+      "source": "人民日报",
+      "published": "2026-07-21",
+      "url": "https://www.peopleapp.com/column/30052712214-500007607975",
+      "keywords": [
+        "人工智能",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "基于地球系统数据资源基座，“风和”训练了5000万词元高质量气象服务语料，集成权威气象数据，并已完成生成式人工智能的备案，为用户提供安全可控的模型应用。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】产学研融合、一体化协同推动农业科技创新",
+      "source": "光明日报",
+      "published": "2026-07-21",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/21/content_19814.html",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "智能技术",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "不断完善农业科技人才梯队，推动人才培养与产业升级同频共振、科技创新与乡村需求精准对接，将为持续推进农业科技自立自强、推进乡村全面振兴提供源源不断的人才支撑。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "太空算力，将数据中心搬上天（经济聚焦·走进“中国智造”）",
+      "source": "人民日报",
+      "published": "2026-07-21",
+      "url": "https://www.peopleapp.com/column/30052712199-500007607960",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "智能技术",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "“人工智能已成为推动中国经济转型升级的重要力量”",
+      "source": "人民日报",
+      "published": "2026-07-20",
+      "url": "https://www.peopleapp.com/column/30052701607-500007605562",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "数字经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "他表示，中国拥有完整的制造业体系、庞大的市场规模和丰富的应用场景，为人工智能技术从实验室走向产业现场提供了重要支撑。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“提供更多普惠的人工智能技术成果”（年中数据微视角）",
+      "source": "人民日报",
+      "published": "2026-07-20",
+      "url": "https://www.peopleapp.com/column/30052701598-500007605553",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    }
+  ]
+}

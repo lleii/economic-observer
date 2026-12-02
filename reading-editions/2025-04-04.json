@@ -1,0 +1,53 @@
+{
+  "date": "2025-04-04",
+  "material": "2025-04-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】壮大文化特派员队伍 发展农业新质生产力",
+      "source": "光明日报",
+      "published": "2025-04-03",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-04/03/nw.D110000gmrb_20250403_4-02.htm",
+      "keywords": [
+        "新质生产力",
+        "供应链",
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "2025年中央一号文件明确提出，以科技创新引领先进生产要素集聚，因地制宜发展农业新质生产力。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动中小企业数智化转型发展（提案提要）",
+      "source": "人民日报",
+      "published": "2025-04-03",
+      "url": "https://www.peopleapp.com/column/30048693805-500006179964",
+      "keywords": [
+        "数字化转型",
+        "供应链",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "因地制宜发展农业新质生产力（议政）",
+      "source": "人民日报",
+      "published": "2025-04-03",
+      "url": "https://www.peopleapp.com/column/30048693806-500006179965",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

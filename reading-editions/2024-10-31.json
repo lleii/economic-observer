@@ -1,0 +1,70 @@
+{
+  "date": "2024-10-31",
+  "material": "2024-10-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "聚焦新质生产力 展望农业新未来",
+      "source": "人民日报",
+      "published": "2024-10-30",
+      "url": "https://www.peopleapp.com/column/30047165569-500005874741",
+      "keywords": [
+        "新质生产力",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "果园管理机器人、采摘机器人、遥控旋耕机、遥控割草机……一众智能化农业机械成为“新宠儿”，进一步凸显今年农高会的主题——“新质生产力·农业新未来”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "大模型赋能小微企业",
+      "source": "人民日报",
+      "published": "2024-10-30",
+      "url": "https://www.peopleapp.com/column/30047165575-500005874747",
+      "keywords": [
+        "人工智能",
+        "供应链",
+        "数字经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "通过“大雁系统”的大模型技术，丞达新材料被迅速锁定在汽车产业链上，其生产的尼龙材料可作为汽车保护连杆器关键电子器件的绝缘层。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "运营商加快布局人工智能（新视点）",
+      "source": "人民日报",
+      "published": "2024-10-30",
+      "url": "https://www.peopleapp.com/column/30047165604-500005874775",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于广州花都经济开发区等4个省级开发区升级为国家级经济技术开发区的复函",
+      "source": "中国政府网",
+      "published": "2024-10-30",
+      "url": "https://www.gov.cn/zhengce/content/202410/content_6983864.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "新质生产力"
+      ],
+      "takeaway": "四、上述国家级经济技术开发区要严格遵循国土空间规划，按规定程序履行具体用地报批手续。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

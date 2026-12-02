@@ -1,0 +1,103 @@
+{
+  "date": "2026-07-24",
+  "material": "2026-07-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "煎饼机器人映射创新产业链",
+      "source": "人民日报",
+      "published": "2026-07-23",
+      "url": "https://www.peopleapp.com/column/30052733434-500007612395",
+      "keywords": [
+        "智能技术",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2025年4月，京津冀机器人大赛在香河举办，胡文涛公司的煎饼机器人项目在现场签约，一期投资近2亿元。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“以负责任的方式治理人工智能”",
+      "source": "人民日报",
+      "published": "2026-07-23",
+      "url": "https://www.peopleapp.com/column/30052733367-500007612328",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "数据治理",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "斯鲁尔说，中国明确将人工智能视为推动发展的重要动力之一，成为全球人工智能基础模型领域的重要参与者。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能加速发展，如何推进算电协同？（全面推进美丽中国建设）",
+      "source": "人民日报",
+      "published": "2026-07-22",
+      "url": "https://www.peopleapp.com/column/30052722814-500007610396",
+      "keywords": [
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "《国际人工智能伦理治理行动计划》发布",
+      "source": "人民日报",
+      "published": "2026-07-18",
+      "url": "https://www.peopleapp.com/column/30052689374-500007604032",
+      "keywords": [
+        "人工智能",
+        "供应链",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "中共中央 国务院印发《关于加强新时代社会工作的意见》",
+      "source": "中国政府网",
+      "published": "2026-07-23",
+      "url": "https://www.gov.cn/zhengce/202607/content_7076433.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "数字化转型"
+      ],
+      "takeaway": "《意见》指出，社会工作是党和国家工作的重要组成部分，事关党长期执政和国家长治久安，事关社会和谐稳定和人民幸福安康。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于印发《全民健身计划（2026—2030年）》的通知",
+      "source": "中国政府网",
+      "published": "2026-07-23",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7076420.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能"
+      ],
+      "takeaway": "现将《全民健身计划（2026 — 2030年）》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

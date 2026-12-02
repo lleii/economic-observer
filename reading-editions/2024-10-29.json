@@ -1,0 +1,53 @@
+{
+  "date": "2024-10-29",
+  "material": "2024-10-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "2024年“数据要素×”大赛全国总决赛结束",
+      "source": "人民日报",
+      "published": "2024-10-28",
+      "url": "https://www.peopleapp.com/column/30047135417-500005868209",
+      "keywords": [
+        "数据要素",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者王云杉）2024年“数据要素×”大赛全国总决赛日前在北京中关村国际创新中心落下帷幕。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "2024人工智能十大前沿技术趋势展望发布",
+      "source": "光明日报",
+      "published": "2024-10-28",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-10/28/nw.D110000gmrb_20241028_2-08.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数据要素",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "小数据更注重数据的精度和相关性，从本质上减少人工智能算法对数据的依赖和不确定性，增强网络可靠性。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅印发《关于加快完善生育支持政策体系推动建设生育友好型社会的若干措施》的通知",
+      "source": "中国政府网",
+      "published": "2024-10-28",
+      "url": "https://www.gov.cn/zhengce/content/202410/content_6983485.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《关于加快完善生育支持政策体系推动建设生育友好型社会的若干措施》已经国务院同意，现印发给你们，请结合实际，认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

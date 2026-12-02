@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-06",
+  "material": "2026-11-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以创新激活数据要素价值（人民时评）",
+      "source": "人民日报",
+      "published": "2026-11-05",
+      "url": "https://www.peopleapp.com/column/30053492452-500007772200",
+      "keywords": [
+        "数据要素",
+        "高质量数据集"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "创新机制，破除公共数据流通使用的体制性障碍、机制性梗阻，才能避免公共数据闲置，有效调动各方开发利用公共数据的积极性，充分发挥数据要素放大、叠加、倍增效应。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 孙毅：数据要素从概念走向实效 重在场景落地、乘数效应、市场化主导",
+      "source": "国家数据局",
+      "published": "2026-11-05",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/1105/20261105165107902766500_pc.html",
+      "keywords": [
+        "数据要素",
+        "企业创新"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "国务院关于辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+      "source": "中国政府网",
+      "published": "2026-11-05",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7085109.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《自然资源部、生态环境部关于报请批准辽宁等9省区国家级自然保护区和国家级风景名胜区整合优化方案的请示》（自然资发〔2026〕137号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于2027年部分节假日安排的通知",
+      "source": "中国政府网",
+      "published": "2026-11-05",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "经国务院批准，现将2027年元旦、春节、清明节、劳动节、端午节、中秋节和国庆节放假调休日期的具体安排通知如下。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于修改和废止部分行政法规的决定",
+      "source": "中国政府网",
+      "published": "2026-11-05",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7085098.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改和废止部分行政法规的决定》已经2026年10月16日国务院第99次常务会议通过，现予公布，自公布之日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

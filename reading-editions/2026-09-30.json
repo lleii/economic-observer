@@ -1,0 +1,72 @@
+{
+  "date": "2026-09-30",
+  "material": "2026-09-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "链动武汉谋共赢 科创赋能促跃升 湖北咸宁聚力建设武汉区域科技创新中心重要节点",
+      "source": "人民日报",
+      "published": "2026-09-29",
+      "url": "https://www.peopleapp.com/column/30053245488-500007720037",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年9月，湖北省明确提出，以加快建成支点为总目标，以武汉光谷为先导，以武汉区域科技创新中心为核心引擎，以武汉都市圈为重要载体，不断推动支点建设取得新突破。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《医疗康复护理扩容提升工程实施方案》的批复",
+      "source": "中国政府网",
+      "published": "2026-09-29",
+      "url": "https://www.gov.cn/zhengce/content/202609/content_7082378.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们《关于报送〈医疗康复护理扩容提升工程实施方案（送审稿）〉的请示》（国卫规划报〔2026〕78号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《文化遗产保护传承“十五五”规划》",
+      "source": "中国政府网",
+      "published": "2026-09-29",
+      "url": "https://www.gov.cn/zhengce/202609/content_7082364.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "数据治理",
+        "数字化转型"
+      ],
+      "takeaway": "文化遗产承载灿烂文明、传承历史文化、维系民族精神，是不可再生、不可替代的宝贵资源。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "林毅夫：开源人工智能为全球南方提供新后发优势",
+      "source": "北大国发院",
+      "published": "2026-09-29",
+      "url": "https://nsd.pku.edu.cn/sylm/gd/098a319e88a64fb8b0b3e308bdd30b59.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "算力",
+        "人工智能治理"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "发展中经济体依托先进人工智能技术适配本国要素禀赋发展产业，有助于跨越此前几次工业革命中长期制约其发展的技术门槛。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "date": "2025-06-27",
+  "material": "2025-06-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "建好算力互联“高速网”（新知）",
+      "source": "人民日报",
+      "published": "2025-06-26",
+      "url": "https://www.peopleapp.com/column/30049470940-500006339319",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "智能经济",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "算力，即计算机、服务器等设备处理数据的能力，与数据、算法同为推动人工智能发展的核心要素。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "北京人工智能，向下扎根向上生长（活力中国调研行）",
+      "source": "人民日报",
+      "published": "2025-06-26",
+      "url": "https://www.peopleapp.com/column/30049470928-500006339307",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "“十四五”规划收官之年，记者在北京探访发现，从无人驾驶巴士到人形机器人，再到不断“上新”的大模型，人工智能促进新质生产力加快发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国科学院在广西南宁举办科技成果转化展示",
+      "source": "人民日报",
+      "published": "2025-06-26",
+      "url": "https://www.peopleapp.com/column/30049470983-500006339362",
+      "keywords": [
+        "企业创新",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于全面推进江河保护治理的意见",
+      "source": "中国政府网",
+      "published": "2025-06-26",
+      "url": "https://www.gov.cn/zhengce/202506/content_7029511.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "数字化转型"
+      ],
+      "takeaway": "为深入实施国家“江河战略”，全面推进江河保护治理，进一步提升水安全保障能力，经党中央、国务院同意，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅印发《关于进一步完善信用修复制度的实施方案》的通知",
+      "source": "中国政府网",
+      "published": "2025-06-26",
+      "url": "https://www.gov.cn/zhengce/content/202506/content_7029483.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《关于进一步完善信用修复制度的实施方案》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "date": "2024-05-29",
+  "material": "2024-05-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "把握新质生产力的理论内涵",
+      "source": "人民日报",
+      "published": "2024-05-28",
+      "url": "https://www.peopleapp.com/column/30045064163-500005438403",
+      "keywords": [
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "加快培育和发展新质生产力，有利于推动我国经济尽快摆脱传统增长方式和生产力发展路径，实现高质量发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "数字经济，拓宽就业新空间（让老百姓过上更好的日子）",
+      "source": "人民日报",
+      "published": "2024-05-28",
+      "url": "https://www.peopleapp.com/column/30045064201-500005438441",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "智能技术",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国有企业管理人员处分条例",
+      "source": "中国政府网",
+      "published": "2024-05-28",
+      "url": "https://www.gov.cn/zhengce/content/202405/content_6954055.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国有企业管理人员处分条例》已经2024年4月26日国务院第31次常务会议通过，现予公布，自2024年9月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

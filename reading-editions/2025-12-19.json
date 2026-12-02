@@ -1,0 +1,40 @@
+{
+  "date": "2025-12-19",
+  "material": "2025-12-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以知识产权保护促进人工智能健康有序发展（专题深思）",
+      "source": "人民日报",
+      "published": "2025-12-18",
+      "url": "https://www.peopleapp.com/column/30051007217-500007262051",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "数字经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，我国人工智能发展处在全球第一方阵，但在基础理论、关键核心技术等方面还存在短板弱项。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于全链条打击涉烟违法活动的意见",
+      "source": "中国政府网",
+      "published": "2025-12-18",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7052155.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链"
+      ],
+      "takeaway": "加强我国与有关国家执法协作，将打击涉烟违法活动纳入外交日常工作、执法司法合作等。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2024-01-17",
+  "material": "2024-01-16",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "延长产业链 注入新动能（关注体育产业·冰雪消费）",
+      "source": "人民日报",
+      "published": "2024-01-16",
+      "url": "https://www.peopleapp.com/column/30035515062-500005140000",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "从业者表示，以滑雪为纽带，涵盖餐饮、交通、住宿等多业态的冰雪产业链正在延长，为持续扩大冰雪消费注入了新动能。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以科技创新为农产品消费增动力",
+      "source": "光明日报",
+      "published": "2024-01-16",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-01/16/nw.D110000gmrb_20240116_5-02.htm",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "农业生产的空间领域拓宽到哪里，人才、技术、设备、项目、平台等科技创新要素就需要跟进到哪里。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "夯实数字经济发展基础（新知新觉）",
+      "source": "人民日报",
+      "published": "2024-01-16",
+      "url": "https://www.peopleapp.com/column/30035594355-500005136558",
+      "keywords": [
+        "数字经济",
+        "数字技术",
+        "供应链",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "但同数字经济强国相比，我国数字经济发展还存在大而不强、快而不优的问题，需要继续夯实数字经济发展的基础，不断做强做优做大我国数字经济。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于进一步优化政务服务提升行政效能推动“高效办成一件事”的指导意见",
+      "source": "中国政府网",
+      "published": "2024-01-16",
+      "url": "https://www.gov.cn/zhengce/content/202401/content_6926255.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "数据治理"
+      ],
+      "takeaway": "优化政务服务、提升行政效能是优化营商环境、建设全国统一大市场的必然要求，对加快构建新发展格局、推动高质量发展具有重要意义。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

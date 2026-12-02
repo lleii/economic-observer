@@ -1,0 +1,39 @@
+{
+  "date": "2025-08-22",
+  "material": "2025-08-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "从赛场到市场，人形机器人蓄势待发（经济时评）",
+      "source": "人民日报",
+      "published": "2025-08-21",
+      "url": "https://www.peopleapp.com/column/30050037799-500007044403",
+      "keywords": [
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "据国际机器人协会预测，2021年到2030年，全球人形机器人市场规模年复合增长率将高达71%。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《中国（江苏）自由贸易试验区生物医药全产业链开放创新发展方案》的批复",
+      "source": "中国政府网",
+      "published": "2025-08-21",
+      "url": "https://www.gov.cn/zhengce/content/202508/content_7037374.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "takeaway": "你们关于《中国（江苏）自由贸易试验区生物医药全产业链开放创新发展方案》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

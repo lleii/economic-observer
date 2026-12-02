@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-13",
+  "material": "2026-11-12",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "绿色算力是新质生产力的强劲动能",
+      "source": "光明日报",
+      "published": "2026-11-12",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202611/12/content_30055.html",
+      "keywords": [
+        "算力",
+        "新质生产力",
+        "产业经济",
+        "数字技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "顺应数字技术发展趋势，把绿色低碳理念融入算力产业发展，既是提升算力供给质量的内在要求，也是培育新质生产力的重要着力点。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "农田里“长”出新质生产力（奋进“十五五” 民企勇担当）",
+      "source": "人民日报",
+      "published": "2026-11-12",
+      "url": "https://www.peopleapp.com/column/30053543094-500007782352",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

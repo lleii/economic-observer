@@ -1,0 +1,68 @@
+{
+  "date": "2026-07-11",
+  "material": "2026-07-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "算力正在改变什么（序与跋）",
+      "source": "人民日报",
+      "published": "2026-07-10",
+      "url": "https://www.peopleapp.com/column/30052614463-500007589546",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当深度学习的模型参数规模达到千亿、万亿量级，当训练算力达到前所未有的量级时，这种“量变”正在推动“质变”——一种新的认知方式、科学范式正在浮现。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "扎扎实实以科技创新支撑和引领中国式现代化",
+      "source": "光明日报",
+      "published": "2026-07-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/10/content_18959.html",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "智能技术",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这次大会上，习近平总书记围绕增强科技创新体系化攻关能力、推动科技创新和产业创新深度融合、大力培养优秀青年科技人才等部署了六个方面的重点任务。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国家数据局国际数据治理合作司负责人在“亚太经合组织（APEC）2026年数字和人工智能部长会议及数字周相关活动新闻通气会”上答记者问",
+      "source": "国家数据局",
+      "published": "2026-07-10",
+      "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/0710/20260710184401571960635_pc.html",
+      "keywords": [
+        "人工智能",
+        "数据治理"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "7月10日，工业和信息化部举行“亚太经合组织（APEC）2026年数字和人工智能部长会议及数字周相关活动新闻通气会”。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《中医药振兴发展“十五五”规划》的批复",
+      "source": "中国政府网",
+      "published": "2026-07-10",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7074930.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国家卫生健康委、国家发展改革委关于报送〈中医药振兴发展“十五五”规划（送审稿）〉的请示》（国卫规划报〔2026〕52号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

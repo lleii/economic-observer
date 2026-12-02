@@ -1,0 +1,54 @@
+{
+  "date": "2025-07-22",
+  "material": "2025-07-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "泰国努力推动医疗领域数字化转型",
+      "source": "人民日报",
+      "published": "2025-07-21",
+      "url": "https://www.peopleapp.com/column/30049726012-500006388293",
+      "keywords": [
+        "数字化转型",
+        "人工智能",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，随着数字技术蓬勃发展，泰国政府将医疗领域数字化转型作为提升全民健康福祉的重要措施。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】加强科技创新，让传统产业焕发新活力",
+      "source": "光明日报",
+      "published": "2025-07-21",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-07/21/nw.D110000gmrb_20250721_2-02.htm",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "数字化转型",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "因此，推进制造业绿色低碳发展是大势所趋，应当加快绿色科技创新和先进绿色技术推广应用，强化新型工业化绿色底色。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "住房租赁条例",
+      "source": "中国政府网",
+      "published": "2025-07-21",
+      "url": "https://www.gov.cn/zhengce/content/202507/content_7032955.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《住房租赁条例》已经2025年6月27日国务院第62次常务会议通过，现予公布，自2025年9月15日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

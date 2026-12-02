@@ -1,0 +1,79 @@
+{
+  "date": "2026-10-24",
+  "material": "2026-10-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "《能源保供中长期合同管理办法(试行)》 2026年第50号令",
+      "source": "国家发展改革委",
+      "published": "2026-10-23",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261023_1408364.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    },
+    {
+      "title": "国家发展改革委印发《能源保供中长期合同管理办法（试行）》",
+      "source": "国家发展改革委",
+      "published": "2026-10-23",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202610/t20261023_1408367.html",
+      "keywords": [
+        "供应链"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "印发实施《办法》，有助于更好发挥能源保供中长期合同“稳定器”和“压舱石”作用，引导能源资源优化配置，从制度上保障能源供应链的韧性与安全。",
+      "source_rule": "ndrc_orders",
+      "related_policies": [
+        {
+          "title": "《能源保供中长期合同管理办法(试行)》 2026年第50号令",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261023_1408364.html"
+        }
+      ],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国家发展改革委有关负责同志就《能源保供中长期合同管理办法（试行）》答记者问",
+      "source": "国家发展改革委",
+      "published": "2026-10-23",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202610/t20261023_1408366.html",
+      "keywords": [],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "为便于各有关方面准确理解和把握政策内容，国家发展改革委有关负责同志就《办法》回答了记者提问。",
+      "source_rule": "ndrc_orders",
+      "related_policies": [
+        {
+          "title": "《能源保供中长期合同管理办法(试行)》 2026年第50号令",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261023_1408364.html"
+        }
+      ],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于适应人工智能技术发展助力构建就业友好型发展方式的意见",
+      "source": "中国政府网",
+      "published": "2026-10-23",
+      "url": "https://www.gov.cn/zhengce/content/202610/content_7084107.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "数字化转型"
+      ],
+      "takeaway": "为贯彻落实党中央、国务院关于促进高质量充分就业的决策部署，积极适应人工智能技术发展，助力构建就业友好型发展方式，经国务院同意，现提出以下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

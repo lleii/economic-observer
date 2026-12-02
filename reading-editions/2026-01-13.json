@@ -1,0 +1,52 @@
+{
+  "date": "2026-01-13",
+  "material": "2026-01-12",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让算力像水和电一样方便取用（创新故事）",
+      "source": "人民日报",
+      "published": "2026-01-12",
+      "url": "https://www.peopleapp.com/column/30051191488-500007302189",
+      "keywords": [
+        "算力",
+        "智算"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "国家启动“东数西算”工程后，贵州作为全国一体化算力网络国家枢纽节点之一，加速从“数据仓库”转向“算力工厂”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动工业互联网和人工智能融合赋能",
+      "source": "人民日报",
+      "published": "2026-01-12",
+      "url": "https://www.peopleapp.com/column/30051191509-500007302210",
+      "keywords": [
+        "人工智能",
+        "数字化转型",
+        "数据要素",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于印发《“高效办成一件事”2026年度第一批重点事项清单》的通知",
+      "source": "中国政府网",
+      "published": "2026-01-12",
+      "url": "https://www.gov.cn/zhengce/content/202601/content_7054526.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《“高效办成一件事”2026年度第一批重点事项清单》已经国务院同意，现印发给你们，请结合实际认真组织实施。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

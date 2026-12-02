@@ -1,0 +1,37 @@
+{
+  "date": "2026-05-07",
+  "material": "2026-05-06",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "海陆空机器人守护中国速度",
+      "source": "人民日报",
+      "published": "2026-05-06",
+      "url": "https://www.peopleapp.com/column/30052062205-500007477527",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "国铁南昌局福州工务段福州南路桥车间平潭大桥工区职工操控爬索机器人检修平潭海峡公铁大桥。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "机器人“店员”",
+      "source": "光明日报",
+      "published": "2026-05-06",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/06/content_12807.html",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近日，一座人形机器人智能零售舱亮相内蒙古呼和浩特塞上老街旅游休闲街区，科幻感十足。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

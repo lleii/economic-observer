@@ -1,0 +1,83 @@
+{
+  "date": "2026-04-15",
+  "material": "2026-04-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "教机器人跳敦煌舞，带劲！",
+      "source": "人民日报",
+      "published": "2026-04-14",
+      "url": "https://www.peopleapp.com/column/30051887600-500007441604",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "”2025年，甘肃人形机器人创新中心招聘训练师，康小龙感到机会来了：“我从小就熟悉敦煌文化，如果能掌握前沿技术，教机器人跳出敦煌舞，那多酷！",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动“人工智能+”深度赋能实体经济（“咖”说科技）",
+      "source": "人民日报",
+      "published": "2026-04-14",
+      "url": "https://www.peopleapp.com/column/30051887612-500007441615",
+      "keywords": [
+        "人工智能",
+        "数据要素",
+        "智能技术",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当人工智能与实体经济深度融合，其丰富的数据资源、多元的应用场景和庞大的用户基础，将转化为我国建设现代化产业体系、实现高质量发展的独特优势和强大势能。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能提速入局 影视行业的变与不变（坚持“两创”·关注新大众文艺）",
+      "source": "人民日报",
+      "published": "2026-04-14",
+      "url": "https://www.peopleapp.com/column/30051887620-500007441623",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "专家解读 | 姜江副院长做客《央视财经评论》：从半马看机器人未来",
+      "source": "国家数据局",
+      "published": "2026-04-14",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/0414/20260414163726632760040_pc.html",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "主持人：数据显示，2025年全球人形机器人的出货量中，中国企业的占比已经超过80%，您怎么看未来产业竞争态势？",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于健全药品价格形成机制的若干意见",
+      "source": "中国政府网",
+      "published": "2026-04-14",
+      "url": "https://www.gov.cn/zhengce/content/202604/content_7065541.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为贯彻落实党中央、国务院决策部署，进一步健全药品价格形成机制，经国务院同意，现提出以下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "date": "2025-10-29",
+  "material": "2025-10-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "工业机器人产量超上年全年",
+      "source": "人民日报",
+      "published": "2025-10-28",
+      "url": "https://www.peopleapp.com/column/30050614458-500007168471",
+      "keywords": [
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "前三季度，智能设备制造行业增加值同比增长12.2%，数控机床、工控系统、3D打印设备、工业机器人产量均实现两位数增长。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以科技创新促进绿色转型（编辑手记）",
+      "source": "人民日报",
+      "published": "2025-10-28",
+      "url": "https://www.peopleapp.com/column/30050614486-500007168499",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "鞍钢集团的科研人员用科技创新和关键核心技术攻关，在经济社会发展全面绿色转型、培育壮大绿色增长新动能的浪潮中，进行了有益的探索。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央关于制定国民经济和社会发展第十五个五年规划的建议",
+      "source": "中国政府网",
+      "published": "2025-10-28",
+      "url": "https://www.gov.cn/zhengce/202510/content_7046052.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "数字化转型",
+        "供应链"
+      ],
+      "takeaway": "中国共产党第二十届中央委员会第四次全体会议深入分析国际国内形势，就制定国民经济和社会发展“十五五”规划提出以下建议。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

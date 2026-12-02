@@ -1,0 +1,88 @@
+{
+  "date": "2025-03-20",
+  "material": "2025-03-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "更好发挥企业创新主体作用 扎实推动科技创新和产业创新融合",
+      "source": "人民日报",
+      "published": "2025-03-19",
+      "url": "https://www.peopleapp.com/column/30048552322-500006151952",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中共中央政治局委员、国务院副总理张国清近日在陕西调研科技创新和产业创新融合发展工作。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "2024年我国数字产业完成业务收入35万亿元",
+      "source": "光明日报",
+      "published": "2025-03-19",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-03/19/nw.D110000gmrb_20250319_3-01.htm",
+      "keywords": [
+        "数字经济",
+        "产业经济",
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "支持中国—东盟人工智能创新合作中心建设",
+      "source": "人民日报",
+      "published": "2025-03-19",
+      "url": "https://www.peopleapp.com/column/30048552363-500006151993",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "推动各地市聚焦人工智能与优势产业的深度融合，因地制宜建设一批“人工智能+”产业园区。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于进一步强化食品安全全链条监管意见",
+      "source": "中国政府网",
+      "published": "2025-03-19",
+      "url": "https://www.gov.cn/zhengce/202503/content_7014544.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "农业农村部门和市场监管部门要加强协调配合，切实发挥承诺达标合格证在食用农产品产地准出与市场准入中的衔接作用。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于涉外知识产权纠纷处理的规定",
+      "source": "中国政府网",
+      "published": "2025-03-19",
+      "url": "https://www.gov.cn/zhengce/content/202503/content_7014486.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数据安全"
+      ],
+      "takeaway": "《国务院关于涉外知识产权纠纷处理的规定》已经2025年2月21日国务院第53次常务会议通过，现予公布，自2025年5月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

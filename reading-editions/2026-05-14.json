@@ -1,0 +1,68 @@
+{
+  "date": "2026-05-14",
+  "material": "2026-05-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "智能机器人上门做保洁",
+      "source": "人民日报",
+      "published": "2026-05-13",
+      "url": "https://www.peopleapp.com/column/30052118730-500007488974",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "门铃响起，广东深圳市民陈子舜开门一看，和保洁阿姨一起上门的还有一位新“同事”——一台有修长机械臂的具身智能机器人。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "探索人工智能时代的教育新范式",
+      "source": "光明日报",
+      "published": "2026-05-13",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/13/content_13548.html",
+      "keywords": [
+        "人工智能",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "”中国科学院院士、浙江大学校长马琰铭表示，“人工智能的应用，将加速推动从知识传授向价值引领、能力塑造和创造性实践转变。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "一张农膜背后的循环产业链（经济聚焦）",
+      "source": "人民日报",
+      "published": "2026-05-13",
+      "url": "https://www.peopleapp.com/column/30052118740-500007488984",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，榆中持续深入推进废旧农膜回收利用，保护和改善农业生态环境，构建起“生产—销售—使用—回收—加工—再生”的循环产业链。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "从“国金”突破到数智化升级：在八桂大地驱动测绘教育“智”变",
+      "source": "光明日报",
+      "published": "2026-05-13",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/13/content_13553.html",
+      "keywords": [
+        "数字化转型",
+        "人工智能",
+        "数据要素",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    }
+  ]
+}

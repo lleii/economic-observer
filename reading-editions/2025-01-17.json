@@ -1,0 +1,101 @@
+{
+  "date": "2025-01-17",
+  "material": "2025-01-16",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "全国青少年科技创新大赛有了新变化",
+      "source": "光明日报",
+      "published": "2025-01-16",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-01/16/nw.D110000gmrb_20250116_1-08.htm",
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "1月14日，中国科协青少年科技中心负责人就最新印发的《全国青少年科技创新大赛实施办法（试行）》（以下简称《实施办法》）进行了解读。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "更多专利走出实验室走向产业链（权威发布·开创高质量发展新局面）",
+      "source": "人民日报",
+      "published": "2025-01-16",
+      "url": "https://www.peopleapp.com/column/30048024440-500006051587",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于印发《“高效办成一件事”2025年度第一批重点事项清单》的通知",
+      "source": "中国政府网",
+      "published": "2025-01-16",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6999055.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《“高效办成一件事”2025年度第一批重点事项清单》已经国务院同意，现印发给你们，请结合实际认真组织实施。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《常州市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-16",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6999059.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《常州市国土空间总体规划（ 2021—2035年 ）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《苏州市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-16",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6999058.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《苏州市国土空间总体规划（ 2021—2035年 ）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《无锡市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-16",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6999057.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《无锡市国土空间总体规划（ 2021—2035年 ）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "date": "2026-04-25",
+  "material": "2026-04-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "当机器人爱上跳街舞（体育科技范儿·机器人中的体育生）",
+      "source": "人民日报",
+      "published": "2026-04-24",
+      "url": "https://www.peopleapp.com/column/30051979955-500007459374",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "机器人历经数次迭代终成“舞王”，故事背后是我国科技创新的探索印记，折射出精益求精、挑战自我的执着追求。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人形机器人有了“通用小脑”",
+      "source": "光明日报",
+      "published": "2026-04-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/24/content_12006.html",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "数据要素",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "人形机器人泰坦o1，是西湖大学人工智能和机器人领域的第一个优质成果转化落地项目。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "重庆以人工智能为抓手，探索超大城市现代化治理新路子",
+      "source": "人民日报",
+      "published": "2026-04-24",
+      "url": "https://www.peopleapp.com/column/30051979943-500007459362",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "实干担当 推动学习教育成果转化（树立和践行正确政绩观）",
+      "source": "人民日报",
+      "published": "2026-04-24",
+      "url": "https://www.peopleapp.com/column/30051979905-500007459324",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "《电力重大事故隐患判定标准及治理监督管理规定》解读",
+      "source": "国家发展改革委",
+      "published": "2026-04-24",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202604/t20260424_1404868.html",
+      "keywords": [],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "习近平总书记高度重视安全生产工作，要求加强重点行业领域安全监管，从根本上消除事故隐患。",
+      "source_rule": "ndrc_orders",
+      "related_policies": [
+        {
+          "title": "《电力重大事故隐患判定标准及治理监督管理规定》 2026年第41号令",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202604/t20260409_1404577.html"
+        }
+      ],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

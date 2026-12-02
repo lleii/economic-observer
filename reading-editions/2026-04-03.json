@@ -1,0 +1,119 @@
+{
+  "date": "2026-04-03",
+  "material": "2026-04-02",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "智能经济形态日益焕新",
+      "source": "光明日报",
+      "published": "2026-04-02",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/02/content_10123.html",
+      "keywords": [
+        "智能经济",
+        "数字经济",
+        "人工智能",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "聚焦智能制造、智慧能源等领域，推动形成智能经济超级体，培育智能原生新模式新业态。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "机器人为美好生活赋能（新时代画卷）",
+      "source": "人民日报",
+      "published": "2026-04-02",
+      "url": "https://www.peopleapp.com/column/30051789459-500007423115",
+      "keywords": [
+        "智能技术",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在湖南浏阳市一生产基地内，由交通银行授信支持的长沙华恒机器人系统有限公司自研生产的工业机器人正在作业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "科技创新实现新突破",
+      "source": "光明日报",
+      "published": "2026-04-02",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/02/content_10090.html",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "科技创新是发展新质生产力的核心要素，加强原始创新和关键核心技术攻关，是抢占科技制高点、实现高水平科技自立自强的根本所在。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "智算中心“安家”水电站隧洞（大数据观察·智能经济新形态）",
+      "source": "人民日报",
+      "published": "2026-04-02",
+      "url": "https://www.peopleapp.com/column/30051789452-500007423108",
+      "keywords": [
+        "算力",
+        "数字经济",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年的《政府工作报告》提出，实施超大规模智算集群、算电协同等新基建工程，引发社会关注。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "具身智能怎样影响未来（连线评论员）",
+      "source": "人民日报",
+      "published": "2026-04-02",
+      "url": "https://www.peopleapp.com/column/30051789436-500007423092",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于同意在广东省暂时调整实施有关行政法规规定的批复",
+      "source": "中国政府网",
+      "published": "2026-04-02",
+      "url": "https://www.gov.cn/zhengce/content/202604/content_7064502.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于对符合条件的澳门机动车经横琴粤澳深度合作区暂时入出广东省其他区域实行免担保政策并在广东省暂时调整实施有关行政法规规定的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅印发《关于建立企业信用状况综合评价体系的实施方案》的通知",
+      "source": "中国政府网",
+      "published": "2026-04-02",
+      "url": "https://www.gov.cn/zhengce/content/202604/content_7064504.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "公共数据"
+      ],
+      "takeaway": "《关于建立企业信用状况综合评价体系的实施方案》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

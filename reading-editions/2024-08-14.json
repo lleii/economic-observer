@@ -1,0 +1,36 @@
+{
+  "date": "2024-08-14",
+  "material": "2024-08-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "科技成果转化如何走稳第一步（经济聚焦）",
+      "source": "人民日报",
+      "published": "2024-08-13",
+      "url": "https://www.peopleapp.com/column/30046222305-500005666719",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "概念验证需要耗费大量人力物力财力，仅靠企业自己往往实力不足，概念验证中心的出现为解决这一难题提供了新选择，能够有效提高科技成果转化率。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "军人抚恤优待条例",
+      "source": "中国政府网",
+      "published": "2024-08-13",
+      "url": "https://www.gov.cn/zhengce/content/202408/content_6968086.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "现公布修订后的《军人抚恤优待条例》，自2024年10月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

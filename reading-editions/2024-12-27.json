@@ -1,0 +1,68 @@
+{
+  "date": "2024-12-27",
+  "material": "2024-12-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "非洲国家努力打造关键矿产产业链",
+      "source": "人民日报",
+      "published": "2024-12-26",
+      "url": "https://www.peopleapp.com/column/30047822617-500006014270",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近日在摩洛哥拉巴特举行的非洲投资论坛上，与会人士呼吁非洲国家抓住全球能源绿色转型的重要机遇，充分挖掘关键矿产资源潜力，努力打造高附加值的关键矿产加工产业链。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "杭州富阳：“四链融合”，打造科技成果转化新高地",
+      "source": "人民日报",
+      "published": "2024-12-26",
+      "url": "https://www.peopleapp.com/column/30047822592-500006014245",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "四川乐山：培育新质生产力，塑造发展新动能新优势",
+      "source": "人民日报",
+      "published": "2024-12-26",
+      "url": "https://www.peopleapp.com/column/30047822635-500006014288",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《哈尔滨市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-12-26",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6994687.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《哈尔滨市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

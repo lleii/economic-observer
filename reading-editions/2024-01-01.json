@@ -1,0 +1,94 @@
+{
+  "date": "2024-01-01",
+  "material": "2023-12-31",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "加强人工智能治理 世界必须携手面对（寰宇平）",
+      "source": "人民日报",
+      "published": "2023-12-29",
+      "url": "https://www.peopleapp.com/column/30035507593-500005139352",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在人工智能处于飞跃发展的紧要关头，加强人工智能治理成为国际社会必须携手面对的紧迫命题。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "湖南长沙：加速打造具有核心竞争力的科技创新高地",
+      "source": "人民日报",
+      "published": "2023-12-29",
+      "url": "https://www.peopleapp.com/column/30035412447-500005135796",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "数字经济",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2021年，长沙成立市科技创新委员会，科技工作重心向抓重大、抓尖端转变，全力推动湖南省“4+4科创工程”建设，布局“十个重大科技创新标志性项目”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以科技创新服务美好生活",
+      "source": "人民日报",
+      "published": "2023-12-29",
+      "url": "https://www.peopleapp.com/column/30035594022-500005135783",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "方太集团持续在厨电领域开展科技创新，实现了从应用技术创新到标准创新，再到基础材料创新的飞跃。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "促进数字贸易发展 培育外贸新动能",
+      "source": "光明日报",
+      "published": "2023-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/2023-12/27/nw.D110000gmrb_20231227_3-11.htm",
+      "keywords": [
+        "数字经济",
+        "数字技术",
+        "人工智能",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "数字贸易的发展作用于国内产业结构的优化升级，还有助于增强一国经济的创新能力和市场竞争力。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】让数据要素“乘”出新动能",
+      "source": "光明日报",
+      "published": "2023-12-26",
+      "url": "https://epaper.gmw.cn/gmrb/html/2023-12/26/nw.D110000gmrb_20231226_2-07.htm",
+      "keywords": [
+        "数据要素",
+        "数字经济",
+        "数字化转型",
+        "数字技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "数据要素是继土地、劳动力、资本、技术之后的生产要素家族“新成员”，推动着经济社会各领域的数字化转型走上快车道。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

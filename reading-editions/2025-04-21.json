@@ -1,0 +1,38 @@
+{
+  "date": "2025-04-21",
+  "material": "2025-04-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "全球首个人形机器人半程马拉松北京亦庄开跑",
+      "source": "人民日报",
+      "published": "2025-04-20",
+      "url": "https://www.peopleapp.com/column/30048840013-500006211900",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "截至目前，北京亦庄已集聚知名机器人及智能制造生态企业300余家，机器人产业链规模超百亿元。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《农村基层干部廉洁履行职责规定》",
+      "source": "中国政府网",
+      "published": "2025-04-20",
+      "url": "https://www.gov.cn/zhengce/202504/content_7020071.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "（四）带头实践社会主义核心价值观，促进新时代农村精神文明建设，推进移风易俗、建设文明乡风。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

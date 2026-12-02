@@ -1,0 +1,21 @@
+{
+  "date": "2024-09-15",
+  "material": "2024-09-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院办公厅关于开展2025年全国1%人口抽样调查的通知",
+      "source": "中国政府网",
+      "published": "2024-09-14",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6974594.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "根据《全国人口普查条例》规定，国务院决定于2025年开展全国1%人口抽样调查。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

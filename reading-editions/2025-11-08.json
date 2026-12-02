@@ -1,0 +1,43 @@
+{
+  "date": "2025-11-08",
+  "material": "2025-11-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】让金融更好赋能新质生产力",
+      "source": "光明日报",
+      "published": "2025-11-07",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-11/07/nw.D110000gmrb_20251107_4-03.htm",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "未来，新质生产力的发展需要在金融产品形态上持续突破，精准对接科技创新重点领域和薄弱环节。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于加快场景培育和开放推动新场景大规模应用的实施意见",
+      "source": "中国政府网",
+      "published": "2025-11-07",
+      "url": "https://www.gov.cn/zhengce/content/202511/content_7047419.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "数字化转型",
+        "智能技术",
+        "产业经济"
+      ],
+      "takeaway": "为加快场景培育和开放，推动新场景大规模应用，经国务院同意，现提出以下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

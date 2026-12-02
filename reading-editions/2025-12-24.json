@@ -1,0 +1,37 @@
+{
+  "date": "2025-12-24",
+  "material": "2025-12-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "西部科学城重庆高新区 用容亏、陪跑换耐心资本扎根 以科技金融赋能新质生产力发展",
+      "source": "人民日报",
+      "published": "2025-12-23",
+      "url": "https://www.peopleapp.com/column/30051044144-500007270110",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "行政执法监督条例",
+      "source": "中国政府网",
+      "published": "2025-12-23",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7052495.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能"
+      ],
+      "takeaway": "《行政执法监督条例》已经2025年12月5日国务院第74次常务会议通过，现予公布，自2026年2月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

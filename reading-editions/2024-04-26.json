@@ -1,0 +1,56 @@
+{
+  "date": "2024-04-26",
+  "material": "2024-04-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "加快推动医学科技创新 提升服务人民健康水平",
+      "source": "人民日报",
+      "published": "2024-04-25",
+      "url": "https://www.peopleapp.com/column/30044569550-500005342987",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "他强调，推动医学科技创新，既是保障人民健康的重要支撑，也是培育和发展未来产业新赛道的重点领域。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "数字技术赋能旅游产业发展（国际视点）",
+      "source": "人民日报",
+      "published": "2024-04-25",
+      "url": "https://www.peopleapp.com/column/30044569607-500005343044",
+      "keywords": [
+        "产业经济",
+        "数字技术",
+        "人工智能",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《西藏自治区国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-04-25",
+      "url": "https://www.gov.cn/zhengce/content/202404/content_6947498.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业体系"
+      ],
+      "takeaway": "你们关于报请批准《西藏自治区国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

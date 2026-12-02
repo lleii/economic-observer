@@ -1,0 +1,52 @@
+{
+  "date": "2026-09-09",
+  "material": "2026-09-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "平衡保护个人信息权益与人工智能产业发展",
+      "source": "人民日报",
+      "published": "2026-09-08",
+      "url": "https://www.peopleapp.com/column/30053103466-500007687708",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "产业经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "《意见》分为5个部分，共24条，聚焦社会各界广泛关注的、涉人工智能审判中的突出问题，在划清法律“红线”的同时支持人工智能技术创新发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动生态环境领域科技创新多元化投入",
+      "source": "人民日报",
+      "published": "2026-09-08",
+      "url": "https://www.peopleapp.com/column/30053103499-500007687741",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "全国智算总规模达245万PFLOPS",
+      "source": "人民日报",
+      "published": "2026-09-08",
+      "url": "https://www.peopleapp.com/column/30053103428-500007687670",
+      "keywords": [
+        "算力",
+        "智算"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

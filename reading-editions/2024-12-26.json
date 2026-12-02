@@ -1,0 +1,101 @@
+{
+  "date": "2024-12-26",
+  "material": "2024-12-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明论坛】推动传统产业改造升级 加快发展新质生产力",
+      "source": "光明日报",
+      "published": "2024-12-25",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-12/25/nw.D110000gmrb_20241225_1-03.htm",
+      "keywords": [
+        "新质生产力",
+        "数字化转型",
+        "数字经济",
+        "人工智能"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "加大对企业绿色技术创新的扶持力度，促进绿色科技创新与先进技术的普及应用，打造绿色工厂与绿色供应链，持续推动传统产业“逐绿向新”，擦亮新质生产力发展的鲜明底色。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《制造业企业数字化转型实施指南》解读",
+      "source": "工业和信息化部",
+      "published": "2024-12-25",
+      "url": "https://www.miit.gov.cn/zwgk/zcjd/art/2024/art_a3201f0dd75c4b88904b23204ceb316a.html",
+      "keywords": [
+        "数字化转型",
+        "产业经济",
+        "供应链",
+        "人工智能"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "针对企业数字化基础薄弱，缺乏系统化战略规划能力的问题，引导企业制定数字化转型规划，明确转型方向和目标，由点及面、由浅及深、由易及难分步推进数字化转型。",
+      "verification": "已核对工信部官网发布页标题、正文和发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国家数据局等部门关于促进企业数据资源开发利用的意见",
+      "source": "国家数据局",
+      "published": "2024-12-25",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/1225/20241225154636252082589_pc.html",
+      "keywords": [
+        "数据要素",
+        "数据资源"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "三部门关于印发《制造业企业数字化转型实施指南》的通知",
+      "source": "工业和信息化部",
+      "published": "2024-12-25",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2024/art_a277e626fcdb4082918e838e6d042bb3.html",
+      "keywords": [
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已核对工信部官网发布页标题、正文和发布日期。"
+    },
+    {
+      "title": "国务院办公厅关于优化完善地方政府专项债券管理机制的意见",
+      "source": "中国政府网",
+      "published": "2024-12-25",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6994502.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数字化转型",
+        "数字经济",
+        "算力"
+      ],
+      "takeaway": "专项债券依法不得用于经常性支出，严禁用于发放工资、养老金及支付单位运行经费、债务利息等。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于做好2025年元旦春节期间有关工作的通知》",
+      "source": "中国政府网",
+      "published": "2024-12-25",
+      "url": "https://www.gov.cn/zhengce/202412/content_6994463.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "各级党委和政府要广泛开展救助帮扶、走访慰问等活动，各级领导干部要深入基层、深入群众，切实为群众办实事解难事。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

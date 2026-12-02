@@ -1,0 +1,38 @@
+{
+  "date": "2024-01-19",
+  "material": "2024-01-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "抢抓机遇，加快发展数字经济（评论员观察）",
+      "source": "人民日报",
+      "published": "2024-01-18",
+      "url": "https://www.peopleapp.com/column/30035591707-500005136610",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "数据要素",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "中央经济工作会议提出，“发展数字经济”“打造生物制造、商业航天、低空经济等若干战略性新兴产业”“大力发展海洋经济”“发展银发经济”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于修改部分行政法规和国务院决定的决定",
+      "source": "中国政府网",
+      "published": "2024-01-18",
+      "url": "https://www.gov.cn/zhengce/content/202401/content_6926806.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改部分行政法规和国务院决定的决定》已经2023年12月18日国务院第21次常务会议通过，现予公布，自公布之日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

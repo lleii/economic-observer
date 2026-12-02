@@ -1,0 +1,52 @@
+{
+  "date": "2025-05-10",
+  "material": "2025-05-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明论坛】力争在人工智能发展治理上走在前列",
+      "source": "光明日报",
+      "published": "2025-05-09",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-05/09/nw.D110000gmrb_20250509_1-10.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "智能经济",
+        "算力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "我国大模型产业实践表明，解决人工智能发展的算力难题，不能只靠技术突破，还需要制度创新配合。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "让流量赋能产业链成长",
+      "source": "人民日报",
+      "published": "2025-05-09",
+      "url": "https://www.peopleapp.com/column/30049013374-500006247485",
+      "keywords": [
+        "供应链",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于进一步加强困境儿童福利保障工作的意见",
+      "source": "中国政府网",
+      "published": "2025-05-09",
+      "url": "https://www.gov.cn/zhengce/content/202505/content_7023136.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "近年来，困境儿童福利保障水平持续提升，生存、发展、安全权益得到有效维护，同时在公共服务供给、心理健康关爱等方面仍存在一些短板弱项。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

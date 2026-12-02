@@ -1,0 +1,122 @@
+{
+  "date": "2025-01-14",
+  "material": "2025-01-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "“人工智能+”赋能新质生产力发展（人民要论）",
+      "source": "人民日报",
+      "published": "2025-01-13",
+      "url": "https://www.peopleapp.com/column/30047993640-500006046481",
+      "keywords": [
+        "人工智能",
+        "新质生产力",
+        "数字经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "我国人工智能技术不断突破，尤其在语音识别、图像处理、智能制造、自动驾驶等领域处于国际领先水平。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "苏州工业园区服务外包职业学院：推进数字技术与教育教学深度融合",
+      "source": "光明日报",
+      "published": "2025-01-13",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-01/13/nw.D110000gmrb_20250113_3-08.htm",
+      "keywords": [
+        "数字技术",
+        "数字化转型",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "深入实施数字化转型工程",
+      "source": "人民日报",
+      "published": "2025-01-13",
+      "url": "https://www.peopleapp.com/column/30047993601-500006046442",
+      "keywords": [
+        "数字化转型",
+        "数据要素",
+        "数字经济",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "着力发挥投资引领带动作用，充分利用中央投资，发挥带动效应，协同推动数字化转型和国家数据基础设施建设，筑牢数字经济根基。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "我国研发具有自主知识产权的饲料配方工业软件",
+      "source": "人民日报",
+      "published": "2025-01-13",
+      "url": "https://www.peopleapp.com/column/30047993669-500006046510",
+      "keywords": [
+        "数字技术",
+        "数据要素",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "该软件由中国农业科学院饲料研究所联合塬数科技（无锡）有限公司研发，具有自主知识产权，填补了国内空白，打破了国外饲料配方工业软件的行业垄断。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《贵阳市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-13",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6998263.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《贵阳市国土空间总体规划（ 2021—2035年 ）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《银川市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-13",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6998264.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "你们关于报请批准《银川市国土空间总体规划（ 2021—2035年 ）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅印发《关于进一步培育新增长点繁荣文化和旅游消费的若干措施》的通知",
+      "source": "中国政府网",
+      "published": "2025-01-13",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6998238.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《关于进一步培育新增长点繁荣文化和旅游消费的若干措施》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

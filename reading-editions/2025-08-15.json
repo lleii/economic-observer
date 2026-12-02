@@ -1,0 +1,69 @@
+{
+  "date": "2025-08-15",
+  "material": "2025-08-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】促进机器人产业实现更多创新突破",
+      "source": "光明日报",
+      "published": "2025-08-14",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-08/14/nw.D110000gmrb_20250814_2-03.htm",
+      "keywords": [
+        "智能技术",
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "此前发布的《“十四五”机器人产业发展规划》明确提高产业创新能力、夯实产业发展基础等主要任务。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "产业链协同创新带来新体验（链接）",
+      "source": "人民日报",
+      "published": "2025-08-14",
+      "url": "https://www.peopleapp.com/column/30049967738-500007032384",
+      "keywords": [
+        "供应链",
+        "数字经济",
+        "智能技术",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "值得一提的是，产业链协同创新成效显著，硬件厂商与AI技术提供商开展深度合作，带来了多终端智能协同的新体验。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "广西建设面向东盟的“数据流通便利地”",
+      "source": "人民日报",
+      "published": "2025-08-14",
+      "url": "https://www.peopleapp.com/column/30049967772-500007032418",
+      "keywords": [
+        "数据要素",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于修改《中华人民共和国外国人入境出境管理条例》的决定",
+      "source": "中国政府网",
+      "published": "2025-08-14",
+      "url": "https://www.gov.cn/zhengce/content/202508/content_7036507.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改〈中华人民共和国外国人入境出境管理条例〉的决定》已经2025年7月16日国务院第63次常务会议通过，现予公布，自2025年10月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "date": "2024-09-12",
+  "material": "2024-09-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "高校院所科技成果转化成效屡创新高",
+      "source": "光明日报",
+      "published": "2024-09-11",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-09/11/nw.D110000gmrb_20240911_6-08.htm",
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "报告显示，我国高等院校和科研院所科研人员始终保持高昂的创新创业热情，不断攻坚克难，推动科技成果转化成效屡创新高。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "锚定创新，壮大人形机器人产业（人民时评）",
+      "source": "人民日报",
+      "published": "2024-09-11",
+      "url": "https://www.peopleapp.com/column/30046561323-500005747568",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "作为一种新型生产工具，机器人已经成为科技竞争的新高地、未来产业的新赛道、经济发展的新引擎，对加快发展新质生产力具有重要意义。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "第三届全球人工智能峰会聚焦发展与挑战",
+      "source": "人民日报",
+      "published": "2024-09-11",
+      "url": "https://www.peopleapp.com/column/30046561362-500005747606",
+      "keywords": [
+        "人工智能",
+        "生成式人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本次峰会主题是“利用人工智能造福人类”，重点关注国家人工智能战略、生成式人工智能、实际应用、伦理道德、智慧城市等八大领域。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【奋进强国路 阔步新征程】改革，点燃科技创新引擎",
+      "source": "光明日报",
+      "published": "2024-09-11",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-09/11/nw.D110000gmrb_20240911_3-01.htm",
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "培育发展能源领域新质生产力",
+      "source": "人民日报",
+      "published": "2024-09-11",
+      "url": "https://www.peopleapp.com/column/30046561368-500005747612",
+      "keywords": [
+        "新质生产力",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为我国首个能源革命综合改革试点省份，近年来，山西能源绿色低碳步伐加快，能源供应保障更加有力，全力培育发展能源领域新质生产力，加快建设新型能源体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于加强监管防范风险推动保险业高质量发展的若干意见",
+      "source": "中国政府网",
+      "published": "2024-09-11",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6973834.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "数据治理",
+        "数字化转型"
+      ],
+      "takeaway": "党的十八大以来，我国保险业快速发展，在保障和改善民生、防灾减损、服务实体经济等方面发挥了重要作用。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<h1>中国政府网最新政策</h1>
+<p class="policy-subtitle">按官网栏目发布日期排序。<a href="https://www.gov.cn/zhengce/zuixin/">查看官方栏目</a></p>
+<section class="policy-catalog" aria-label="最新政策目录">
+  <div class="policy-controls">
+    <label>年份 <select id="policy-year"><option value="">全部年份</option></select></label>
+    <label>搜索 <input id="policy-query" type="search" placeholder="标题、日期或来源"></label>
+  </div>
+  <p id="policy-result" class="issue-meta" aria-live="polite"></p>
+  <div id="policy-records" class="stack"></div>
+  <div class="policy-pages">
+    <button id="policy-prev" type="button">上一页</button>
+    <span id="policy-page"></span>
+    <button id="policy-next" type="button">下一页</button>
+  </div>
+</section>
+<script type="application/json" id="policy-index-data">__GOV_POLICY_RECORDS__</script>
+<script>
+  const entries = JSON.parse(document.getElementById('policy-index-data').textContent);
+  const selection = document.getElementById('policy-year');
+  const query = document.getElementById('policy-query');
+  const previous = document.getElementById('policy-prev');
+  const next = document.getElementById('policy-next');
+  const results = document.getElementById('policy-records');
+  const pageSize = 20;
+  let pageNumber = 0;
+
+  function make(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+
+  function renderPolicies() {
+    const needle = query.value.trim().toLowerCase();
+    const matched = entries.filter(entry => (!selection.value || entry.published.startsWith(selection.value)) &&
+      (!needle || `${entry.title} ${entry.published} ${entry.byline || entry.source}`.toLowerCase().includes(needle)));
+    const pages = Math.max(1, Math.ceil(matched.length / pageSize));
+    pageNumber = Math.max(0, Math.min(pageNumber, pages - 1));
+    document.getElementById('policy-result').textContent = `已找到 ${matched.length} 条 · 栏目共 ${entries.length} 条`;
+    document.getElementById('policy-page').textContent = `${pageNumber + 1} / ${pages}`;
+    previous.disabled = pageNumber === 0;
+    next.disabled = pageNumber >= pages - 1;
+    const cards = matched.slice(pageNumber * pageSize, (pageNumber + 1) * pageSize).map(entry => {
+      const article = make('article', null, 'entry');
+      const title = make('a', entry.title);
+      title.href = entry.url;
+      title.target = '_blank';
+      title.rel = 'noopener';
+      const heading = make('h3');
+      heading.append(title);
+      const details = [entry.published, entry.byline || entry.source];
+      if (entry.detail_status !== '原文已核验') details.push(entry.detail_status || '原文待核验');
+      article.append(heading, make('p', details.join(' · '), 'meta'));
+      if (entry.summary && entry.summary !== '暂未提取') article.append(make('p', entry.summary));
+      return article;
+    });
+    results.replaceChildren(...(cards.length ? cards : [make('p', '没有对应政策。', 'issue-meta')]));
+  }
+
+  for (const year of [...new Set(entries.map(entry => entry.published.slice(0, 4)))].sort().reverse()) {
+    selection.add(new Option(`${year} 年`, year));
+  }
+  function reset() { pageNumber = 0; renderPolicies(); }
+  query.addEventListener('input', reset);
+  selection.addEventListener('change', reset);
+  previous.addEventListener('click', () => { pageNumber -= 1; renderPolicies(); });
+  next.addEventListener('click', () => { pageNumber += 1; renderPolicies(); });
+  renderPolicies();
+</script>

@@ -1,0 +1,52 @@
+{
+  "date": "2024-01-11",
+  "material": "2024-01-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明论坛】推动数据要素高水平应用 发挥数字经济倍增效应",
+      "source": "光明日报",
+      "published": "2024-01-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-01/10/nw.D110000gmrb_20240110_1-02.htm",
+      "keywords": [
+        "数据要素",
+        "数字经济",
+        "产业经济",
+        "数据治理"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "当前，我国数字经济快速发展、数字基础设施规模和能级不断跃升，为更好发挥数据要素作用奠定了坚实基础。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "运用数字技术 开拓消费空间（消费视窗·激发有潜能的消费）",
+      "source": "人民日报",
+      "published": "2024-01-10",
+      "url": "https://www.peopleapp.com/column/30035505993-500005139000",
+      "keywords": [
+        "数字技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "加快推动应急机器人技术发展与应用",
+      "source": "人民日报",
+      "published": "2024-01-10",
+      "url": "https://www.peopleapp.com/column/30035505612-500005139009",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

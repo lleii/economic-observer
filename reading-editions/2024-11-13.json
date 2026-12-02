@@ -1,0 +1,69 @@
+{
+  "date": "2024-11-13",
+  "material": "2024-11-12",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "促进专精特新中小企业发展壮大（政策解读·金融支持高质量发展④）",
+      "source": "人民日报",
+      "published": "2024-11-12",
+      "url": "https://www.peopleapp.com/column/30047318516-500005908075",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "政策解读",
+      "section": 0,
+      "takeaway": "目前，我国已经涌现出专精特新中小企业14.1万家，专精特新“小巨人”企业1.46万家，这些企业在推进新型工业化、发展新质生产力中发挥了重要作用。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】强化企业科技创新主体地位",
+      "source": "光明日报",
+      "published": "2024-11-12",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-11/12/nw.D110000gmrb_20241112_1-03.htm",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "在湖北考察时，习近平总书记强调，实现高水平科技自立自强、发展新质生产力，对科技创新和产业创新融合提出了更为迫切的需求。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于修改《全国年节及纪念日放假办法》的决定",
+      "source": "中国政府网",
+      "published": "2024-11-12",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6986380.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改〈全国年节及纪念日放假办法〉的决定》已经2024年11月8日国务院第45次常务会议通过，现予公布，自2025年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于2025年部分节假日安排的通知",
+      "source": "中国政府网",
+      "published": "2024-11-12",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6986382.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "经党中央、国务院批准，根据2024年11月修订的《全国年节及纪念日放假办法》，自2025年1月1日起，全体公民放假的假日增加2天，其中春节、劳动节各增加1天。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

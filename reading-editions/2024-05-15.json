@@ -1,0 +1,21 @@
+{
+  "date": "2024-05-15",
+  "material": "2024-05-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于加强行政执法协调监督工作体系建设的意见》",
+      "source": "中国政府网",
+      "published": "2024-05-14",
+      "url": "https://www.gov.cn/zhengce/202405/content_6950941.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "构建全面完善的行政执法监督工作体系，对全面提升依法行政水平、加快法治政府建设、推进全面依法治国具有重要意义。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

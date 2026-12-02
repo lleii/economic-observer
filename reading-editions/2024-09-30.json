@@ -1,0 +1,52 @@
+{
+  "date": "2024-09-30",
+  "material": "2024-09-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "工业和信息化部办公厅关于印发《智能制造典型场景参考指引（2024年版）》的通知",
+      "source": "工业和信息化部",
+      "published": "2024-09-29",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2024/art_9832a0a4b4aa4792838ea6f0555c7ab4.html",
+      "keywords": [
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已核对工信部官网发布页标题、正文和发布日期。"
+    },
+    {
+      "title": "烈士褒扬条例",
+      "source": "中国政府网",
+      "published": "2024-09-29",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6977481.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《烈士褒扬条例》已经2024年9月18日国务院第41次常务会议修订通过，现予公布，自2025年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《深圳市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-09-29",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6977470.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《深圳市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

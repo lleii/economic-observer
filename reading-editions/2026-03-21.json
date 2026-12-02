@@ -1,0 +1,21 @@
+{
+  "date": "2026-03-21",
+  "material": "2026-03-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅印发《关于加强党建带团建工作的意见》",
+      "source": "中国政府网",
+      "published": "2026-03-20",
+      "url": "https://www.gov.cn/zhengce/202603/content_7063297.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《意见》要求，加强党中央对共青团和青年工作的集中统一领导，坚持共青团受同级党委和上级团组织双重领导、以同级党委领导为主的组织领导体制。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

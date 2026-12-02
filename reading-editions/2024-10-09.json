@@ -1,0 +1,52 @@
+{
+  "date": "2024-10-09",
+  "material": "2024-10-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "数字经济赋能现代化产业体系建设",
+      "source": "光明日报",
+      "published": "2024-10-08",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-10/08/nw.D110000gmrb_20241008_3-11.htm",
+      "keywords": [
+        "数字经济",
+        "产业经济",
+        "企业创新"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "数字经济对现代化产业体系建设的影响在城市内发挥正向推动作用，对周边城市产生辐射效应；知识产权保护总体上会强化数字经济的赋能作用。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "工业机器人应用促进制造业绿色化转型",
+      "source": "光明日报",
+      "published": "2024-10-08",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-10/08/nw.D110000gmrb_20241008_4-11.htm",
+      "keywords": [
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "其中，工业机器人的应用能够有效抑制制造业企业的污染排放强度与能源消耗强度，促进制造业加快绿色化转型。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于进一步提升基层应急管理能力的意见",
+      "source": "中国政府网",
+      "published": "2024-10-08",
+      "url": "https://www.gov.cn/zhengce/202410/content_6978740.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "加强基层应急管理能力建设是防范化解重大安全风险、及时应对处置各类灾害事故的固本之策，是推进应急管理体系和能力现代化的重要内容。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

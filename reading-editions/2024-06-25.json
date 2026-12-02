@@ -1,0 +1,101 @@
+{
+  "date": "2024-06-25",
+  "material": "2024-06-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "科技创新，攀上新高峰",
+      "source": "光明日报",
+      "published": "2024-06-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-06/24/nw.D110000gmrb_20240624_2-01.htm",
+      "keywords": [
+        "企业创新",
+        "智能技术",
+        "新质生产力",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "迈上全面建设社会主义现代化国家新征程、向第二个百年奋斗目标进军，我国科技事业发生历史性、整体性、格局性重大变化，科技创新，攀上新高峰！",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "水禽育种与营养科技创新成果丰硕（科技视点·走近优秀创新团队）",
+      "source": "人民日报",
+      "published": "2024-06-24",
+      "url": "https://www.peopleapp.com/column/30045498124-500005517108",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "他是农科院牧医所副研究员，也是中国工程院院士侯水生领衔的水禽育种与营养科技创新团队的一员。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "把学科专业建在产业链上",
+      "source": "光明日报",
+      "published": "2024-06-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-06/24/nw.D110000gmrb_20240624_4-08.htm",
+      "keywords": [
+        "供应链",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，湖南理工学院瞄准湖南石化全链条产业，将学科链建在产业链上，服务区域产业重大需求和转型升级需要，推动产学研融合，打通成果转化“最后一公里”。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "为科技创新注入更强金融动力（财经观）",
+      "source": "人民日报",
+      "published": "2024-06-24",
+      "url": "https://www.peopleapp.com/column/30045498111-500005517095",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "金融是推动科技创新和产业发展的关键力量之一，推动经济高质量发展，加快培育新质生产力，迫切需要引导更多金融资源流向科技创新和科技型企业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "江苏南通加强科技创新防范保险诈骗（财经短波）",
+      "source": "人民日报",
+      "published": "2024-06-24",
+      "url": "https://www.peopleapp.com/column/30045498122-500005517106",
+      "keywords": [
+        "企业创新",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央 国务院关于2023年度国家科学技术奖励的决定",
+      "source": "中国政府网",
+      "published": "2024-06-24",
+      "url": "https://www.gov.cn/zhengce/202406/content_6959005.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "takeaway": "中国式现代化关键在科技现代化，全面建成社会主义现代化强国关键看科技自立自强。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

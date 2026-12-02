@@ -1,0 +1,21 @@
+{
+  "date": "2024-07-12",
+  "material": "2024-07-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院关于同意在沈阳等6个城市暂时调整实施有关行政法规和经国务院批准的部门规章规定的批复",
+      "source": "中国政府网",
+      "published": "2024-07-11",
+      "url": "https://www.gov.cn/zhengce/content/202407/content_6962582.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于在沈阳市、南京市、杭州市、武汉市、广州市、成都市暂时调整实施有关行政法规和经国务院批准的部门规章规定的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

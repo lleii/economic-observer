@@ -1,0 +1,52 @@
+{
+  "date": "2025-07-02",
+  "material": "2025-07-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "愿同各国一道以科技创新成果为全球发展和世界现代化赋能",
+      "source": "人民日报",
+      "published": "2025-07-01",
+      "url": "https://www.peopleapp.com/column/30049521624-500006349778",
+      "keywords": [
+        "企业创新",
+        "智能技术",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这些展会既是中国新质生产力的全景展示窗口，也成为国际科技交流的重要桥梁，生动诠释了中国开放包容、互利共赢的科技创新理念。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "新生代科研力量助推人形机器人加速成长",
+      "source": "光明日报",
+      "published": "2025-07-01",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-07/01/nw.D110000gmrb_20250701_4-08.htm",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "促进数字贸易改革创新发展（专题深思）",
+      "source": "人民日报",
+      "published": "2025-07-01",
+      "url": "https://www.peopleapp.com/column/30049521659-500006349813",
+      "keywords": [
+        "数字经济",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为一种新型贸易形式和经济形态，数字贸易已日益成为国际贸易发展新前沿、全球经贸规则博弈新阵地。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

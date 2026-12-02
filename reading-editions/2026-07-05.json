@@ -1,0 +1,38 @@
+{
+  "date": "2026-07-05",
+  "material": "2026-07-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "北京太空算力创新中心揭牌",
+      "source": "人民日报",
+      "published": "2026-07-04",
+      "url": "https://www.peopleapp.com/column/30052560172-500007579864",
+      "keywords": [
+        "算力",
+        "供应链",
+        "人工智能",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者王昊男）6月29日，2026全球数字经济大会·太空算力论坛在北京海淀区中关村展示中心举行。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国家数据局综合司关于印发《数据产权登记工作指引（试行）》的通知",
+      "source": "国家数据局",
+      "published": "2026-07-04",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0704/20260703230745065425855_pc.html",
+      "keywords": [
+        "数据要素",
+        "数据治理"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    }
+  ]
+}

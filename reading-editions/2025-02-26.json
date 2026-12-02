@@ -1,0 +1,56 @@
+{
+  "date": "2025-02-26",
+  "material": "2025-02-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "人工智能，抢得走咱的饭碗吗（民生观）",
+      "source": "人民日报",
+      "published": "2025-02-25",
+      "url": "https://www.peopleapp.com/column/30048342643-500006109760",
+      "keywords": [
+        "人工智能",
+        "新质生产力",
+        "企业创新",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "个把月之间，人工智能模型DeepSeek从线上火到线下，由科技成果转化为新质生产力，俨然改变了现实生活。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国—老挝人工智能创新合作中心签约",
+      "source": "人民日报",
+      "published": "2025-02-25",
+      "url": "https://www.peopleapp.com/column/30048342666-500006109783",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这一成果体现了中老共同把握人工智能发展机遇的务实态度，是双方响应《中国—东盟关于推动建立可持续和包容性的数字生态合作联合声明》的典型案例。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院印发《国家突发事件总体应急预案》",
+      "source": "中国政府网",
+      "published": "2025-02-25",
+      "url": "https://www.gov.cn/zhengce/202502/content_7005637.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "人工智能"
+      ],
+      "takeaway": "《国务院关于实施国家突发公共事件总体应急预案的决定》（国发〔2005〕11号）同时废止。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

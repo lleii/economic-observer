@@ -1,0 +1,72 @@
+{
+  "date": "2025-02-14",
+  "material": "2025-02-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动科技创新和产业创新融合发展（有的放矢）",
+      "source": "人民日报",
+      "published": "2025-02-13",
+      "url": "https://www.peopleapp.com/column/30048244994-500006089811",
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这需要高校院所与企业加强合作、协同发力，打通科技创新和产业创新融合发展中的堵点卡点。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "北京数字经济发展动能澎湃（坚定信心，打开改革发展新天地）",
+      "source": "人民日报",
+      "published": "2025-02-13",
+      "url": "https://www.peopleapp.com/column/30048244938-500006089755",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "把握数字经济发展大势，紧抓人工智能“关键变量”，北京加快建设全球数字经济标杆城市，为首都经济社会发展赋力、赋能、赋智。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中东国家打造数字经济新增长点（国际视点）",
+      "source": "人民日报",
+      "published": "2025-02-13",
+      "url": "https://www.peopleapp.com/column/30048245029-500006089846",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "智能技术",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《武汉市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-02-13",
+      "url": "https://www.gov.cn/zhengce/content/202502/content_7003571.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《武汉市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

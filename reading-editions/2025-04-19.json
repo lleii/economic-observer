@@ -1,0 +1,104 @@
+{
+  "date": "2025-04-19",
+  "material": "2025-04-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动科技创新和产业创新深度融合（专家谈）",
+      "source": "人民日报",
+      "published": "2025-04-18",
+      "url": "https://www.peopleapp.com/column/30048821403-500006208706",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "应当看到，当前农业科技创新领域，仍存在“各自为战、低水平重复、转化率不高”等挑战，亟须深化科技体制机制改革，全方位构建适应新质生产力的农业科技创新体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动人工智能更好服务人民健康（无影灯）",
+      "source": "人民日报",
+      "published": "2025-04-18",
+      "url": "https://www.peopleapp.com/column/30048821409-500006208712",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "市场机构预计，到2025年末，全球人工智能应用市场总值将达1270亿美元，其中医疗行业将占总规模的1/5。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "我国首个林草行业大模型研发成功",
+      "source": "人民日报",
+      "published": "2025-04-18",
+      "url": "https://www.peopleapp.com/column/30048821390-500006208693",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "林草行业具有地域广阔、类型复杂、工作难度大等特点，亟须与以大模型为代表的人工智能技术深度融合，提升信息化管理水平，推动林草质量精准提升。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "上海徐汇区招募“人工智能+城市治理”解决方案",
+      "source": "人民日报",
+      "published": "2025-04-17",
+      "url": "https://www.peopleapp.com/column/30048811194-500006206119",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "数字经济",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "未来3年，徐汇区计划投入5亿元扶持资金，吸引全球顶尖团队共建人工智能治理开放生态。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "一把“手工面”，凝聚一条产业链",
+      "source": "人民日报",
+      "published": "2025-04-17",
+      "url": "https://www.peopleapp.com/column/30048811161-500006206086",
+      "keywords": [
+        "供应链",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "国务院关于修改《快递暂行条例》的决定",
+      "source": "中国政府网",
+      "published": "2025-04-18",
+      "url": "https://www.gov.cn/zhengce/content/202504/content_7019786.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "《国务院关于修改〈快递暂行条例〉的决定》已经2025年3月12日国务院第54次常务会议通过，现予公布，自2025年6月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

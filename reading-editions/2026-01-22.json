@@ -1,0 +1,53 @@
+{
+  "date": "2026-01-22",
+  "material": "2026-01-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "湖南郴州推出“人工智能信用修复助手”",
+      "source": "人民日报",
+      "published": "2026-01-21",
+      "url": "https://www.peopleapp.com/column/30051264015-500007317116",
+      "keywords": [
+        "人工智能",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "该系统依托人工智能大数据技术，实时匹配失信企业名单，监测到企业符合信用修复条件后，便会通过智能外呼主动联系企业法人。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】工业机器人出海彰显“中国智造”硬实力",
+      "source": "光明日报",
+      "published": "2026-01-21",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202601/21/content_4549.html",
+      "keywords": [
+        "智能技术",
+        "产业经济",
+        "供应链",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "党的二十届四中全会提出“滚动实施制造业重点产业链高质量发展行动，发展先进制造业集群”，工业机器人产业正是这一方向的生动实践。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院 中央军委关于给陈冬颁发“一级航天功勋奖章” 授予陈中瑞、王杰“英雄航天员”荣誉称号并颁发“三级航天功勋奖章”的决定",
+      "source": "中国政府网",
+      "published": "2026-01-21",
+      "url": "https://www.gov.cn/zhengce/202601/content_7055667.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "神舟二十号载人飞行任务的圆满成功，凝聚着广大科技工作者、航天员、干部职工、解放军指战员的智慧和心血。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

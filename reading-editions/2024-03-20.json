@@ -1,0 +1,72 @@
+{
+  "date": "2024-03-20",
+  "material": "2024-03-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中国加快发展新质生产力带来合作新机遇（国际论坛·读懂中国·读懂中国式现代化）",
+      "source": "人民日报",
+      "published": "2024-03-19",
+      "url": "https://www.peopleapp.com/column/30043955158-500005228919",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "国际社会普遍关注中国经济社会发展，特别是中国加快发展新质生产力的努力，希望从中把握合作新机遇。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】扩大高水平对外开放 积极培育新质生产力",
+      "source": "光明日报",
+      "published": "2024-03-19",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-03/19/nw.D110000gmrb_20240319_5-02.htm",
+      "keywords": [
+        "新质生产力",
+        "供应链",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "对外开放由释放要素流动性转向支持研发和创新的开放制度构建，产生推动经济高质量发展的新动力，为形成强大的新质生产力提供先进制度保障。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中华人民共和国消费者权益保护法实施条例",
+      "source": "中国政府网",
+      "published": "2024-03-19",
+      "url": "https://www.gov.cn/zhengce/content/202403/content_6940158.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《中华人民共和国消费者权益保护法实施条例》已经2024年2月23日国务院第26次常务会议通过，现予公布，自2024年7月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《扎实推进高水平对外开放更大力度吸引和利用外资行动方案》的通知",
+      "source": "中国政府网",
+      "published": "2024-03-19",
+      "url": "https://www.gov.cn/zhengce/content/202403/content_6940154.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数字经济",
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "《扎实推进高水平对外开放更大力度吸引和利用外资行动方案》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

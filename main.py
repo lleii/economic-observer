@@ -6,6 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta
 import html
 import json
+import os
 from pathlib import Path
 import re
 import time
@@ -16,10 +17,14 @@ from bs4 import BeautifulSoup
 import requests
 import yaml
 
+from crawler_progress import CrawlerProgress
+from govcn_policy import inspect_index, official_url, read_index
+from miit_policy import read_department_index
+
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 SHANGHAI = ZoneInfo("Asia/Shanghai")
-CATEGORIES = ("新闻动态", "观点评论", "政策解读")
+CATEGORIES = ("新闻动态", "观点评论", "政策解读", "政策文件")
 DATE = re.compile(r"(?<!\d)(20\d\d)[./年-](0?[1-9]|1[0-2])[./月-](0?[1-9]|[12]\d|3[01])(?!\d)")
 EDITION_DATE = re.compile(r"/(20\d\d)-?(0[1-9]|1[0-2])/(0[1-9]|[12]\d|3[01])/")
 DATE_META = ('meta[name="publishdate"], meta[name="PubDate"], meta[name="pubdate"], '
@@ -128,7 +133,7 @@ def category(title, section, source):
     return "新闻动态"
 
 
-def discover(session, source, today, days, warnings):
+def discover(session, source, today, days, warnings, report=None):
     entries = {}
     listing_count = 0
     domain = source["domain"]
@@ -138,6 +143,8 @@ def discover(session, source, today, days, warnings):
     starts.extend((url, today) for url in source.get("extra_urls", []))
     for start, issue in starts:
         start = start.format(date=issue)
+        if report:
+            report("读取列表", source["name"], start)
         try:
             soup, base = fetch(session, start, domain)
         except (requests.RequestException, ValueError) as exc:
@@ -150,6 +157,8 @@ def discover(session, source, today, days, warnings):
                 if link == base or parse_date(EDITION_DATE, link) != issue:
                     continue
                 try:
+                    if report:
+                        report("读取版面", clean(section.get_text(" ", strip=True)), link)
                     layout, layout_url = fetch(session, link, domain)
                     pages.append((layout, layout_url, clean(section.get_text(" ", strip=True))))
                 except (requests.RequestException, ValueError) as exc:
@@ -172,20 +181,183 @@ def discover(session, source, today, days, warnings):
     return entries, listing_count
 
 
-OFFICIAL_TITLE = re.compile(r"关于.{2,}(的通知|的意见|的决定|的批复)|行动计划|实施方案")
-LOW_SIGNAL_TITLE = re.compile(r"青少年.*(?:AI|人工智能)|科技[“「]?八股文|"
+LOW_SIGNAL_TITLE = re.compile(r"科技[“「]?八股文|"
                                r"(?:大会|论坛|活动).*(?:开幕|举行|圆满落幕)|"
                                r"(?:宣布|正式)?发布.{0,10}新品")
+ORDER_TITLE = re.compile(r"《[^《》]+》")
+ORDER_PAGE_COUNT = re.compile(r"createPageHTML\s*\(\s*(\d+)\s*,")
+ORDER_URL_DATE = re.compile(r"(20\d{2})(\d{2})(\d{2})_")
 
 
-def collect(source, topics, today, days, existing, limit, candidate_pool=False):
+def discover_orders(session, source, status, report):
+    start = source["url"]
+    domain = source["domain"]
+    entries = {}
+    page = 0
+    total = 1
+    while page < total:
+        url = start if not page else urljoin(start, f"index_{page}.html")
+        if report:
+            report("读取委令列表", f"发展改革委令第 {page + 1} 页", url, page, total)
+        try:
+            soup, base = fetch(session, url, domain)
+        except (requests.RequestException, ValueError) as exc:
+            status["warnings"].append(str(exc))
+            page += 1
+            continue
+        status["lists"] += 1
+        if page == 0:
+            pagination = ORDER_PAGE_COUNT.search(str(soup))
+            if pagination:
+                total = int(pagination[1])
+            status["expected_lists"] = total
+        for row in soup.select(".u-list > li"):
+            anchor = row.find("a", href=True, recursive=False)
+            if not anchor:
+                continue
+            title = clean(anchor.get("title") or anchor.get_text(" ", strip=True))
+            order = urljoin(base, anchor["href"]).split("#", 1)[0]
+            if not ORDER_TITLE.search(title) or not trusted(order, domain):
+                continue
+            stamp_node = row.find("span", recursive=False)
+            listed = parse_date(DATE, stamp_node.get_text()) if stamp_node else None
+            entries.setdefault(order, dict(title=title, listed=listed, type="政策文件", policies=[]))
+            for related in row.select(".popbox a[href]"):
+                link = urljoin(base, related["href"]).split("#", 1)[0]
+                label = clean(related.get("title") or related.get_text(" ", strip=True))
+                if not label or not trusted(link, "gov.cn") or link == order:
+                    continue
+                entry = entries.setdefault(link, dict(title=label, listed=None, type="政策解读", policies=[]))
+                policy = {"title": title, "url": order}
+                if policy not in entry["policies"]:
+                    entry["policies"].append(policy)
+        page += 1
+    return entries
+
+
+def collect_orders(session, source, topics, today, days, status, existing, candidate_pool, report):
+    entries = discover_orders(session, source, status, report)
+    status["links"] = len(entries)
+    status["order_links"] = sum(entry["type"] == "政策文件" for entry in entries.values())
+    status["related_links"] = status["links"] - status["order_links"]
+    cutoff = today - timedelta(days=days)
+    candidates = [(url, entry) for url, entry in entries.items()
+                  if (entry["listed"] is None or cutoff <= entry["listed"] <= today)
+                  and not (url in existing and existing[url].get("summary") != MISSING)]
+    # Related explanations have their own publication date. Use URL dates only to order requests.
+    candidates.sort(key=lambda pair: pair[1]["listed"] or
+                    parse_date(ORDER_URL_DATE, pair[0]) or today, reverse=True)
+    items = []
+    for index, (url, entry) in enumerate(candidates):
+        status["checked"] += 1
+        if report:
+            report("核验政策原文" if entry["type"] == "政策文件" else "核验相关解读",
+                   entry["title"], url, index, len(candidates))
+        title = entry["title"]
+        stamp = entry["listed"]
+        paragraphs = []
+        try:
+            soup, final_url = fetch(session, url, urlsplit(url).hostname)
+            stamp = published(soup, final_url, None, stamp)
+            paragraphs = list(dict.fromkeys(clean(p.get_text(" ", strip=True)) for p in soup.select(
+                source["body"] + ', #zoom p, article p') if len(clean(p.get_text(" ", strip=True))) >= 20))
+        except (requests.RequestException, ValueError) as exc:
+            status["warnings"].append(str(exc))
+            status.setdefault("failed_detail", []).append(url)
+            continue
+        status["body"] += bool(paragraphs)
+        if stamp is None:
+            status.setdefault("missing_date", []).append(url)
+            continue
+        status["dated"] += 1
+        if not cutoff <= stamp <= today:
+            continue
+        tags = keywords(title, paragraphs, topics)
+        summary = core_view(title, paragraphs, tags, topics)
+        if summary == MISSING:
+            sentences = (text.strip() for paragraph in paragraphs for text in re.findall(r"[^。！？]+[。！？]", paragraph))
+            summary = next((text for text in sentences if 40 <= len(text) <= 80 and
+                            text.count("“") == text.count("”") and not text.startswith(("近日", "本报讯"))), MISSING)
+        item = dict(title=title, published=stamp.isoformat(), source=source["name"], byline=source["name"],
+                    url=url, tags=tags, type=entry["type"], summary=summary, source_rule="ndrc_orders",
+                    related_policies=entry["policies"])
+        if candidate_pool:
+            item.update(candidate_channel="政策文件待核" if entry["type"] == "政策文件" else "相关解读待核",
+                        evidence_status="正文已提取" if paragraphs else "正文待核", editorial_status="待复核")
+        items.append(item)
+    status["accepted"] = len(items)
+    return items, status
+
+
+def collect_govcn(session, source, topics, today, days, status, existing, candidate_pool, report):
+    if report:
+        report("读取栏目全集", source["name"], source["feed_url"])
+    try:
+        index = read_index(session, source["feed_url"])
+    except (requests.RequestException, ValueError, KeyError, TypeError) as error:
+        status["warnings"].append(str(error))
+        return [], status
+    status.update(lists=1, links=len(index), _policy_index=index)
+    cutoff = today - timedelta(days=days)
+    candidates = [item for item in index if cutoff <= date.fromisoformat(item["published"]) <= today
+                  and not (item["url"] in existing and existing[item["url"]].get("evidence_status") == "正文已提取")]
+    if candidate_pool:
+        for item in candidates:
+            item.update(candidate_channel="政策文件待核", editorial_status="待复核")
+    items = inspect_index(candidates, lambda title, paragraphs: keywords(title, paragraphs, topics), report)
+    status.update(checked=len(candidates), dated=len(items), accepted=len(items),
+                  body=sum(item["evidence_status"] == "正文已提取" for item in items))
+    status["unverified"] = sum(item["detail_status"] != "原文已核验" for item in items)
+    status["warnings"].extend(item.pop("diagnostic") for item in items if "diagnostic" in item)
+    return items, status
+
+
+def collect_miit(source, topics, today, days, existing, limit, candidate_pool, report):
+    items, status = collect(dict(source, miit_library=False), topics, today, days, existing, limit,
+                            candidate_pool, report)
+    cutoff = today - timedelta(days=days)
+    try:
+        with requests.Session() as session:
+            index, scope = read_department_index(session, range(cutoff.year, today.year + 1), report)
+    except (requests.RequestException, ValueError, KeyError, TypeError) as error:
+        status['warnings'].append(f'工信部政策文件库：{error}')
+        return items, status
+    status['library_pages'] = scope['pages']
+    status['lists'] += scope['pages']
+    status['links'] += len(index)
+    already = {item['url'] for item in items}
+    candidates = [row for row in index if cutoff <= date.fromisoformat(row['published']) <= today
+                  and row['url'] not in already and not (row['url'] in existing and
+                  existing[row['url']].get('evidence_status') == '正文已提取')]
+    inspected = inspect_index(candidates, lambda title, body: keywords(title, body, topics), report)
+    additional = [row for row in inspected if row.get('department_verified')]
+    if candidate_pool:
+        for row in additional:
+            row.update(candidate_channel='政策文件待核', editorial_status='待复核')
+    status['checked'] += len(candidates)
+    status['dated'] += len(additional)
+    status['body'] += sum(row['evidence_status'] == '正文已提取' for row in additional)
+    status['warnings'].extend(row.pop('diagnostic') for row in inspected if 'diagnostic' in row)
+    status['department_unverified'] = len(inspected) - len(additional)
+    items.extend(additional)
+    status['accepted'] = len(items)
+    return items, status
+
+
+def collect(source, topics, today, days, existing, limit, candidate_pool=False, report=None):
+    if source.get('miit_library'):
+        return collect_miit(source, topics, today, days, existing, limit, candidate_pool, report)
     status = {"source": source["name"], "lists": 0, "links": 0, "checked": 0,
               "dated": 0, "body": 0, "accepted": 0, "other_origin": 0, "warnings": []}
     warnings = status["warnings"]
     items = []
     with requests.Session() as session:
         session.headers["User-Agent"] = "Mozilla/5.0 (compatible; EconResearchDaily/1.0)"
-        entries, status["lists"] = discover(session, source, today, days, warnings)
+        if source.get("govcn_latest"):
+            return collect_govcn(session, source, topics, today, days, status, existing, candidate_pool, report)
+        if source.get("ndrc_orders"):
+            return collect_orders(session, source, topics, today, days, status, existing, candidate_pool, report)
+        entries, status["lists"] = discover(session, source, today, days, warnings, report)
         status["links"] = len(entries)
         cutoff = today - timedelta(days=days)
         candidates = [(link, values) for link, values in entries.items()
@@ -200,7 +372,16 @@ def collect(source, topics, today, days, existing, limit, candidate_pool=False):
                     commentary if candidate_pool else False, stamp or today)
 
         candidates.sort(key=priority, reverse=True)
-        for link, (title, listed, section) in candidates[:limit]:
+        policy_path = source.get("policy_path")
+        if policy_path:
+            policy_entries = [item for item in candidates if re.search(policy_path, urlsplit(item[0]).path)]
+            regular_entries = [item for item in candidates if not re.search(policy_path, urlsplit(item[0]).path)]
+            candidates = policy_entries + regular_entries[:limit]
+        else:
+            candidates = candidates[:limit]
+        for index, (link, (title, listed, section)) in enumerate(candidates):
+            if report:
+                report("核验文章", title, link, index, len(candidates))
             status["checked"] += 1
             paragraphs = []
             stamp = listed
@@ -243,15 +424,16 @@ def collect(source, topics, today, days, existing, limit, candidate_pool=False):
             if not cutoff <= stamp <= today:
                 continue
             tags = keywords(title, paragraphs, topics)
-            formal = bool(source.get("policy_path") and
-                          re.search(source["policy_path"], urlsplit(link).path) and
-                          OFFICIAL_TITLE.search(title))
-            if len(tags) < 2 and not (candidate_pool and formal):
+            policy_entry = policy_path and re.search(policy_path, urlsplit(link).path)
+            formal = bool(policy_entry and (not source.get('policy_requires_book_title', True) or ORDER_TITLE.search(title)))
+            if policy_entry and not formal:
+                continue
+            if len(tags) < 2 and not formal:
                 continue
             if candidate_pool and not formal and LOW_SIGNAL_TITLE.search(title):
                 continue
             items.append(dict(title=title, published=stamp.isoformat(), source=source["name"], byline=byline,
-                              url=link, tags=tags, type=category(title, section, source),
+                              url=link, tags=tags, type="政策文件" if formal else category(title, section, source),
                               summary=core_view(title, paragraphs, tags, topics)))
             if candidate_pool:
                 items[-1].update(
@@ -302,26 +484,91 @@ def main():
     parser.add_argument("--source", action="append", help="仅检查指定来源，可重复传入")
     parser.add_argument("--check", action="store_true", help="打印诊断，不写入归档")
     parser.add_argument("--candidate-pool", action="store_true", help="更新独立候选池，无网页输出")
+    monitor_default = None if os.getenv("GITHUB_ACTIONS") == "true" else ROOT / ".crawler-progress.json"
+    parser.add_argument("--progress-file", type=Path, default=monitor_default, help="输出本地监控用的进度 JSON")
     args = parser.parse_args()
     config = yaml.safe_load((ROOT / "sources.yaml").read_text(encoding="utf-8-sig"))
     selected = [s for s in config["sources"] if not args.source or s["name"] in args.source]
     if not selected or args.days < 0 or args.limit < 1:
         parser.error("请检查来源名称、天数和请求上限")
+    progress = CrawlerProgress(args.progress_file, [source["name"] for source in selected]) if args.progress_file else None
+    try:
+        run_collection(args, config, selected, progress)
+    except BaseException:
+        if progress:
+            progress.finish(False, "采集已中断，请查看命令行输出。")
+        raise
+    if progress:
+        progress.finish(True, "采集完成，结果已输出。")
+
+
+def item_matches_source(item, source):
+    if item["source"] != source["name"]:
+        return False
+    if source.get("govcn_latest"):
+        return item.get("source_rule") == "govcn_latest" and official_url(item["url"])
+    if source.get('miit_library') and item.get('source_rule') == 'miit_library':
+        return official_url(item['url'])
+    if source.get("ndrc_orders"):
+        return item.get("source_rule") == "ndrc_orders" and trusted(item["url"], "gov.cn")
+    policy_path = source.get("policy_path")
+    if (policy_path and source.get('policy_requires_book_title', True) and
+            re.search(policy_path, urlsplit(item["url"]).path) and not ORDER_TITLE.search(item["title"])):
+        return False
+    return trusted(item["url"], source["domain"])
+
+
+def save_govcn_index(index, items):
+    path = DATA / "govcn-policy-index.json"
+    previous = json.loads(path.read_text(encoding="utf-8-sig")) if path.exists() else []
+    details = {item["url"]: item for item in [*previous, *items] if item.get("detail_status") == "原文已核验"}
+    output = []
+    for item in index:
+        detail = details.get(item["url"], {})
+        if detail.get("title") != item["title"] or detail.get("published") != item["published"]:
+            detail = {}
+        output.append({**detail, **item})
+    write_file(path, json.dumps(output, ensure_ascii=False, indent=2) + "\n")
+
+
+def run_collection(args, config, selected, progress):
     now = datetime.now(SHANGHAI)
     archive = DATA / ("candidates.json" if args.candidate_pool else "items.json")
     existing = {}
     if archive.exists() and not args.check:
         for item in json.loads(archive.read_text(encoding="utf-8-sig")):
             if item.get("type") in CATEGORIES and item.get("summary") and any(
-                trusted(item["url"], s["domain"]) and s["name"] == item["source"] for s in config["sources"]
+                item_matches_source(item, source) for source in config["sources"]
             ):
                 existing[item["url"]] = item
     statuses = []
+    def collect_source(source):
+        name = source["name"]
+
+        def report(*entry):
+            progress.report(name, *entry)
+
+        try:
+            items, status = collect(source, config["topics"], now.date(), args.days, existing,
+                                    args.limit, args.candidate_pool, report if progress else None)
+        except BaseException:
+            if progress:
+                progress.report(name, "失败")
+            raise
+        if progress:
+            warning_count = len(status["warnings"])
+            detail = f'入池 {status["accepted"]} 条，核验 {status["checked"]} 条'
+            if warning_count:
+                detail += f"，记录 {warning_count} 条访问提示"
+            progress.report(name, "完成", detail)
+        return items, status
+
     with ThreadPoolExecutor(max_workers=7) as executor:
-        futures = [executor.submit(collect, s, config["topics"], now.date(), args.days,
-                                   existing, args.limit, args.candidate_pool) for s in selected]
-        results = [future.result() for future in futures]
+        results = list(executor.map(collect_source, selected))
     for items, status in results:
+        policy_index = status.pop("_policy_index", None)
+        if policy_index is not None and not args.check:
+            save_govcn_index(policy_index, items)
         existing.update((item["url"], item) for item in items)
         statuses.append(status)
         print(json.dumps(status, ensure_ascii=False), flush=True)

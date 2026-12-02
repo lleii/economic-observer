@@ -1,0 +1,24 @@
+{
+  "date": "2025-06-26",
+  "material": "2025-06-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院办公厅关于进一步规范和提升12345热线服务的意见",
+      "source": "中国政府网",
+      "published": "2025-06-25",
+      "url": "https://www.gov.cn/zhengce/content/202506/content_7029400.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "数据治理"
+      ],
+      "takeaway": "12345政务服务便民热线（简称12345热线）是倾听群众和企业诉求、推动解决实际问题的重要渠道，是优化政务服务、提升行政效能的重要抓手。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

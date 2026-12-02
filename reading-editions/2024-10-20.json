@@ -1,0 +1,21 @@
+{
+  "date": "2024-10-20",
+  "material": "2024-10-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中华人民共和国两用物项出口管制条例",
+      "source": "中国政府网",
+      "published": "2024-10-19",
+      "url": "https://www.gov.cn/zhengce/content/202410/content_6981399.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《中华人民共和国两用物项出口管制条例》已经2024年9月18日国务院第41次常务会议通过，现予公布，自2024年12月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

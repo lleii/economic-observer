@@ -1,0 +1,36 @@
+{
+  "date": "2025-09-24",
+  "material": "2025-09-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "报告显示：我国科技成果转化活跃度持续提升",
+      "source": "光明日报",
+      "published": "2025-09-23",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-09/23/nw.D110000gmrb_20250923_2-08.htm",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "报告对全国高校院所科技成果转化情况进行分析研究，旨在让有关政府部门和社会公众了解我国科技成果转化总体进展情况，更好地营造科技创新氛围。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "军用土地管理条例",
+      "source": "中国政府网",
+      "published": "2025-09-23",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7041917.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "第一条 为了加强军用土地管理，保护和合理利用军用土地，保障国防和军队建设需要，根据《中华人民共和国国防法》、《中华人民共和国土地管理法》等法律，制定本条例。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

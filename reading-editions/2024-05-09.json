@@ -1,0 +1,26 @@
+{
+  "date": "2024-05-09",
+  "material": "2024-05-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院办公厅关于创新完善体制机制推动招标投标市场规范健康发展的意见",
+      "source": "中国政府网",
+      "published": "2024-05-08",
+      "url": "https://www.gov.cn/zhengce/content/202405/content_6949845.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "人工智能",
+        "企业创新",
+        "数字化转型"
+      ],
+      "takeaway": "招标投标市场是全国统一大市场和高标准市场体系的重要组成部分，对提高资源配置效率效益、持续优化营商环境具有重要作用。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

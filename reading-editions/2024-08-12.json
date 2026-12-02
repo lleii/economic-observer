@@ -1,0 +1,41 @@
+{
+  "date": "2024-08-12",
+  "material": "2024-08-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "陕煤集团以科技创新推动产业升级（走企业，看高质量发展）",
+      "source": "人民日报",
+      "published": "2024-08-11",
+      "url": "https://www.peopleapp.com/column/30046202399-500005660772",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央 国务院关于加快经济社会发展全面绿色转型的意见",
+      "source": "中国政府网",
+      "published": "2024-08-11",
+      "url": "https://www.gov.cn/zhengce/202408/content_6967665.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "数字技术",
+        "人工智能"
+      ],
+      "takeaway": "牢固树立绿水青山就是金山银山的理念，将绿色转型的要求融入经济社会发展全局，全方位、全领域、全地域推进绿色转型，构建人与自然生命共同体。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

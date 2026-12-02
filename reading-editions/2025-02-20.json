@@ -1,0 +1,85 @@
+{
+  "date": "2025-02-20",
+  "material": "2025-02-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "海南海底智算中心集群启用",
+      "source": "人民日报",
+      "published": "2025-02-19",
+      "url": "https://www.peopleapp.com/column/30048294760-500006098986",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "目前，智算中心集群已与近10家企业签约，将应用于人工智能大模型训练和推理、工业仿真、游戏制作以及海洋科学研究等方面。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】数字技术成京津冀协同发展重要驱动力",
+      "source": "光明日报",
+      "published": "2025-02-19",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-02/19/nw.D110000gmrb_20250219_1-02.htm",
+      "keywords": [
+        "数字技术",
+        "数字经济",
+        "数字化转型",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "在此过程中，数字技术推动各产业间及产业链上下游的资源互通与共用，通过资源高效配置加速产业向高端化转型。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "智能算力规模增长超七成释放啥信号（高质量发展看亮点·读数）",
+      "source": "人民日报",
+      "published": "2025-02-19",
+      "url": "https://www.peopleapp.com/column/30048294742-500006098968",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "电影中的特效、渲染和生活中常用的生成式人工智能、人脸识别、即时翻译等，都离不开智能算力的支撑。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国际玉米技术创新与成果转化中心在海南三亚建成",
+      "source": "人民日报",
+      "published": "2025-02-19",
+      "url": "https://www.peopleapp.com/column/30048294774-500006099000",
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于转发商务部、国家发展改革委《2025年稳外资行动方案》的通知",
+      "source": "中国政府网",
+      "published": "2025-02-19",
+      "url": "https://www.gov.cn/zhengce/content/202502/content_7004409.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "新质生产力"
+      ],
+      "takeaway": "商务部、国家发展改革委《2025年稳外资行动方案》已经国务院同意，现转发给你们，请认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "date": "2026-07-18",
+  "material": "2026-07-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "谋算力也应提效能（人民时评）",
+      "source": "人民日报",
+      "published": "2026-07-17",
+      "url": "https://www.peopleapp.com/column/30052678914-500007601742",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "从超节点集群、光互连技术到跨芯片统一算力基座，本届大会集中呈现中国在算力基础设施领域的完整自主技术图谱。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "让人工智能成为造福全人类的国际公共产品",
+      "source": "光明日报",
+      "published": "2026-07-17",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/17/content_19528.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，中国高度重视人工智能的发展和治理，积极推动人工智能科技创新与产业创新深度融合，赋能经济社会高质量发展，助力提升人民群众生活品质。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "深化人工智能合作 实现智能红利共享（大使随笔）",
+      "source": "人民日报",
+      "published": "2026-07-17",
+      "url": "https://www.peopleapp.com/column/30052678890-500007601718",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "数字经济",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "与此同时，中国人工智能治理理念和实践也日臻丰富完善，以实际行动践行了习近平主席提出的全球治理倡议，成为全球人工智能治理不可或缺的重要力量。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】以正确政绩观护航新质生产力发展",
+      "source": "光明日报",
+      "published": "2026-07-17",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/17/content_19517.html",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "在大力发展新质生产力进程中，基础研究厚积薄发绝非朝夕之功，是最需要涵养长远眼光、深耕潜绩的领域，难以靠短期数据衡量成效。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“人工智能应该是造福全人类的国际公共产品”",
+      "source": "人民日报",
+      "published": "2026-07-17",
+      "url": "https://www.peopleapp.com/column/30052678892-500007601720",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "世界渴望倾听中国方案，期待本次大会成为全球人工智能治理的关键里程碑，为推动人工智能朝着向善普惠的方向发展汇聚共识、增添动能。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《招标投标领域信用管理暂行办法》 2026年第44号令",
+      "source": "国家发展改革委",
+      "published": "2026-07-17",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202607/t20260716_1406530.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    },
+    {
+      "title": "国家发展改革委有关负责同志就《招标投标领域信用管理暂行办法》答记者问",
+      "source": "国家发展改革委",
+      "published": "2026-07-17",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202607/t20260716_1406532.html",
+      "keywords": [],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "围绕社会各界关注的问题，国家发展改革委有关负责同志就《办法》相关情况回答了记者的提问。",
+      "source_rule": "ndrc_orders",
+      "related_policies": [
+        {
+          "title": "《招标投标领域信用管理暂行办法》 2026年第44号令",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202607/t20260716_1406530.html"
+        }
+      ],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

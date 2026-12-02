@@ -1,0 +1,82 @@
+{
+  "date": "2025-10-23",
+  "material": "2025-10-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "从田间到舌尖，培育特色产业链",
+      "source": "人民日报",
+      "published": "2025-10-22",
+      "url": "https://www.peopleapp.com/column/30050568332-500007157401",
+      "keywords": [
+        "供应链",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "同期，还配套举办了食品及农产品加工产业生态展，设立食品加工装备制造馆、食品及农产品加工产业生态馆等，从田间到舌尖，系统呈现全产业链生态发展格局。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【决胜“十四五”】创新迭代，人工智能活力澎湃",
+      "source": "光明日报",
+      "published": "2025-10-22",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-10/22/nw.D110000gmrb_20251022_2-01.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "李超介绍，不少民营企业抢抓人工智能赛道，已经成为“人工智能+”行动的参与者、推动者、受益者。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "宝马集团：以开放合作与科技创新共绘绿色智能出行新图景",
+      "source": "人民日报",
+      "published": "2025-10-22",
+      "url": "https://www.peopleapp.com/column/30050568360-500007157429",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "“中国科技创新之路越走越宽广”（国际人士看中国“十四五”成就）",
+      "source": "人民日报",
+      "published": "2025-10-22",
+      "url": "https://www.peopleapp.com/column/30050568287-500007157356",
+      "keywords": [
+        "企业创新",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于同意设立“全民阅读活动周”的批复",
+      "source": "中国政府网",
+      "published": "2025-10-22",
+      "url": "https://www.gov.cn/zhengce/content/202510/content_7045361.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "暂未提取",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。"
+    }
+  ]
+}

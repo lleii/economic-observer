@@ -14,8 +14,9 @@
       ],
       "type": "观点评论",
       "section": 0,
-      "takeaway": "暂未提取",
-      "verification": "原站标题及2026-11-30发布日期已核验；正文提炼尚未完成，不以采集摘要代替。"
+      "takeaway": "一位既具备扎实专业判断力、又理解技术机制的研究者，借助人工智能可以完成过去需要数人合作才能完成的工作；而那些对技术敬而远之的人，将在效率和视野上被迅速拉开差距。",
+      "verification": "常规爬虫已核对来源与日期，并留存正文摘句。",
+      "takeaway_kind": "正文摘句"
     },
     {
       "title": "因地制宜，写好科技金融文章（财经深一度）",
@@ -234,6 +235,81 @@
       "verification": "原文2026-11-24 16:27；欧方拟于12月1日采取措施，不写为已实施。",
       "section": 1,
       "recent_supplement": true
+    },
+    {
+      "title": "用高水平法治护航新质生产力发展（有的放矢）",
+      "source": "人民日报",
+      "published": "2026-11-30",
+      "url": "https://www.peopleapp.com/column/30053663150-500007808547",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "扎实推动高质量发展，因地制宜发展新质生产力，必须更好发挥法治固根本、稳预期、利长远的保障作用，用高水平法治护航新质生产力加快发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“5G+工业互联网”项目批量落地",
+      "source": "经济日报",
+      "published": "2026-11-30",
+      "url": "http://www.ce.cn/cysc/newmain/yc/jsxw/202611/t20261130_3312630.shtml",
+      "keywords": [
+        "数字化转型",
+        "人工智能",
+        "产业经济",
+        "数字经济"
+      ],
+      "section": 0,
+      "takeaway": "此外，各城市常态化开展工业互联网一体化进园区“百城千园行”活动，推动优质服务商及产品资源信息跨区域共享。",
+      "type": "新闻动态",
+      "verification": "常规爬虫已核对来源与日期，并留存正文摘句。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能辅助写作的文献风险及应对策略",
+      "source": "光明日报",
+      "published": "2026-11-30",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202611/30/content_31664.html",
+      "keywords": [
+        "人工智能",
+        "数据要素"
+      ],
+      "section": 0,
+      "takeaway": "近年来，古籍数字化让中国古典文学研究进入了前所未有的材料极大扩充时代，人工智能（AI）技术又让我们拥有了整合大量异质材料的超经验能力。",
+      "type": "观点评论",
+      "verification": "常规爬虫已核对来源与日期，并留存正文摘句。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《国际科技创新中心指数2026》发布",
+      "source": "人民日报",
+      "published": "2026-11-30",
+      "url": "https://www.peopleapp.com/column/30053663154-500007808551",
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "跨境赌博防治条例",
+      "source": "中国政府网",
+      "published": "2026-11-30",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《跨境赌博防治条例》已经2026年10月23日国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
     }
   ]
 }

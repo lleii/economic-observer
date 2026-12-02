@@ -1,0 +1,41 @@
+{
+  "date": "2026-02-15",
+  "material": "2026-02-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "强化科技创新和产业创新深度融合",
+      "source": "人民日报",
+      "published": "2026-02-14",
+      "url": "https://www.peopleapp.com/column/30051439331-500007354951",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "考察期间，总书记听取北京市委和市政府工作汇报，强调“统筹教育科技人才一体发展，强化科技创新和产业创新深度融合，大力发展新质生产力”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "供水条例",
+      "source": "中国政府网",
+      "published": "2026-02-14",
+      "url": "https://www.gov.cn/zhengce/content/202602/content_7058028.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "takeaway": "《供水条例》已经2025年12月31日国务院第76次常务会议通过，现予公布，自2026年6月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

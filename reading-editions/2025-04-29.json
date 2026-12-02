@@ -1,0 +1,72 @@
+{
+  "date": "2025-04-29",
+  "material": "2025-04-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "迪拜加快发展人工智能产业",
+      "source": "人民日报",
+      "published": "2025-04-28",
+      "url": "https://www.peopleapp.com/column/30048916992-500006228765",
+      "keywords": [
+        "人工智能",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "由迪拜人工智能中心与迪拜未来基金会联合举办的首届“迪拜人工智能周”日前在阿联酋迪拜落幕。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "清华大学成立人工智能医院",
+      "source": "光明日报",
+      "published": "2025-04-28",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-04/28/nw.D110000gmrb_20250428_7-08.htm",
+      "keywords": [
+        "人工智能",
+        "智能体"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "人工智能是第四次工业革命关键引擎，智慧医疗作为重点交叉方向具有重要的研究和应用价值。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能时代，教育学何为（新语）",
+      "source": "人民日报",
+      "published": "2025-04-28",
+      "url": "https://www.peopleapp.com/column/30048916966-500006228739",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "人工智能时代，教育应秉持什么样的思想理念，大学应如何创新办学模式，在支撑强国建设、推动人类文明进步中发挥更大作用？",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院关于表彰全国劳动模范和先进工作者的决定",
+      "source": "中国政府网",
+      "published": "2025-04-28",
+      "url": "https://www.gov.cn/zhengce/202504/content_7021551.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "智能技术",
+        "企业创新",
+        "产业经济",
+        "人工智能"
+      ],
+      "takeaway": "近年来，在以习近平同志为核心的党中央坚强领导下，全党全国各族人民砥砺奋进、攻坚克难，中国式现代化迈出新的坚实步伐。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

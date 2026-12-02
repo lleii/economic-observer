@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-27",
+  "material": "2026-10-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "从乌兰察布发展绿色算力，感悟因地制宜方法论（创新谈）",
+      "source": "人民日报",
+      "published": "2026-10-26",
+      "url": "https://www.peopleapp.com/column/30053419737-500007756834",
+      "keywords": [
+        "算力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "乌兰察布“风光”资源丰沛，近些年发挥绿电、气候、区位等比较优势，绿色算力产业发展取得积极成效。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "新央企如何加快释放数据要素价值（经济新方位）",
+      "source": "人民日报",
+      "published": "2026-10-26",
+      "url": "https://www.peopleapp.com/column/30053419664-500007756761",
+      "keywords": [
+        "数据要素",
+        "算力",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "事业单位登记管理条例",
+      "source": "中国政府网",
+      "published": "2026-10-26",
+      "url": "https://www.gov.cn/zhengce/content/202610/content_7084279.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《事业单位登记管理条例》已经2026年9月28日国务院第98次常务会议通过，现予公布，自2026年12月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

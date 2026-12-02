@@ -1,0 +1,41 @@
+{
+  "date": "2024-08-22",
+  "material": "2024-08-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "四川高速公路“发卡机器人”上岗",
+      "source": "人民日报",
+      "published": "2024-08-21",
+      "url": "https://www.peopleapp.com/column/30046320235-500005689353",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者李凯旋）近日，四川省首套高速公路入口人工智能机械臂“发卡机器人”和出口多方式自助缴费系统在巴广渝高速公路协兴收费站“上岗”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于完善市场准入制度的意见",
+      "source": "中国政府网",
+      "published": "2024-08-21",
+      "url": "https://www.gov.cn/zhengce/202408/content_6969720.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "新质生产力",
+        "人工智能",
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "市场准入制度是社会主义市场经济基础制度之一，是推动有效市场和有为政府更好结合的关键。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "date": "2025-12-17",
+  "material": "2025-12-16",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "内蒙古工业大学：以科技创新助力民族地区共同富裕",
+      "source": "光明日报",
+      "published": "2025-12-16",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-12/16/nw.D110000gmrb_20251216_5-03.htm",
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "近年来，学校始终坚持厚植实践沃土，充分发挥高校科技创新生力军作用，主动对接国家战略需求与区域经济发展需要，持续激发教师科技创新动能。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以场景为牵引推动科技创新和产业创新深度融合（专题深思）",
+      "source": "人民日报",
+      "published": "2025-12-16",
+      "url": "https://www.peopleapp.com/column/30050990076-500007258236",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "日前举行的中央经济工作会议指出：“围绕发展新质生产力，推动科技创新和产业创新深度融合”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【回望2025中国经济】科技创新，为高质量发展注入动力",
+      "source": "光明日报",
+      "published": "2025-12-16",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-12/16/nw.D110000gmrb_20251216_5-01.htm",
+      "keywords": [
+        "企业创新",
+        "智能技术",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这一年，我国科技创新活力迸发，新质生产力加速形成，高技术制造业和数字经济蓬勃发展，为经济高质量发展注入动力。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "全民阅读促进条例",
+      "source": "中国政府网",
+      "published": "2025-12-16",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7051858.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《全民阅读促进条例》已经2025年11月27日国务院第73次常务会议通过，现予公布，自2026年2月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

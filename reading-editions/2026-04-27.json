@@ -1,0 +1,23 @@
+{
+  "date": "2026-04-27",
+  "material": "2026-04-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅 国务院办公厅关于加强新就业群体服务管理的意见",
+      "source": "中国政府网",
+      "published": "2026-04-26",
+      "url": "https://www.gov.cn/zhengce/202604/content_7066998.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能"
+      ],
+      "takeaway": "新就业群体是社会主义劳动者的重要组成部分，是经济社会发展不可或缺的重要力量。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

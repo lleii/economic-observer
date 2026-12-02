@@ -1,0 +1,54 @@
+{
+  "date": "2025-07-30",
+  "material": "2025-07-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "数字经济推动新型工业化的实践路径",
+      "source": "光明日报",
+      "published": "2025-07-29",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-07/29/nw.D110000gmrb_20250729_3-11.htm",
+      "keywords": [
+        "数字经济",
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "郭晗、侯雪花在《改革》2025年第2期 撰文指出，数字经济是新一轮科技革命和产业变革最活跃的领域。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“人工智能+”为消费添新色",
+      "source": "人民日报",
+      "published": "2025-07-28",
+      "url": "https://www.peopleapp.com/column/30049794820-500006401764",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年印发的《提振消费专项行动方案》提出，开展“人工智能+”行动，促进“人工智能+消费”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《地方党政领导干部生态环境保护责任制规定（试行）》",
+      "source": "中国政府网",
+      "published": "2025-07-29",
+      "url": "https://www.gov.cn/zhengce/202507/content_7034372.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "第一条 为了坚持和加强党对生态文明建设的全面领导，健全落实生态环境保护责任制，根据有关党内法规和法律，制定本规定。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "date": "2024-10-11",
+  "material": "2024-10-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅国务院办公厅关于加快公共数据资源开发利用的意见",
+      "source": "人民日报",
+      "published": "2024-10-10",
+      "url": "https://www.peopleapp.com/column/30046893874-500005820875",
+      "keywords": [
+        "数据要素",
+        "数字经济",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "为加快公共数据资源开发利用，充分释放公共数据要素潜能，推动高质量发展，经党中央、国务院同意，现提出如下意见。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "当教育插上人工智能的翅膀",
+      "source": "光明日报",
+      "published": "2024-10-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-10/10/nw.D110000gmrb_20241010_2-16.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "就人工智能的发展而言，我们需要思考什么是人类智力所独有的特征，要做到像人类一样拥有智能行为，计算机需要哪些能力？",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "网络数据安全管理条例",
+      "source": "人民日报",
+      "published": "2024-10-10",
+      "url": "https://www.peopleapp.com/column/30046893938-500005820939",
+      "keywords": [
+        "数据治理",
+        "数据安全"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "《网络数据安全管理条例》已经2024年8月30日国务院第40次常务会议通过，现予公布，自2025年1月1日起施行。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "第三届全球数字贸易法治论坛在杭州举办",
+      "source": "人民日报",
+      "published": "2024-10-10",
+      "url": "https://www.peopleapp.com/column/30046893905-500005820906",
+      "keywords": [
+        "数字经济",
+        "数字贸易"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "来自国内外的专家学者共同探讨全球数字贸易法治体系建设和规则创新等前沿问题，为加快构建全球数字贸易法治体系、激发数字经济活力、促进数字贸易健康发展贡献力量。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意在厦门市暂时调整实施有关行政法规规定的批复",
+      "source": "中国政府网",
+      "published": "2024-10-10",
+      "url": "https://www.gov.cn/zhengce/content/202410/content_6979078.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "三、国家发展改革委要会同有关方面密切跟踪综合改革试点进展，加强统筹协调和指导评估，在相关试点任务结束前及时商司法部研提后续工作建议。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

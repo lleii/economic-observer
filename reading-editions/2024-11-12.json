@@ -1,0 +1,54 @@
+{
+  "date": "2024-11-12",
+  "material": "2024-11-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "支持科技创新和制造业减税降费退税超两万亿元",
+      "source": "人民日报",
+      "published": "2024-11-11",
+      "url": "https://www.peopleapp.com/column/30047307547-500005906069",
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "数字经济",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者王观）国家税务总局最新发布的数据显示，前三季度，现行政策中支持科技创新和制造业发展的主要政策减税降费及退税20868亿元。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《济南市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-11-11",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6986166.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《济南市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅印发《关于进一步加强和改进流动党员管理工作的意见》",
+      "source": "中国政府网",
+      "published": "2024-11-11",
+      "url": "https://www.gov.cn/zhengce/202411/content_6986158.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "暂未提取",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。"
+    }
+  ]
+}

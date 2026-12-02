@@ -1,0 +1,84 @@
+{
+  "date": "2026-04-24",
+  "material": "2026-04-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "第二届世界人形机器人运动会8月在京举办",
+      "source": "人民日报",
+      "published": "2026-04-23",
+      "url": "https://www.peopleapp.com/column/30051970225-500007457368",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者王昊男）记者从北京市政府新闻办召开的发布会上获悉：8月22日至26日，第二届世界人形机器人运动会将在国家速滑馆“冰丝带”举办。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】夯实人工智能伦理治理根基",
+      "source": "光明日报",
+      "published": "2026-04-23",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/23/content_11962.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "人工智能治理",
+        "智能经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "推动伦理嵌入设计，实现伦理治理的前置化，更是推动人工智能治理范式从被动应对向主动防控、从末端整改向源头管控转型的关键抓手。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“本源悟空”上线量子人工智能应用",
+      "source": "人民日报",
+      "published": "2026-04-23",
+      "url": "https://www.peopleapp.com/column/30051970216-500007457359",
+      "keywords": [
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "此次推出的系列量子人工智能工具，旨在大幅降低量子计算使用门槛，推动量子算力向更多开发者和行业场景开放。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "具身智能领域首个国际标准成功立项",
+      "source": "人民日报",
+      "published": "2026-04-23",
+      "url": "https://www.peopleapp.com/column/30051970213-500007457356",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《碳达峰碳中和综合评价考核办法》",
+      "source": "中国政府网",
+      "published": "2026-04-23",
+      "url": "https://www.gov.cn/zhengce/202604/content_7066695.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "第二条 本办法适用于自2026年度起对各省（自治区、直辖市）党委和政府落实碳达峰碳中和目标任务，加快经济社会发展全面绿色转型进展情况的评价考核。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

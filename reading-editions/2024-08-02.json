@@ -1,0 +1,54 @@
+{
+  "date": "2024-08-02",
+  "material": "2024-08-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中拉挖掘数字技术合作潜力（国际视点）",
+      "source": "人民日报",
+      "published": "2024-08-01",
+      "url": "https://www.peopleapp.com/column/30046078966-500005634079",
+      "keywords": [
+        "数字技术",
+        "数字经济",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "拉美地区国家持续推动数字技术在制造、通信、交通、农业、商务、教育等领域应用，为生产和生活赋能，努力提升整个社会的数字化水平。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "退役军人安置条例",
+      "source": "中国政府网",
+      "published": "2024-08-01",
+      "url": "https://www.gov.cn/zhengce/content/202408/content_6965764.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "第二条 本条例所称退役军人，是指从中国人民解放军依法退出现役的军官、军士和义务兵等人员。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于健全基本医疗保险参保长效机制的指导意见",
+      "source": "中国政府网",
+      "published": "2024-08-01",
+      "url": "https://www.gov.cn/zhengce/content/202408/content_6965741.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数据安全"
+      ],
+      "takeaway": "规范统一参保管理服务，完善激励约束、分类资助参保等措施，有效调动基层积极性，健全参保长效机制，形成良好参保局面。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

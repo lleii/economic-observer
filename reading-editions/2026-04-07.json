@@ -1,0 +1,37 @@
+{
+  "date": "2026-04-07",
+  "material": "2026-04-06",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "促进首都高校科技成果转化",
+      "source": "人民日报",
+      "published": "2026-04-06",
+      "url": "https://www.peopleapp.com/column/30051822532-500007428710",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者潘俊强）北京近日发布《关于促进首都高校科技成果转化的若干措施》，18条举措推动更多高校科技成果从实验室走向产业一线。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【“十五五”我们躬身加油干】靠“量子算力”丈量未来",
+      "source": "光明日报",
+      "published": "2026-04-06",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/06/content_10345.html",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2024-03-18",
+  "material": "2024-03-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "科技创新和产业创新深度融合",
+      "source": "人民日报",
+      "published": "2024-03-17",
+      "url": "https://www.peopleapp.com/column/30043929283-500005223868",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "新质生产力",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于加强生态环境分区管控的意见",
+      "source": "中国政府网",
+      "published": "2024-03-17",
+      "url": "https://www.gov.cn/zhengce/202403/content_6939841.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "产业经济"
+      ],
+      "takeaway": "生态环境分区管控是以保障生态功能和改善环境质量为目标，实施分区域差异化精准管控的环境管理制度，是提升生态环境治理现代化水平的重要举措。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

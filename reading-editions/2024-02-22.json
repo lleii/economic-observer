@@ -1,0 +1,68 @@
+{
+  "date": "2024-02-22",
+  "material": "2024-02-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "挖掘冰雪资源 延伸产业链条（国际视点）",
+      "source": "人民日报",
+      "published": "2024-02-21",
+      "url": "https://www.peopleapp.com/column/30042798023-500005140613",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "创新旅游产品、提供多样化服务、举办高水平赛事……法国、摩洛哥、格鲁吉亚努力挖掘冰雪旅游资源，促进冰雪经济朝着全产业链方向发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以科技创新引领现代化产业体系建设（人民要论）",
+      "source": "人民日报",
+      "published": "2024-02-21",
+      "url": "https://www.peopleapp.com/column/30042797970-500004979895",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "去年底召开的中央经济工作会议系统部署2024年经济工作，围绕推动高质量发展提出九项重点任务，其中“以科技创新引领现代化产业体系建设”排在首位。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "全国数据资源情况调查启动",
+      "source": "人民日报",
+      "published": "2024-02-21",
+      "url": "https://www.peopleapp.com/column/30042797957-500004979899",
+      "keywords": [
+        "数据要素",
+        "人工智能",
+        "智能技术",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央印发《中国共产党巡视工作条例》",
+      "source": "中国政府网",
+      "published": "2024-02-21",
+      "url": "https://www.gov.cn/zhengce/202402/content_6932874.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "通知要求，各级党委（党组）要把学习贯彻《条例》作为重要政治任务，抓好宣传解读和督促检查，确保《条例》各项规定落到实处。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

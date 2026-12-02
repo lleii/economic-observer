@@ -1,0 +1,83 @@
+{
+  "date": "2026-01-07",
+  "material": "2026-01-06",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "积极发展新质生产力 扎实推进高质量发展",
+      "source": "人民日报",
+      "published": "2026-01-06",
+      "url": "https://www.peopleapp.com/column/30051146476-500007292309",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "习近平总书记站在党和国家事业发展全局高度，对发展新质生产力的理论和实践、内涵和外延、方法和路径，作出全面阐述、系统部署，有力有效引领我国经济社会高质量发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "北京亦庄人形机器人半程马拉松4月开跑",
+      "source": "人民日报",
+      "published": "2026-01-06",
+      "url": "https://www.peopleapp.com/column/30051146556-500007292389",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "北京经济技术开发区管委会副主任梁靓介绍，本次赛事鼓励参赛人形机器人更自主、更拟人、有更强适应力。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "开拓“模速空间” 激发“人工智能+”活力",
+      "source": "人民日报",
+      "published": "2026-01-06",
+      "url": "https://www.peopleapp.com/column/30051146500-500007292333",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "北京加快建设全球人工智能创新高地",
+      "source": "人民日报",
+      "published": "2026-01-06",
+      "url": "https://www.peopleapp.com/column/30051146508-500007292341",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "数字经济",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "商事调解条例",
+      "source": "中国政府网",
+      "published": "2026-01-06",
+      "url": "https://www.gov.cn/zhengce/content/202601/content_7054049.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能"
+      ],
+      "takeaway": "《商事调解条例》已经2025年12月19日国务院第75次常务会议通过，现予公布，自2026年5月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

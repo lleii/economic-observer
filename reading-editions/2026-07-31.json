@@ -1,0 +1,86 @@
+{
+  "date": "2026-07-31",
+  "material": "2026-07-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明论坛】以人工智能赋能高水平科技创新",
+      "source": "光明日报",
+      "published": "2026-07-30",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/30/content_20728.html",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "算力",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "7月17日，2026世界人工智能大会暨人工智能全球治理高级别会议在上海召开，为全球智能科技创新与治理合作搭建了重要平台。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "算力资源，这样互通共享（大数据观察·“六张网”里的新动能）",
+      "source": "人民日报",
+      "published": "2026-07-30",
+      "url": "https://www.peopleapp.com/column/30052796882-500007625088",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中国信息通信研究院发布的《综合算力指数蓝皮书（2025）》显示，河北省综合算力指数连续两年排名全国第一，在用标准机架数、在建规模机架数、智算规模均居全国第一。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "算力要“通”更要“活”（专家点评）",
+      "source": "人民日报",
+      "published": "2026-07-30",
+      "url": "https://www.peopleapp.com/column/30052796883-500007625089",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，随着大模型迭代加速，全社会对于词元的生成和运算需求呈指数级增长，算力正成为继水、电之后的基础资源。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】发挥金融作用，推动科技创新和产业创新深度融合",
+      "source": "光明日报",
+      "published": "2026-07-30",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/30/content_20729.html",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "已有140万PFLOPS智能算力接入全国一体化算力网试验验证平台",
+      "source": "人民日报",
+      "published": "2026-07-30",
+      "url": "https://www.peopleapp.com/column/30052796907-500007625113",
+      "keywords": [
+        "算力",
+        "数据要素",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

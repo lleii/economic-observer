@@ -1,0 +1,41 @@
+{
+  "date": "2025-02-24",
+  "material": "2025-02-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "摸清数据资源底数和发展趋势",
+      "source": "人民日报",
+      "published": "2025-02-23",
+      "url": "https://www.peopleapp.com/column/30048328012-500006106471",
+      "keywords": [
+        "数据要素",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者王云杉）为贯彻落实《数字中国建设整体布局规划》工作部署，进一步摸清全国数据资源底数，为国家分析数据发展趋势，制定促进导向政策和实施行业管理提供依据。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院关于进一步深化农村改革 扎实推进乡村全面振兴的意见",
+      "source": "中国政府网",
+      "published": "2025-02-23",
+      "url": "https://www.gov.cn/zhengce/202502/content_7005160.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "人工智能",
+        "新质生产力"
+      ],
+      "takeaway": "当前，农业再获丰收，农村和谐稳定，同时国际环境复杂严峻，我国发展面临的不确定难预料因素增多。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

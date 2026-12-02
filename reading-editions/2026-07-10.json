@@ -1,0 +1,87 @@
+{
+  "date": "2026-07-10",
+  "material": "2026-07-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "触摸机器人产业的“外骨骼”",
+      "source": "人民日报",
+      "published": "2026-07-09",
+      "url": "https://www.peopleapp.com/column/30052604029-500007587568",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "7.4万余家机器人产业链相关企业构筑起蓬勃的产业生态，也为市民游客创造了充满未来感的独特体验。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能与能源双向赋能驶入“快车道”",
+      "source": "光明日报",
+      "published": "2026-07-09",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/09/content_18829.html",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "智能技术",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "随着人工智能规模化应用加快推进，算力设施正由十万千瓦级向百万千瓦级跃升，对稳定、绿色、经济的能源供给提出了更高要求。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以金融创新促成果转化（新知）",
+      "source": "人民日报",
+      "published": "2026-07-09",
+      "url": "https://www.peopleapp.com/column/30052604006-500007587545",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于印发《“十五五”碳达峰行动方案》的通知",
+      "source": "中国政府网",
+      "published": "2026-07-09",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7074826.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "算力",
+        "企业创新",
+        "数字化转型",
+        "供应链"
+      ],
+      "takeaway": "坚持风光水核等多能并举，更大力度发展新能源，统筹开发布局和消纳利用，扩大非化石能源有效供给。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅、国务院办公厅印发《关于全力做好防汛抗旱工作的通知》",
+      "source": "中国政府网",
+      "published": "2026-07-09",
+      "url": "https://www.gov.cn/zhengce/202607/content_7074818.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "坚决克服麻痹思想和侥幸心理，夯实地方党委和政府主体责任、行业部门监管责任，压实有关企事业单位主要负责人防洪保安全第一责任人责任。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2024-05-30",
+  "material": "2024-05-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "筑牢新质生产力发展的人才根基（新知新觉）",
+      "source": "人民日报",
+      "published": "2024-05-29",
+      "url": "https://www.peopleapp.com/column/30045081566-500005441812",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "培育和发展新质生产力，需要打造新型劳动者队伍，包括能够创造新质生产力的战略人才和能够熟练掌握新质生产资料的应用型人才。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以科技创新引领产业创新 积极培育和发展新质生产力",
+      "source": "人民日报",
+      "published": "2024-05-29",
+      "url": "https://www.peopleapp.com/column/30045081607-500005441853",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "数字经济",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "人形机器人加速商业化落地（产经观察·从新兴产业看新质生产力）",
+      "source": "人民日报",
+      "published": "2024-05-29",
+      "url": "https://www.peopleapp.com/column/30045081599-500005441845",
+      "keywords": [
+        "智能技术",
+        "新质生产力",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2024年3月，华为云与深圳乐聚机器人签署战略合作协议，华为盘古大模型、开源鸿蒙操作系统将与乐聚自研“夸父”机器人本体研发与制造能力优势互补。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于印发《2024—2025年节能降碳行动方案》的通知",
+      "source": "中国政府网",
+      "published": "2024-05-29",
+      "url": "https://www.gov.cn/zhengce/content/202405/content_6954322.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "现将《2024—2025年节能降碳行动方案》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

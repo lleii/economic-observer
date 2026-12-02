@@ -1,0 +1,68 @@
+{
+  "date": "2025-04-11",
+  "material": "2025-04-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "法治护航人工智能科技向善（以案说法）",
+      "source": "人民日报",
+      "published": "2025-04-10",
+      "url": "https://www.peopleapp.com/column/30048749870-500006191588",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "图②：江西省抚州市临川区第五实验学校人工智能小课堂上，学生观看仿生四足机器人表演。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "当人工智能学会书写，出版何为？（新语）",
+      "source": "人民日报",
+      "published": "2025-04-10",
+      "url": "https://www.peopleapp.com/column/30048749841-500006191563",
+      "keywords": [
+        "人工智能",
+        "生成式人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当人工智能独立输出文学作品、学术文章时，当年轻人更倾向通过智能助手获取知识……出版业正经历着从内容生产到市场格局等方面的深度重塑。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国人民解放军实施《中华人民共和国药品管理法》办法",
+      "source": "中国政府网",
+      "published": "2025-04-10",
+      "url": "https://www.gov.cn/zhengce/content/202504/content_7017964.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "现公布修订后的《中国人民解放军实施〈中华人民共和国药品管理法〉办法》，自2025年6月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "林毅夫：实现中国长期增长的核心在于发展新质生产力",
+      "source": "北大国发院",
+      "published": "2025-04-10",
+      "url": "https://nsd.pku.edu.cn/sylm/gd/540629.htm",
+      "keywords": [
+        "新质生产力",
+        "人工智能",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "最重要的就是推动现有产业不断实现技术创新，新的附加值更高的产业必须不断涌现，而核心便是新质生产力的发展。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

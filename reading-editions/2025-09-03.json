@@ -1,0 +1,88 @@
+{
+  "date": "2025-09-03",
+  "material": "2025-09-02",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让更多创新成果转化为“新质生产力”",
+      "source": "光明日报",
+      "published": "2025-09-02",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-09/02/nw.D110000gmrb_20250902_5-11.htm",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "”安徽大学电子信息工程学院院长杨利霞表示，“校地协同，就是要让更多实验室成果转化为‘新质生产力’。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "让人工智能更好赋能千行百业（人民时评）",
+      "source": "人民日报",
+      "published": "2025-09-02",
+      "url": "https://www.peopleapp.com/column/30050150692-500007066686",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "会空翻、格斗，能叠衣、调饮，善聊天、“思考”……前不久举行的2025世界机器人大会上，各类机器人本领“进化”、各显神通，展现了人工智能的巨大潜力。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "我国智能算力规模达788百亿亿次/秒",
+      "source": "人民日报",
+      "published": "2025-09-02",
+      "url": "https://www.peopleapp.com/column/30050150701-500007066695",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为国家级综合性算力服务平台，中国算力平台集“供、需、服”于一体，可实现不同系统、平台和工具之间的兼容性和互操作性。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人形机器人，更快更高更强（科技视点）",
+      "source": "人民日报",
+      "published": "2025-09-01",
+      "url": "https://www.peopleapp.com/column/30050140676-500007065143",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "国务院日前印发《关于深入实施“人工智能+”行动的意见》，针对“人工智能+”产业发展，提出培育智能原生新模式新业态，人形机器人是具身智能赛道的典型业态。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "算电协同 塑造算力品牌",
+      "source": "人民日报",
+      "published": "2025-09-01",
+      "url": "https://www.peopleapp.com/column/30050140663-500007065130",
+      "keywords": [
+        "算力",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    }
+  ]
+}

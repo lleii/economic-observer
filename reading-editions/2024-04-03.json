@@ -1,0 +1,39 @@
+{
+  "date": "2024-04-03",
+  "material": "2024-04-02",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "促进科技成果转化带动创业就业",
+      "source": "人民日报",
+      "published": "2024-04-02",
+      "url": "https://www.peopleapp.com/column/30044178988-500005273006",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于印发《统筹融资信用服务平台建设提升中小微企业融资便利水平实施方案》的通知",
+      "source": "中国政府网",
+      "published": "2024-04-02",
+      "url": "https://www.gov.cn/zhengce/content/202404/content_6943103.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "供应链",
+        "产业经济"
+      ],
+      "takeaway": "《统筹融资信用服务平台建设提升中小微企业融资便利水平实施方案》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

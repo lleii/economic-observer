@@ -1,0 +1,51 @@
+{
+  "date": "2024-02-03",
+  "material": "2024-02-02",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "加快发展新质生产力 扎实推进高质量发展",
+      "source": "人民日报",
+      "published": "2024-02-02",
+      "url": "https://www.peopleapp.com/column/30035530090-500005140969",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "概括地说，新质生产力是创新起主导作用，摆脱传统经济增长方式、生产力发展路径，具有高科技、高效能、高质量特征，符合新发展理念的先进生产力质态。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "二〇二四年春晚节目和技术创新亮点发布",
+      "source": "人民日报",
+      "published": "2024-02-02",
+      "url": "https://www.peopleapp.com/column/30035528393-500005140868",
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者刘阳）2月1日，中央广播电视总台《2024年春节联欢晚会》举行新闻发布会，介绍今年春晚节目和技术创新应用亮点。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "煤矿安全生产条例",
+      "source": "中国政府网",
+      "published": "2024-02-02",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6929678.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《煤矿安全生产条例》已经2023年12月18日国务院第21次常务会议通过，现予公布，自2024年5月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

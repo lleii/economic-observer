@@ -1,0 +1,37 @@
+{
+  "date": "2024-08-30",
+  "material": "2024-08-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【院士谈科技自立自强】以新质生产力推进传统农业跨越发展",
+      "source": "光明日报",
+      "published": "2024-08-29",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-08/29/nw.D110000gmrb_20240829_3-01.htm",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "中共中央办公厅印发《中国共产党不合格党员组织处置办法》",
+      "source": "中国政府网",
+      "published": "2024-08-29",
+      "url": "https://www.gov.cn/zhengce/202408/content_6971224.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "各级党委（党组）要把不合格党员组织处置作为党员队伍建设一项基础性工作来抓，不折不扣贯彻执行《办法》。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

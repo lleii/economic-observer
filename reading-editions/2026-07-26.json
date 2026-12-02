@@ -1,0 +1,37 @@
+{
+  "date": "2026-07-26",
+  "material": "2026-07-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "“中国人工智能的发展理念与实践正在深刻影响全世界”",
+      "source": "人民日报",
+      "published": "2026-07-25",
+      "url": "https://www.peopleapp.com/column/30052754339-500007616270",
+      "keywords": [
+        "人工智能",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "习近平主席以全人类福祉为念，倡导和衷共济，完善全球治理，使人工智能真正成为增进全人类福祉、推动人类文明进步的强大正能量。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "新疆支持生物医药全产业链发展",
+      "source": "人民日报",
+      "published": "2026-07-24",
+      "url": "https://www.peopleapp.com/column/30052746075-500007614615",
+      "keywords": [
+        "供应链",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    }
+  ]
+}

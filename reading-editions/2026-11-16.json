@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-16",
+  "material": "2026-11-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "人工智能全球治理重在行动",
+      "source": "光明日报",
+      "published": "2026-11-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202611/15/content_30317.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "人工智能治理"
+      ],
+      "section": 0,
+      "takeaway": "2025年，中方提出把人工智能打造成为造福人类的国际公共产品，《人工智能全球治理行动计划》对外发布。",
+      "type": "新闻动态",
+      "verification": "常规爬虫已核对来源与日期，并留存正文摘句。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央印发《中国共产党地方委员会工作条例》",
+      "source": "中国政府网",
+      "published": "2026-11-15",
+      "url": "https://www.gov.cn/zhengce/202611/content_7086080.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "要坚决贯彻落实党中央决策部署，增强大局观和执行力，结合实际贯彻落实党中央精神，创造性开展工作，确保党中央政令畅通、令行禁止。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

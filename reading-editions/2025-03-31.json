@@ -1,0 +1,38 @@
+{
+  "date": "2025-03-31",
+  "material": "2025-03-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "2025全球科技创新高端智库论坛集中发布40项优秀智库成果",
+      "source": "人民日报",
+      "published": "2025-03-30",
+      "url": "https://www.peopleapp.com/column/30048656756-500006172790",
+      "keywords": [
+        "企业创新",
+        "数字经济",
+        "人工智能",
+        "人工智能治理"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "（记者王洲）3月28日，2025中关村论坛年会全球科技创新高端智库论坛，集中发布40项2024年中关村全球高端智库联盟优秀成果。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《逐步把永久基本农田建成高标准农田实施方案》",
+      "source": "中国政府网",
+      "published": "2025-03-30",
+      "url": "https://www.gov.cn/zhengce/202503/content_7016425.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为推动逐步把具备条件的永久基本农田全部建成高标准农田，制定本方案。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

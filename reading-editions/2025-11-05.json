@@ -1,0 +1,87 @@
+{
+  "date": "2025-11-05",
+  "material": "2025-11-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "创新驱动下的具身智能经济：发展路径与政策选择",
+      "source": "光明日报",
+      "published": "2025-11-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-11/04/nw.D110000gmrb_20251104_4-11.htm",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "智能经济",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "具身智能的应用场景包括工业机器人、自动驾驶和人形机器人等，这预示着具身智能经济在未来有可能成为促进数字经济高质量发展、促进实体经济与数字经济深度融合的核心力量。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "智能经济的内涵特征、发展态势与战略选择",
+      "source": "光明日报",
+      "published": "2025-11-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-11/04/nw.D110000gmrb_20251104_3-11.htm",
+      "keywords": [
+        "数字经济",
+        "智能经济",
+        "人工智能",
+        "数据要素"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "然而，当前我国发展智能经济仍面临关键核心技术受制于人、劳动力结构性错配、数据要素治理困境以及人工智能伦理风险等多重挑战。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "新质生产力本身就是绿色生产力",
+      "source": "光明日报",
+      "published": "2025-11-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-11/04/nw.D110000gmrb_20251104_2-11.htm",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "供应链",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "党的二十届四中全会提出，“加快高水平科技自立自强，引领发展新质生产力”“加快经济社会发展全面绿色转型，建设美丽中国”。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 以城市全域数字化转型支撑现代化人民城市建设",
+      "source": "国家数据局",
+      "published": "2025-11-04",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/1104/20251104184935760049331_pc.html",
+      "keywords": [
+        "数字化转型",
+        "数据要素",
+        "数字技术"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "国务院办公厅关于2026年部分节假日安排的通知",
+      "source": "中国政府网",
+      "published": "2025-11-04",
+      "url": "https://www.gov.cn/zhengce/content/202511/content_7047090.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "经国务院批准，现将2026年元旦、春节、清明节、劳动节、端午节、中秋节和国庆节放假调休日期的具体安排通知如下。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

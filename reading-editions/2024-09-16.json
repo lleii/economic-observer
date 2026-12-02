@@ -1,0 +1,26 @@
+{
+  "date": "2024-09-16",
+  "material": "2024-09-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院办公厅关于践行大食物观构建多元化食物供给体系的意见",
+      "source": "中国政府网",
+      "published": "2024-09-15",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6974838.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "供应链",
+        "企业创新",
+        "数字化转型"
+      ],
+      "takeaway": "树立大农业观、大食物观，农林牧渔并举，构建多元化食物供给体系，是党中央提出的明确要求，是保障粮食和重要农产品稳定安全供给的客观要求和重要举措。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

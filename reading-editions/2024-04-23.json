@@ -1,0 +1,68 @@
+{
+  "date": "2024-04-23",
+  "material": "2024-04-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "积极支持生物经济发展（财经眼·财税金融助力发展新质生产力）",
+      "source": "人民日报",
+      "published": "2024-04-22",
+      "url": "https://www.peopleapp.com/column/30044513856-500005332186",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "财税金融政策如何在生物制造行业的基础研究、成果转化、应用落地等方面加大支持力度，助力加快发展新质生产力，记者在全国多地进行采访。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "合肥基本构建完成空天信息全产业链",
+      "source": "光明日报",
+      "published": "2024-04-22",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-04/22/nw.D110000gmrb_20240422_4-11.htm",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "基地落户标志着合肥基本构建完成了集卫星载荷、平台研发、星座运营、信息服务等于一体的空天信息全产业链。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "努力培育更多专精特新“小巨人”企业（财经故事）",
+      "source": "人民日报",
+      "published": "2024-04-22",
+      "url": "https://www.peopleapp.com/column/30044513848-500005332178",
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在深圳，有这样一群企业，他们“个头”不大却身怀“独门绝技”，身为专精特新“小巨人”，他们掌握关键核心技术，为加快培育新质生产力贡献力量。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于健全新时代志愿服务体系的意见",
+      "source": "中国政府网",
+      "published": "2024-04-22",
+      "url": "https://www.gov.cn/zhengce/202404/content_6946880.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数字技术"
+      ],
+      "takeaway": "志愿服务是社会文明进步的重要标志，是新时代党引导动员人民群众贡献智慧力量、创造美好生活、实现奋斗目标的生动实践。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-04-02",
+  "material": "2026-04-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明论坛】走好新一代智能制造发展之路",
+      "source": "光明日报",
+      "published": "2026-04-01",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/01/content_10040.html",
+      "keywords": [
+        "数字化转型",
+        "人工智能",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "这标志着加快发展新一代智能制造不仅是推进新型工业化的核心驱动力，更是推动中国式现代化、建设制造强国的关键一招。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于指定悬挂用国徽制作企业的通知",
+      "source": "中国政府网",
+      "published": "2026-04-01",
+      "url": "https://www.gov.cn/zhengce/content/202604/content_7064399.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "二、指定企业要严格按照国徽法和国家标准《国徽》（GB 15093—2025）制作悬挂用国徽。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

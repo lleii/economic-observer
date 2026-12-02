@@ -1,0 +1,88 @@
+{
+  "date": "2026-07-09",
+  "material": "2026-07-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】纵深推进出版业数智化转型",
+      "source": "光明日报",
+      "published": "2026-07-08",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/08/content_18726.html",
+      "keywords": [
+        "数字化转型",
+        "人工智能",
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "当前，国家文化数字化战略纵深推进，出版业的数智化转型也已进入产业创新与技术创新深度融合的关键阶段。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能如何帮助“决策”（新语）",
+      "source": "人民日报",
+      "published": "2026-07-08",
+      "url": "https://www.peopleapp.com/column/30052593816-500007585548",
+      "keywords": [
+        "人工智能",
+        "数据要素",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "【光明时评】发挥人工智能赋能教育变革引擎作用",
+      "source": "光明日报",
+      "published": "2026-07-08",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/08/content_18724.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数据治理",
+        "数字化转型"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "此外，还应警惕师生长期使用智能工具产生思维惰化、独立思考能力弱化等现象，规避师生对人工智能的过度依赖，引导其合理运用智能教学辅助工具。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院关于2025年度国家科学技术奖励的决定",
+      "source": "中国政府网",
+      "published": "2026-07-08",
+      "url": "https://www.gov.cn/zhengce/202607/content_7074703.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "智能技术",
+        "新质生产力"
+      ],
+      "takeaway": "广大科技工作者锐意进取，坚持自主创新，勇攀科技高峰，取得一批重大标志性成果，为全面建成社会主义现代化强国奠定更加坚实的科技基础。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《疾病预防控制“十五五”规划》的批复",
+      "source": "中国政府网",
+      "published": "2026-07-08",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7074674.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国家卫生健康委关于报请审定〈疾病预防控制“十五五”规划（送审稿）〉的请示》（国卫规划报〔2026〕54号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

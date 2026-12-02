@@ -1,0 +1,35 @@
+{
+  "date": "2024-06-14",
+  "material": "2024-06-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "公平竞争审查条例",
+      "source": "中国政府网",
+      "published": "2024-06-13",
+      "url": "https://www.gov.cn/zhengce/content/202406/content_6957049.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《公平竞争审查条例》已经2024年5月11日国务院第32次常务会议通过，现予公布，自2024年8月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅印发《全国党政领导班子建设规划纲要（2024－2028年）》",
+      "source": "中国政府网",
+      "published": "2024-06-13",
+      "url": "https://www.gov.cn/zhengce/202406/content_6957064.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "要聚焦“两个维护”加强党的政治建设，深刻领悟“两个确立”的决定性意义，铸牢政治忠诚，提高政治能力，严格执行民主集中制。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>采集进度 · 经济观察</title>
+<style>
+  :root{color-scheme:light;--ink:#192923;--green:#215546;--dark:#173c33;--muted:#53635c;--line:#d2d9d0;--paper:#f7f7f0;--card:#fdfdf7}
+  *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+  header{background:var(--dark);color:#fffdf4;border-bottom:4px solid #b2bfa4;padding:clamp(1.4rem,5vw,3rem) 0}
+  h1,h2,p{margin:0}h1{font-size:clamp(2rem,6vw,3rem)}h2{font-size:1.17rem}
+  .wrap{width:min(calc(100% - 2rem),53rem);margin-inline:auto}header p{color:#d8e4d9}
+  main{padding-block:1.5rem 3rem}.overview{display:grid;gap:.8rem;padding:1.1rem 0 1.6rem;border-bottom:1px solid var(--line)}
+  .row{display:flex;align-items:baseline;justify-content:space-between;gap:.4rem 1rem;flex-wrap:wrap}
+  .elapsed{font-variant-numeric:tabular-nums;font-size:clamp(1.4rem,4vw,2rem);font-weight:650;line-height:1}
+  .muted{color:var(--muted);font-size:.9rem}.sources{display:grid;gap:.7rem;margin-top:1rem}
+  .source{padding:.9rem 1rem;border:1px solid var(--line);border-radius:.5rem;background:var(--card);display:grid;gap:.35rem}
+  progress{display:block;width:100%;height:.75rem;accent-color:var(--green)}.overall{height:1rem}
+  .current{overflow-wrap:anywhere}.source a{color:var(--green);width:fit-content}.failed{color:#9a2e23}
+</style>
+</head>
+<body>
+<header><div class="wrap"><p>经济观察</p><h1>爬取进度</h1></div></header>
+<main class="wrap">
+  <section class="overview" aria-labelledby="status">
+    <div class="row"><h2 id="status" aria-live="polite">等待采集</h2><p><span class="muted">已用时间 </span><span class="elapsed" id="elapsed">00:00</span></p></div>
+    <progress class="overall" id="overall" max="1" value="0" aria-label="采集总进度"></progress>
+    <p class="muted" id="overview-detail">爬虫启动后，这里会显示正在处理的网页。</p>
+  </section>
+  <div class="sources" id="sources" aria-label="各来源进度"></div>
+</main>
+<script>
+  const byId = id => document.getElementById(id);
+  const statusLabel = {idle:'等待采集',running:'正在采集',completed:'采集完成',failed:'采集中断'};
+  let state = {status:'idle'};
+  let connected = false;
+  function item(tag, text, className) {
+    const node = document.createElement(tag);
+    if (text) node.textContent = text;
+    if (className) node.className = className;
+    return node;
+  }
+  function progressValue(source) {
+    const fraction = source.total > 0 ? Math.min(1, source.done / source.total) : 0;
+    if (source.phase === '完成') return 1;
+    if (source.phase.startsWith('核验')) return .15 + .85 * fraction;
+    if (source.phase.startsWith('读取')) return .02 + .13 * fraction;
+    return 0;
+  }
+  function draw() {
+    const sources = Object.entries(state.sources || {});
+    byId('status').textContent = statusLabel[state.status] || '等待采集';
+    byId('status').className = state.status === 'failed' ? 'failed' : '';
+    const finished = sources.filter(([,s]) => s.phase === '完成').length;
+    const totalProgress = sources.reduce((total,[,s]) => total + progressValue(s), 0) / (sources.length || 1);
+    byId('overall').value = totalProgress;
+    const hint = sources.length ? `进度约 ${Math.round(totalProgress * 100)}% · ${finished} / ${sources.length} 个来源完成` : '爬虫启动后，这里会显示正在处理的网页。';
+    byId('overview-detail').textContent = state.message ? `${hint} · ${state.message}` : hint;
+    byId('sources').replaceChildren(...sources.map(([name, source]) => {
+      const box = item('section', null, 'source');
+      const headline = item('div', null, 'row');
+      const counter = source.total ? ` · 已处理 ${source.done} / ${source.total}` : '';
+      headline.append(item('h2', name), item('span', `${source.phase}${counter}`, 'muted'));
+      const bar = item('progress');
+      bar.max = 1;
+      bar.value = progressValue(source);
+      bar.setAttribute('aria-label', `${name}采集进度`);
+      box.append(headline, bar);
+      if (source.current) box.append(item('p', source.current, 'current'));
+      if (/^https?:\/\//.test(source.url || '')) {
+        const link = item('a', '查看当前网页');
+        link.href = source.url;
+        link.rel = 'noopener noreferrer';
+        link.target = '_blank';
+        box.append(link);
+      }
+      return box;
+    }));
+  }
+  function clock() {
+    if (!state.started) return;
+    const seconds = Math.max(0, Math.floor(((state.ended ? Date.parse(state.ended) : Date.now()) - Date.parse(state.started)) / 1000));
+    const parts = [Math.floor(seconds / 60), seconds % 60];
+    byId('elapsed').textContent = parts.map(part => String(part).padStart(2,'0')).join(':');
+  }
+  async function poll() {
+    try {
+      const response = await fetch('progress.json', {cache:'no-store'});
+      if (!response.ok) throw new Error('进度暂不可读');
+      const next = await response.json();
+      if (!connected || next.updated !== state.updated || next.status !== state.status) {
+        state = next;
+        draw();
+      }
+      connected = true;
+      clock();
+    } catch (error) {
+      connected = false;
+      byId('overview-detail').textContent = '暂时无法连接本地监控服务，正在重试。';
+    } finally {
+      setTimeout(poll, 850);
+    }
+  }
+  if (location.protocol === 'file:') {
+    byId('overview-detail').textContent = '请使用「打开爬取进度.cmd」启动实时监控。';
+  } else {
+    setInterval(clock, 500);
+    poll();
+  }
+</script>
+</body>
+</html>

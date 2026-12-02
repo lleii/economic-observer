@@ -1,0 +1,67 @@
+{
+  "date": "2026-03-26",
+  "material": "2026-03-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让具身智能“有米下锅”（人物故事）",
+      "source": "人民日报",
+      "published": "2026-03-25",
+      "url": "https://www.peopleapp.com/column/30051716514-500007408811",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这正是丁哲章团队每天工作的主要内容：为具身智能机器人的“大脑”喂高质量的真实数据。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中新对话活动探讨人工智能等领域合作",
+      "source": "人民日报",
+      "published": "2026-03-25",
+      "url": "https://www.peopleapp.com/column/30051716479-500007408776",
+      "keywords": [
+        "人工智能",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者舒畅）由新加坡制造商总会主办的“中国发展新篇章，赋能新加坡本地企业”对话活动23日在新加坡举行，与会代表探讨了人工智能等领域的合作前景。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "第九届数字中国建设峰会聚焦数智融合（权威发布）",
+      "source": "人民日报",
+      "published": "2026-03-25",
+      "url": "https://www.peopleapp.com/column/30051716462-500007408759",
+      "keywords": [
+        "数字技术",
+        "人工智能",
+        "数据要素",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于加快建立长期护理保险制度的意见",
+      "source": "中国政府网",
+      "published": "2026-03-25",
+      "url": "https://www.gov.cn/zhengce/202603/content_7063790.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为加快建立长期护理保险制度，推动解决失能人员长期护理基本保障需求，经党中央、国务院同意，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

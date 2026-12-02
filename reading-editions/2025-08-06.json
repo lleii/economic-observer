@@ -1,0 +1,95 @@
+{
+  "date": "2025-08-06",
+  "material": "2025-08-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "“人工智能+消费”何以在中国快速成长（经济时评）",
+      "source": "人民日报",
+      "published": "2025-08-05",
+      "url": "https://www.peopleapp.com/column/30049879319-500006416849",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "我国持续加强人工智能基础研究，同时突出应用导向，新技术正不断向具体应用场景渗透。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "经济全球化与发展新质生产力（深入学习贯彻习近平新时代中国特色社会主义思想·学习《习近平经济文选》第一卷专家谈）",
+      "source": "人民日报",
+      "published": "2025-08-05",
+      "url": "https://www.peopleapp.com/column/30049879315-500006416845",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "机械工业数字化转型实施方案印发",
+      "source": "人民日报",
+      "published": "2025-08-05",
+      "url": "https://www.peopleapp.com/column/30049879323-500006416853",
+      "keywords": [
+        "数字化转型",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中国工程院发布“人工智能新兴技术备选清单”",
+      "source": "人民日报",
+      "published": "2025-08-05",
+      "url": "https://www.peopleapp.com/column/30049879336-500006416866",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "10省份部署建设国家数据要素综合试验区",
+      "source": "人民日报",
+      "published": "2025-08-05",
+      "url": "https://www.peopleapp.com/column/30049879308-500006416838",
+      "keywords": [
+        "数据要素",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于逐步推行免费学前教育的意见",
+      "source": "中国政府网",
+      "published": "2025-08-05",
+      "url": "https://www.gov.cn/zhengce/content/202508/content_7035305.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "学前教育是国民教育体系的组成部分，是重要的社会公益事业，关系亿万儿童健康成长。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

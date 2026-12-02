@@ -1,0 +1,59 @@
+{
+  "date": "2024-10-25",
+  "material": "2024-10-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "奋力谱写数字经济高质量发展新篇章",
+      "source": "人民日报",
+      "published": "2024-10-24",
+      "url": "https://www.peopleapp.com/column/30047089736-500005858090",
+      "keywords": [
+        "数字经济",
+        "企业创新",
+        "新质生产力",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "数字经济与新质生产力的高科技、高效能、高质量特征相契合，是加快发展新质生产力的关键领域和重要引擎。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《杭州市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-10-24",
+      "url": "https://www.gov.cn/zhengce/content/202410/content_6982595.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "数字经济"
+      ],
+      "takeaway": "你们关于报请批准《杭州市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《沈阳市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-10-24",
+      "url": "https://www.gov.cn/zhengce/content/202410/content_6982592.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《沈阳市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

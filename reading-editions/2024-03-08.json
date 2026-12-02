@@ -1,0 +1,101 @@
+{
+  "date": "2024-03-08",
+  "material": "2024-03-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "百度智能云 携手长安汽车打造高水平智算中心 助力汽车行业加速数智化转型",
+      "source": "人民日报",
+      "published": "2024-03-07",
+      "url": "https://www.peopleapp.com/column/30043722791-500005192804",
+      "keywords": [
+        "算力",
+        "数字化转型",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，我国汽车产业加速向智能化转型，车企对智能技术、算力资源的需求更强，其中，智算中心已成为车企新一轮转型升级的焦点。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "为科技创新汇聚更多“她力量”",
+      "source": "光明日报",
+      "published": "2024-03-07",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-03/07/nw.D110000gmrb_20240307_2-16.htm",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "如何更好发挥女性科技人力资源作用，进一步推动科技创新领域迸发更多活力，值得深入探讨。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "用好“人工智能+” 赋能产业升级（人民融观察）",
+      "source": "人民日报",
+      "published": "2024-03-07",
+      "url": "https://www.peopleapp.com/column/30043722763-500005192776",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "算力",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "政府工作报告提出，深化大数据、人工智能等研发应用，开展“人工智能+”行动，打造具有国际竞争力的数字产业集群。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "武汉临空港经济技术开发区：以创新为引领 加速发展新质生产力",
+      "source": "人民日报",
+      "published": "2024-03-07",
+      "url": "https://www.peopleapp.com/column/30043722786-500005192799",
+      "keywords": [
+        "新质生产力",
+        "算力",
+        "人工智能",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "因地制宜发展新质生产力（奋进中国式现代化）",
+      "source": "人民日报",
+      "published": "2024-03-07",
+      "url": "https://www.peopleapp.com/column/30043722758-500005192771",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于进一步优化支付服务提升支付便利性的意见",
+      "source": "中国政府网",
+      "published": "2024-03-07",
+      "url": "https://www.gov.cn/zhengce/content/202403/content_6937623.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "提升支付服务水平、打通支付堵点，推动支付为民，实现国内国际无缝对接，是优化营商环境的应有之义，是服务高质量发展的重要举措，是促进高水平对外开放的内在要求。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

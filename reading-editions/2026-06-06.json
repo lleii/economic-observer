@@ -1,0 +1,90 @@
+{
+  "date": "2026-06-06",
+  "material": "2026-06-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "新质生产力孕育就业新机遇（经济新方位·新质生产力创造就业新空间）",
+      "source": "人民日报",
+      "published": "2026-06-05",
+      "url": "https://www.peopleapp.com/column/30052317353-500007529969",
+      "keywords": [
+        "新质生产力",
+        "数据要素",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "”国务院就业促进和劳动保护工作领导小组日前印发的《稳岗扩容提质行动方案》提出，“发展新质生产力创造就业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】新质生产力，撑起文化出海硬实力",
+      "source": "光明日报",
+      "published": "2026-06-05",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202606/05/content_15829.html",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "从新质生产力发展，到文化影响力日益提升，中国数字文化出海的崭新气象，正是践行文化自信的生动体现。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "坚定向数智化、绿色化、标准化发展（专家点评）",
+      "source": "人民日报",
+      "published": "2026-06-05",
+      "url": "https://www.peopleapp.com/column/30052317357-500007529973",
+      "keywords": [
+        "数字化转型",
+        "供应链",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "长期则应坚定向数智化、绿色化、标准化发展，前瞻性地探索低空经济等新业态新模式，实现从传统基础设施到融入高效顺畅现代流通体系的关键跃迁。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人形机器人“入职”当店员",
+      "source": "人民日报",
+      "published": "2026-06-05",
+      "url": "https://www.peopleapp.com/column/30052317402-500007530018",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "最近，一家由人形机器人担任店员的小店“烧卖购”——商汤科技旗下商汤善惠最新落地的具身智能便利店，在上海火了。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于加强监管防范风险促进私募投资基金高质量发展的指导意见",
+      "source": "中国政府网",
+      "published": "2026-06-05",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7071204.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "takeaway": "为做好私募投资基金（以下简称私募基金）加强监管、防范风险工作，促进私募基金高质量发展，经国务院同意，现提出以下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

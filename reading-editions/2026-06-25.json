@@ -1,0 +1,70 @@
+{
+  "date": "2026-06-25",
+  "material": "2026-06-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【我在现场】“智算”智用",
+      "source": "光明日报",
+      "published": "2026-06-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202606/24/content_17488.html",
+      "keywords": [
+        "算力",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "记者了解到，两河口项目群施工隧洞较多，这种算电融合运行模式将在雅砻江流域水风光一体化基地推广，对我国高海拔地区建设同类智算中心极具借鉴意义。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "31个省份将差异化推进人工智能发展（延伸阅读）",
+      "source": "人民日报",
+      "published": "2026-06-24",
+      "url": "https://www.peopleapp.com/column/30052472950-500007561737",
+      "keywords": [
+        "人工智能",
+        "数据要素",
+        "算力",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "第四届链博会首设人工智能专区",
+      "source": "人民日报",
+      "published": "2026-06-23",
+      "url": "https://www.peopleapp.com/column/30052463555-500007559889",
+      "keywords": [
+        "人工智能",
+        "供应链",
+        "智能技术",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "人工智能带来金融服务新体验",
+      "source": "人民日报",
+      "published": "2026-06-23",
+      "url": "https://www.peopleapp.com/column/30052463556-500007559890",
+      "keywords": [
+        "人工智能",
+        "智能体"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    }
+  ]
+}

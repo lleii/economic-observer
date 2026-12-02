@@ -1,0 +1,83 @@
+{
+  "date": "2026-09-12",
+  "material": "2026-09-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "河北廊坊 打造全国算力产业高地",
+      "source": "人民日报",
+      "published": "2026-09-11",
+      "url": "https://www.peopleapp.com/column/30053124443-500007693316",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "数字经济",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "从京津之间的算力产业基地到全国算力网的关键枢纽，河北省廊坊市用10多年时间完成了一场深刻的数字变革。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以“交付”释潜能 向“应用”拓纵深 百度智能云全栈AI体系赋能智能体规模化落地",
+      "source": "人民日报",
+      "published": "2026-09-11",
+      "url": "https://www.peopleapp.com/column/30053124464-500007693337",
+      "keywords": [
+        "人工智能",
+        "智能体"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "未来，智能体将会深度参与更多工作，形成人聚焦决策与创意、智能体承接长链路推理与重复性执行的格局。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "持续深耕工业软件国产化道路",
+      "source": "人民日报",
+      "published": "2026-09-11",
+      "url": "https://www.peopleapp.com/column/30053124471-500007693344",
+      "keywords": [
+        "数字技术",
+        "人工智能",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "为智能制造装上“智慧大脑”",
+      "source": "人民日报",
+      "published": "2026-09-11",
+      "url": "https://www.peopleapp.com/column/30053124472-500007693345",
+      "keywords": [
+        "数字化转型",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "市场监督管理所条例",
+      "source": "中国政府网",
+      "published": "2026-09-11",
+      "url": "https://www.gov.cn/zhengce/content/202609/content_7080735.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《市场监督管理所条例》已经2026年8月21日国务院第94次常务会议通过，现予公布，自2026年11月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2025-10-11",
+  "material": "2025-10-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "福建提出15条措施支持企业加大研发投入",
+      "source": "人民日报",
+      "published": "2025-10-10",
+      "url": "https://www.peopleapp.com/column/30050468291-500007132806",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "生物医学新技术临床研究和临床转化应用管理条例",
+      "source": "中国政府网",
+      "published": "2025-10-10",
+      "url": "https://www.gov.cn/zhengce/content/202510/content_7043790.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "takeaway": "《生物医学新技术临床研究和临床转化应用管理条例》已经2025年9月12日国务院第68次常务会议通过，现予公布，自2026年5月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

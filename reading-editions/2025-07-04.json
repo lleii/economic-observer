@@ -1,0 +1,84 @@
+{
+  "date": "2025-07-04",
+  "material": "2025-07-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "机器人企业何以在广东聚木成林（活力中国调研行）",
+      "source": "人民日报",
+      "published": "2025-07-03",
+      "url": "https://www.peopleapp.com/column/30049545875-500006353967",
+      "keywords": [
+        "智能技术",
+        "产业经济",
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "数据显示，2024年，广东省智能机器人产业集群营业收入超900亿元，整体实力处于国内第一梯队。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动科技创新和产业创新融合（调查研究 凝聚共识）",
+      "source": "人民日报",
+      "published": "2025-07-03",
+      "url": "https://www.peopleapp.com/column/30049545913-500006354002",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "新质生产力",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "党的二十届三中全会提出，加强创新资源统筹和力量组织，推动科技创新和产业创新融合发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "把民情联络点建在产业链上",
+      "source": "人民日报",
+      "published": "2025-07-03",
+      "url": "https://www.peopleapp.com/column/30049545947-500006354035",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "大模型“上海队”进入丰产阶段（神州看点）",
+      "source": "人民日报",
+      "published": "2025-07-03",
+      "url": "https://www.peopleapp.com/column/30049545889-500006353978",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于做好自由贸易试验区全面对接国际高标准经贸规则推进高水平制度型开放试点措施复制推广工作的通知",
+      "source": "中国政府网",
+      "published": "2025-07-03",
+      "url": "https://www.gov.cn/zhengce/content/202507/content_7030496.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "主动对接国际高标准经贸规则，实现规则、规制、管理、标准相通相容，是建设更高水平开放型经济新体制的重要举措。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

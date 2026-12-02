@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-07",
+  "material": "2026-11-06",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "强化科技创新与产业创新深度融合 推动经济持续向新向优向好发展",
+      "source": "人民日报",
+      "published": "2026-11-06",
+      "url": "https://www.peopleapp.com/column/30053500670-500007773855",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "新质生产力",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "何立峰指出，要强化科技战略支撑，突出科技创新供给和产业市场需求引领，发挥好政府引导作用，加强产学研融通创新和技术应用，更好服务科技创新中心建设。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【新闻随笔】建立以实践为标准的人工智能评价体系",
+      "source": "光明日报",
+      "published": "2026-11-06",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202611/06/content_29285.html",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "数字经济",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "从技术规律看，模型性能随参数、数据和算力投入的增加而提升，偏重能力高低的榜单评价与这一规律相互强化，推动全球人工智能形成重规模、重算力的发展模式。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《智能体发展自律公约》发布",
+      "source": "人民日报",
+      "published": "2026-11-06",
+      "url": "https://www.peopleapp.com/column/30053500703-500007773888",
+      "keywords": [
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "建立分层次、可验证的智能体身份标识，完善智能体身份验证与管理、权限授予与控制、规则表达与内嵌等机制。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动科技创新和产业创新深度融合 金正大助力千人赴德开展农业研学",
+      "source": "人民日报",
+      "published": "2026-11-06",
+      "url": "https://www.peopleapp.com/column/30053500748-500007773933",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国家统计局职能配置、内设机构和人员编制规定",
+      "source": "中国政府网",
+      "published": "2026-11-06",
+      "url": "https://www.gov.cn/zhengce/202611/content_7085350.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "数据治理",
+        "数字化转型"
+      ],
+      "takeaway": "第三条 本规定确定的主要职责、机构设置、人员编制等，是国家统计局机构职责权限、人员配备和工作运行的基本依据。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

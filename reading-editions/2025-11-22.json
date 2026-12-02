@@ -1,0 +1,72 @@
+{
+  "date": "2025-11-22",
+  "material": "2025-11-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "年轻人如何在人工智能领域展现才华（人民眼·人工智能）",
+      "source": "人民日报",
+      "published": "2025-11-21",
+      "url": "https://www.peopleapp.com/column/30050806790-500007214757",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "“十五五”规划建议提出，“加快人工智能等数智技术创新”“抢占人工智能产业应用制高点”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以科技创新引领现代化产业体系建设（专题深思）",
+      "source": "人民日报",
+      "published": "2025-11-21",
+      "url": "https://www.peopleapp.com/column/30050806775-500007214742",
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "供应链",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "要聚焦经济建设这一中心工作和高质量发展这一首要任务，以科技创新引领现代化产业体系建设，为加快培育和发展新质生产力提供有力支撑。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "京津冀三地自贸试验区签署全产业链协同创新行动方案",
+      "source": "人民日报",
+      "published": "2025-11-21",
+      "url": "https://www.peopleapp.com/column/30050806769-500007214736",
+      "keywords": [
+        "供应链",
+        "数字经济",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "森林草原防灭火条例",
+      "source": "中国政府网",
+      "published": "2025-11-21",
+      "url": "https://www.gov.cn/zhengce/content/202511/content_7049204.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "takeaway": "《森林草原防灭火条例》已经2025年10月31日国务院第71次常务会议通过，现予公布，自2026年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

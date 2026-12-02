@@ -1,0 +1,58 @@
+{
+  "date": "2025-01-04",
+  "material": "2025-01-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "车间里来了机器人“装配工”",
+      "source": "人民日报",
+      "published": "2025-01-03",
+      "url": "https://www.peopleapp.com/column/30047905617-500006029371",
+      "keywords": [
+        "智能技术",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "搬运重物、扫码贴签……四川省绵阳市长虹智能制造产业园内，两台1.7米高的“绵阳造”人形机器人“上岗”，为批量化投产应用做现场实测准备。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于严格规范涉企行政检查的意见",
+      "source": "中国政府网",
+      "published": "2025-01-03",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6996112.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "数字技术"
+      ],
+      "takeaway": "行政检查是行政执法主体履行行政管理职责的重要方式，对引导规范企业合法经营、预防纠正违法行为具有重要作用。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于全面深化药品医疗器械监管改革促进医药产业高质量发展的意见",
+      "source": "中国政府网",
+      "published": "2025-01-03",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6996115.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "智能技术",
+        "人工智能",
+        "企业创新"
+      ],
+      "takeaway": "到2035年，药品医疗器械质量安全、有效、可及得到充分保障，医药产业具有更强的创新创造力和全球竞争力，基本实现监管现代化。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

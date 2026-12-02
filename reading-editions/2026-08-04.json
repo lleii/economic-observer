@@ -1,0 +1,72 @@
+{
+  "date": "2026-08-04",
+  "material": "2026-08-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "北京推出措施加快智能体创新发展",
+      "source": "人民日报",
+      "published": "2026-08-03",
+      "url": "https://www.peopleapp.com/column/30052829009-500007630773",
+      "keywords": [
+        "人工智能",
+        "数字经济",
+        "智能技术",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在应用引领方面，《若干措施》明确，加速智能体原生应用和标杆场景建设，支持研制人工智能操作系统，开发具备信息关联整合、知识体系构建能力的科学智能助手和平台。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】聚焦关键环节 推动创新链与产业链深度融合",
+      "source": "光明日报",
+      "published": "2026-08-03",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/03/content_21019.html",
+      "keywords": [
+        "供应链",
+        "企业创新",
+        "新质生产力",
+        "人工智能"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "人形机器人当“店长”",
+      "source": "人民日报",
+      "published": "2026-08-03",
+      "url": "https://www.peopleapp.com/column/30052828961-500007630725",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "8月1日，上海市松江区一家商场内，由人形机器人“店长”值守的潮玩售卖亭，能提供全自主完成接待、商品递取、订单结算等服务，成为一大亮点。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "集成电路布图设计保护条例",
+      "source": "中国政府网",
+      "published": "2026-08-03",
+      "url": "https://www.gov.cn/zhengce/content/202608/content_7077398.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "takeaway": "《集成电路布图设计保护条例》已经2026年7月10日国务院第91次常务会议修订通过，现予公布，自2026年10月15日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

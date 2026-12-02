@@ -1,0 +1,69 @@
+{
+  "date": "2025-12-23",
+  "material": "2025-12-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "机器人有了“皮肤”触觉（创新汇）",
+      "source": "人民日报",
+      "published": "2025-12-22",
+      "url": "https://www.peopleapp.com/column/30051035175-500007268056",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "传统机器人“皮肤”多依赖微机电系统，在表面铺设大量微型传感器以模拟人类神经系统。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】充分发挥青年人在人工智能建设中作用",
+      "source": "光明日报",
+      "published": "2025-12-22",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-12/22/nw.D110000gmrb_20251222_3-02.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "数字化转型"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "充分发挥青年群体在人工智能技术建设和规范中的作用，有助于推动我国人工智能技术向更高效、强智能的方向快速发展。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "构筑自主创新的智能基座 百度以大模型驱动产业跃迁",
+      "source": "人民日报",
+      "published": "2025-12-22",
+      "url": "https://www.peopleapp.com/column/30051035178-500007268059",
+      "keywords": [
+        "人工智能",
+        "数字技术",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于做好2026年元旦春节期间有关工作的通知》",
+      "source": "中国政府网",
+      "published": "2025-12-22",
+      "url": "https://www.gov.cn/zhengce/202512/content_7052402.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "各级党委和政府要认真做好救助帮扶、走访慰问，切实为群众办实事解难事。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

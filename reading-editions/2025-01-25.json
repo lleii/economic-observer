@@ -1,0 +1,58 @@
+{
+  "date": "2025-01-25",
+  "material": "2025-01-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国数据要素市场化建设取得积极进展",
+      "source": "光明日报",
+      "published": "2025-01-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-01/24/nw.D110000gmrb_20250124_3-08.htm",
+      "keywords": [
+        "数据要素",
+        "算力",
+        "数字经济",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为事关经济社会建设和国家发展的战略性资源，数据要素是促进数字经济发展的关键生产要素。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】知识产权保护为企业创新保驾护航",
+      "source": "光明日报",
+      "published": "2025-01-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-01/24/nw.D110000gmrb_20250124_1-02.htm",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "国务院办公厅印发《关于推动文化高质量发展的若干经济政策》的通知",
+      "source": "中国政府网",
+      "published": "2025-01-24",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_7000958.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "数据要素",
+        "人工智能",
+        "产业经济"
+      ],
+      "takeaway": "为全面贯彻党的二十大和二十届二中、三中全会精神，深入贯彻习近平文化思想，进一步深化文化体制机制改革，推动文化高质量发展，制定以下政策。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

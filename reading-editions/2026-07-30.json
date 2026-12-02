@@ -1,0 +1,68 @@
+{
+  "date": "2026-07-30",
+  "material": "2026-07-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "首届智能机器人应用技能大展启动",
+      "source": "人民日报",
+      "published": "2026-07-29",
+      "url": "https://www.peopleapp.com/column/30052787549-500007623006",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "发布活动上，防汛防台具身智能机器人“AI防汛勇士”、交管机器人中队成员“杭警智行”等多款工业、服务、特种领域的智能机器人接连亮相。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "滁州学院：把人工智能带进乡村课堂",
+      "source": "光明日报",
+      "published": "2026-07-29",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/29/content_20668.html",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "滁州学院“智绘星光”支教团是以人工智能学院学生为主体组建的支教队伍，他们希望用AI弥补数字鸿沟，照亮乡村孩子成长之路。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "如何炼成全球参数最大开源模型",
+      "source": "人民日报",
+      "published": "2026-07-29",
+      "url": "https://www.peopleapp.com/column/30052787545-500007623002",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "KimiK3是月之暗面开发的AI（人工智能）大模型，于7月17日发布，是全球参数最大的开源模型。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国科技创新秉持开放包容、互利共赢理念（国际论坛）",
+      "source": "人民日报",
+      "published": "2026-07-29",
+      "url": "https://www.peopleapp.com/column/30052787503-500007622960",
+      "keywords": [
+        "企业创新",
+        "数字经济",
+        "人工智能",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-07-01",
+  "material": "2026-06-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "产业链党建激活发展新动能（党旗在基层一线高高飘扬）",
+      "source": "人民日报",
+      "published": "2026-06-30",
+      "url": "https://www.peopleapp.com/column/30052522841-500007572099",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，柯桥区委组织部主动破题，以产业链党建为抓手，推动“组织建在链上、资源聚在链上、服务落在链上”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "退役军人就业创业促进条例",
+      "source": "中国政府网",
+      "published": "2026-06-30",
+      "url": "https://www.gov.cn/zhengce/content/202606/content_7073788.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "《退役军人就业创业促进条例》已经2026年6月5日国务院第88次常务会议通过，现予公布，自2026年8月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

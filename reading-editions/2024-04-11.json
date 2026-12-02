@@ -1,0 +1,71 @@
+{
+  "date": "2024-04-11",
+  "material": "2024-04-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "113个番茄品种背后的科技含量（经济聚焦·农业全产业链标准化）",
+      "source": "人民日报",
+      "published": "2024-04-10",
+      "url": "https://www.peopleapp.com/column/30044298850-500005296040",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，山东寿光积极创建现代农业全产业链标准化示范基地，不断完善番茄全产业链条，推动番茄产业智能化、标准化发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以新质生产力强劲推动高质量发展",
+      "source": "人民日报",
+      "published": "2024-04-09",
+      "url": "https://www.peopleapp.com/column/30044283119-500005292646",
+      "keywords": [
+        "新质生产力",
+        "人工智能",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "高瞻远瞩，把脉定向，习近平总书记提出新质生产力概念并作出重大部署，为推动高质量发展提供了行动指引。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于加强社区工作者队伍建设的意见",
+      "source": "中国政府网",
+      "published": "2024-04-10",
+      "url": "https://www.gov.cn/zhengce/202404/content_6944456.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "加强社区工作者队伍建设，事关保障人民安居乐业，事关维护社会安定有序，事关巩固党的长期执政根基，对于加强基层治理体系和治理能力现代化建设具有重要意义。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "生态保护补偿条例",
+      "source": "中国政府网",
+      "published": "2024-04-10",
+      "url": "https://www.gov.cn/zhengce/content/202404/content_6944394.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "《生态保护补偿条例》已经2024年2月23日国务院第26次常务会议通过，现予公布，自2024年6月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

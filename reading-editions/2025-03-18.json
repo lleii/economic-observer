@@ -1,0 +1,96 @@
+{
+  "date": "2025-03-18",
+  "material": "2025-03-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "生成式人工智能爆发，未来“人工”会被取代吗？（读者点题·共同关注）",
+      "source": "人民日报",
+      "published": "2025-03-17",
+      "url": "https://www.peopleapp.com/column/30048531942-500006148053",
+      "keywords": [
+        "人工智能",
+        "生成式人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，生成式人工智能爆发，AI如同水电一样成为智能生活的基础设施，让老问题有了新的紧迫感。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】“人工智能+”解锁未来无限可能",
+      "source": "光明日报",
+      "published": "2025-03-17",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-03/17/nw.D110000gmrb_20250317_3-02.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数字化转型",
+        "数字技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "机器人养老离我们有多远（民生观·两会热词怎么看）",
+      "source": "人民日报",
+      "published": "2025-03-17",
+      "url": "https://www.peopleapp.com/column/30048532012-500006148123",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在人工智能与人形机器人迅猛发展的当下，你是否也畅想过有一天机器人“飞入寻常百姓家”，成为服务老龄化社会的新生力量？",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "全链条加持让成果转化更顺畅（科技视点·走进科技成果转化一线）",
+      "source": "人民日报",
+      "published": "2025-03-17",
+      "url": "https://www.peopleapp.com/column/30048532047-500006148158",
+      "keywords": [
+        "企业创新",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "为科技成果转化提供全方位、全生命周期的资源、政策和服务支持，全国多个地区搭建起“书架”走向“货架”的桥梁。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动人工智能与科学研究深度融合（创新谈）",
+      "source": "人民日报",
+      "published": "2025-03-17",
+      "url": "https://www.peopleapp.com/column/30048532048-500006148159",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中办印发《通知》在全党开展深入贯彻中央八项规定精神学习教育",
+      "source": "中国政府网",
+      "published": "2025-03-17",
+      "url": "https://www.gov.cn/zhengce/202503/content_7014017.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《通知》强调，坚持聚焦主题、简约务实，不分批次、不划阶段，一体推进学查改，融入日常、抓在经常。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

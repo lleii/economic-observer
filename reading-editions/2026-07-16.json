@@ -1,0 +1,92 @@
+{
+  "date": "2026-07-16",
+  "material": "2026-07-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "为智能经济打造科学评价体系",
+      "source": "人民日报",
+      "published": "2026-07-15",
+      "url": "https://www.peopleapp.com/column/30052659857-500007597700",
+      "keywords": [
+        "数字经济",
+        "智能经济",
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "长此以往，资源就可能更多流向技术自我循环，而不是流向产业一线，不利于智能经济健康发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "为加强全球人工智能发展治理注入中国动力",
+      "source": "光明日报",
+      "published": "2026-07-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/15/content_19375.html",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "壳牌荷兰公司高级人工智能数据科学家张金锐认为，人工智能正成为推动全球经济增长和技术创新的重要引擎，同时也给人类社会带来了诸多挑战。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "让创新链与产业链无缝对接",
+      "source": "光明日报",
+      "published": "2026-07-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/15/content_19359.html",
+      "keywords": [
+        "供应链",
+        "人工智能",
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "《公共资源交易中心招标投标现场管理暂行办法》 2026年第43号令",
+      "source": "国家发展改革委",
+      "published": "2026-07-15",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202607/t20260714_1406507.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    },
+    {
+      "title": "国家发展改革委有关负责同志就《公共资源交易中心招标投标现场管理暂行办法》答记者问",
+      "source": "国家发展改革委",
+      "published": "2026-07-15",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202607/t20260714_1406508.html",
+      "keywords": [
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "三是创新赋能， 积极推广数智技术，对交易中心开展人工智能应用、远程异地评标、“双盲”评审等创新做法提出明确要求，以技术创新带动交易中心现场管理提质增效。",
+      "source_rule": "ndrc_orders",
+      "related_policies": [
+        {
+          "title": "《公共资源交易中心招标投标现场管理暂行办法》 2026年第43号令",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202607/t20260714_1406507.html"
+        }
+      ],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

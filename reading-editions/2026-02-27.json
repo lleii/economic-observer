@@ -1,0 +1,66 @@
+{
+  "date": "2026-02-27",
+  "material": "2026-02-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】加强数据科技创新，赋能数字中国建设",
+      "source": "光明日报",
+      "published": "2026-02-26",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202602/26/content_6992.html",
+      "keywords": [
+        "数字技术",
+        "企业创新",
+        "数据要素",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "通过持续深耕生态培育，强化要素保障、优化发展环境，能够激活数据要素价值，推动形成支持数据科技创新的良好氛围。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动人工智能赋能千行百业（落地有声·高质量办理政协提案）",
+      "source": "人民日报",
+      "published": "2026-02-26",
+      "url": "https://www.peopleapp.com/column/30051501660-500007366222",
+      "keywords": [
+        "人工智能",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "执金融之笔，绘高质量发展之卷 中国建设银行天津市分行赋能新质生产力发展",
+      "source": "人民日报",
+      "published": "2026-02-26",
+      "url": "https://www.peopleapp.com/column/30051501716-500007366278",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "慢火车来了机器人乘务员（新春走基层）",
+      "source": "人民日报",
+      "published": "2026-02-26",
+      "url": "https://www.peopleapp.com/column/30051501674-500007366236",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

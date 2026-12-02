@@ -1,0 +1,85 @@
+{
+  "date": "2026-08-14",
+  "material": "2026-08-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "农业机器人4S店，能干些啥（奋进“十五五” 一线见闻）",
+      "source": "人民日报",
+      "published": "2026-08-13",
+      "url": "https://www.peopleapp.com/column/30052918282-500007648157",
+      "keywords": [
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "智能巡检机器人“脚踩”轨道式底盘，用头上的摄像头识别番茄的尺寸和颜色，统计果实数量、判断成熟度，再实时回传至云端后台。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国全方位推动人工智能全球治理走深走实",
+      "source": "人民日报",
+      "published": "2026-08-13",
+      "url": "https://www.peopleapp.com/column/30052918285-500007648160",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数字经济",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "党的十八大以来，以习近平同志为核心的党中央高度重视人工智能发展，完善顶层设计、加强工作部署，推动中国人工智能综合实力整体性、系统性跃升。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】推动人工智能从“数字世界”走向“物理世界”",
+      "source": "光明日报",
+      "published": "2026-08-12",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/12/content_21972.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数字经济",
+        "数据要素"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "专家解读 | 王钦敏：数据要素驱动下的数字中国发展路径和未来图景",
+      "source": "国家数据局",
+      "published": "2026-08-13",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/0813/20260813154304956558975_pc.html",
+      "keywords": [
+        "数字技术",
+        "数据要素"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "十年来，在以习近平同志为核心的党中央坚强领导下，数字中国建设取得了一系列显著成就，探索出一条具有中国特色的数字化发展道路。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于修改和废止部分行政法规的决定",
+      "source": "中国政府网",
+      "published": "2026-08-13",
+      "url": "https://www.gov.cn/zhengce/content/202608/content_7077980.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改和废止部分行政法规的决定》已经2026年7月31日国务院第93次常务会议通过，现予公布，自2026年8月15日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

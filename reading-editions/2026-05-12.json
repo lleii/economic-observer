@@ -1,0 +1,43 @@
+{
+  "date": "2026-05-12",
+  "material": "2026-05-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让中国大模型成为全球创新的基座（“咖”说科技）",
+      "source": "人民日报",
+      "published": "2026-05-11",
+      "url": "https://www.peopleapp.com/column/30052101404-500007485691",
+      "keywords": [
+        "人工智能",
+        "数字经济",
+        "智能技术",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这轮技术热潮中，国产大模型技术突飞猛进、应用不断拓展，不仅为智能经济发展注入活力，也逐渐成为全球创新的基座。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《国务院2026年度立法工作计划》的通知",
+      "source": "中国政府网",
+      "published": "2026-05-11",
+      "url": "https://www.gov.cn/zhengce/content/202605/content_7068345.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "人工智能",
+        "新质生产力",
+        "人工智能治理"
+      ],
+      "takeaway": "《国务院2026年度立法工作计划》已经党中央、国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

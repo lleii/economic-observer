@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-08",
+  "material": "2026-11-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央发出通知 部署党的二十一大代表选举工作",
+      "source": "中国政府网",
+      "published": "2026-11-07",
+      "url": "https://www.gov.cn/zhengce/202611/content_7085529.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "最近，中共中央印发了《关于党的二十一大代表选举工作的通知》，对二十一大代表选举工作作出全面部署。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

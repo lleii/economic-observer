@@ -1,0 +1,83 @@
+{
+  "date": "2026-05-19",
+  "material": "2026-05-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "江西推进交通基础设施数字化转型",
+      "source": "人民日报",
+      "published": "2026-05-18",
+      "url": "https://www.peopleapp.com/column/30052157386-500007497477",
+      "keywords": [
+        "数字化转型",
+        "人工智能",
+        "企业创新",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者周欢）江西省推进交通强省建设领导小组办公室印发《江西省交通运输“人工智能+”行动方案》，提出对全省公路水路交通基础设施进行数字化转型升级。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】将普惠共享作为“人工智能+”的基本要求",
+      "source": "光明日报",
+      "published": "2026-05-18",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/18/content_13919.html",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "数字经济",
+        "数据要素"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "高水平自主创新是前提，需聚焦人工智能基础理论、关键核心技术，强化稳定投入，加速大模型架构、高端芯片等底层技术突破，避免在核心领域受制于人，掌握发展主动权。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "越来越多年轻人挑起科技创新大梁",
+      "source": "人民日报",
+      "published": "2026-05-18",
+      "url": "https://www.peopleapp.com/column/30052157427-500007497518",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "47年，一条产业链托起一台冠军摩托车（经济聚焦）",
+      "source": "人民日报",
+      "published": "2026-05-18",
+      "url": "https://www.peopleapp.com/column/30052157380-500007497471",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅印发《中国共产党发展党员工作细则》",
+      "source": "中国政府网",
+      "published": "2026-05-18",
+      "url": "https://www.gov.cn/zhengce/202605/content_7069304.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "要把政治标准放在首位，加强教育培养，强化思想入党，从严政治审查，深入考察发展对象的入党动机、政治素质和现实表现，严把入口关。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-02-26",
+  "material": "2026-02-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "探访三地机器人产业（新春走基层·未来产业）",
+      "source": "人民日报",
+      "published": "2026-02-25",
+      "url": "https://www.peopleapp.com/column/30051493675-500007364737",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "春节假期，记者探访上海人工智能企业、北京中试平台、湖北武汉机器人体验店，从不同产业环节，看蓬勃发展的机器人产业图景如何展开。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "多款人形机器人亮相",
+      "source": "光明日报",
+      "published": "2026-02-25",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202602/25/content_6914.html",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2月24日，多款eVTOL（电动垂直起降飞行器）航空器以及人形机器人在湖北武汉亮相。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "让人工智能更好助推新型工业化（落地有声·高质量办理代表建议）",
+      "source": "人民日报",
+      "published": "2026-02-25",
+      "url": "https://www.peopleapp.com/column/30051493688-500007364750",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "前两年，他注意到以大模型、生成式人工智能、具身智能等为代表的人工智能技术不断加速演进，正以前所未有的速度和广度向千行百业渗透，赋能制造业高质量发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

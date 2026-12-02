@@ -1,0 +1,53 @@
+{
+  "date": "2025-07-19",
+  "material": "2025-07-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以生成式人工智能赋能大中小学思政课一体化建设",
+      "source": "人民日报",
+      "published": "2025-07-18",
+      "url": "https://www.peopleapp.com/column/30049699649-500006382614",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "满足新时代大中小学思政课一体化建设的育人需求，可依托生成式人工智能技术，构建全学段思政教育资源库，实现教学资源的智能整合与创新供给。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "共拓数字经济合作新空间（弘扬“上海精神”：上合组织在行动）",
+      "source": "人民日报",
+      "published": "2025-07-17",
+      "url": "https://www.peopleapp.com/column/30049688518-500006380487",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "数字化转型",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "专家解读 | 以赛促质 发展绿色低碳领域新质生产力",
+      "source": "国家数据局",
+      "published": "2025-07-18",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/0718/20250718151748569743103_pc.html",
+      "keywords": [
+        "新质生产力",
+        "数据要素"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    }
+  ]
+}

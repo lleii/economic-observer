@@ -1,0 +1,26 @@
+{
+  "date": "2026-02-04",
+  "material": "2026-02-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央 国务院关于锚定农业农村现代化 扎实推进乡村全面振兴的意见",
+      "source": "中国政府网",
+      "published": "2026-02-03",
+      "url": "https://www.gov.cn/zhengce/202602/content_7056930.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "人工智能",
+        "智能技术"
+      ],
+      "takeaway": "“十四五”时期，农业综合生产能力迈上新台阶，脱贫攻坚成果巩固拓展，农民生活水平显著提高，乡村全面振兴取得明显进展。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

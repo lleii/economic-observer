@@ -1,0 +1,37 @@
+{
+  "date": "2026-09-03",
+  "material": "2026-09-02",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "甘肃上线公共数据资源双平台",
+      "source": "人民日报",
+      "published": "2026-09-02",
+      "url": "https://www.peopleapp.com/column/30053068637-500007678914",
+      "keywords": [
+        "数据要素",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "平台已与国家公共数据资源登记平台实现互联互通，推动甘肃省公共数据资源统一登记、规范管理和高效利用。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "给人形机器人当老师",
+      "source": "人民日报",
+      "published": "2026-09-02",
+      "url": "https://www.peopleapp.com/column/30053068658-500007678935",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "date": "2025-01-23",
+  "material": "2025-01-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "经济数字化转型对就业的影响逐步加深（专题深思）",
+      "source": "人民日报",
+      "published": "2025-01-22",
+      "url": "https://www.peopleapp.com/column/30048075176-500006061538",
+      "keywords": [
+        "数字化转型",
+        "数字经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，经济数字化转型已经成为一个大趋势，为我国经济稳中有进、提质增效提供了重要支撑，也对做好就业工作带来深远影响。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】以公正高效司法为科技创新保驾护航",
+      "source": "光明日报",
+      "published": "2025-01-22",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-01/22/nw.D110000gmrb_20250122_4-02.htm",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "数据要素"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "当前，新一轮科技革命和产业变革深入发展，科技创新日益成为社会治理与国际关系的关键因素。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "深度融合才能融出新质生产力",
+      "source": "人民日报",
+      "published": "2025-01-22",
+      "url": "https://www.peopleapp.com/column/30048075175-500006061537",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "随着原创性科学研究不断深入，颠覆性技术突破不断涌现，各种新技术范式加速形成，对产业变革和经济社会发展产生巨大影响，成为催生新质生产力的关键前提。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院印发《乡村全面振兴规划（2024—2027年）》",
+      "source": "中国政府网",
+      "published": "2025-01-22",
+      "url": "https://www.gov.cn/zhengce/202501/content_7000499.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "供应链",
+        "企业创新"
+      ],
+      "takeaway": "实施乡村振兴战略，是以习近平同志为核心的党中央着眼党和国家事业全局作出的重大决策，是新时代新征程“三农”工作的总抓手。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《东莞市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-22",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_7000439.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《东莞市国土空间总体规划（2021—2035年 ） 》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《佛山市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-22",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_7000440.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《佛山市国土空间总体规划（2021—2035年 ） 》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《西安市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2025-01-22",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_7000438.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《西安市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅转发国家发展改革委、体育总局《关于建设高质量户外运动目的地的指导意见》的通知",
+      "source": "中国政府网",
+      "published": "2025-01-22",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_7000444.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "人工智能"
+      ],
+      "takeaway": "国家发展改革委、体育总局《关于建设高质量户外运动目的地的指导意见》已经国务院同意，现转发给你们，请认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

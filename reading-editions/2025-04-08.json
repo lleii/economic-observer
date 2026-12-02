@@ -1,0 +1,105 @@
+{
+  "date": "2025-04-08",
+  "material": "2025-04-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "由具身智能看健康消费（人民时评）",
+      "source": "人民日报",
+      "published": "2025-04-07",
+      "url": "https://www.peopleapp.com/column/30048720045-500006186870",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "加速布局，积极培育以具身智能为代表的新质生产力，能为大健康产业发展厚植沃土、开辟蓝海。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "我国生态环境监测网络加快数智化转型",
+      "source": "光明日报",
+      "published": "2025-04-07",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-04/07/nw.D110000gmrb_20250407_6-01.htm",
+      "keywords": [
+        "数字化转型",
+        "数智化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本报北京4月6日电（记者张胜） 生态环境部近日印发《国家生态环境监测网络数智化转型方案》，进一步提升技术装备数智化能力，推进建成新一代国家生态环境监测网络。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "从春招市场看人工智能产业人才供需（经济新方位·从就业看产业）",
+      "source": "人民日报",
+      "published": "2025-04-07",
+      "url": "https://www.peopleapp.com/column/30048720025-500006186850",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "金融“活水”浇灌培育新质生产力",
+      "source": "人民日报",
+      "published": "2025-04-07",
+      "url": "https://www.peopleapp.com/column/30048720116-500006186940",
+      "keywords": [
+        "新质生产力",
+        "人工智能",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "三个故事看高质量科技供给（科技视点·牢牢把握发展新质生产力的基本路径）",
+      "source": "人民日报",
+      "published": "2025-04-07",
+      "url": "https://www.peopleapp.com/column/30048720120-500006186944",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央 国务院印发《加快建设农业强国规划（2024－2035年）》",
+      "source": "中国政府网",
+      "published": "2025-04-07",
+      "url": "https://www.gov.cn/zhengce/202504/content_7017471.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "供应链",
+        "企业创新",
+        "新质生产力"
+      ],
+      "takeaway": "面对新形势新要求，必须把加快建设农业强国作为统领“三农”工作的战略总纲，摆上建设社会主义现代化强国的重要位置。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

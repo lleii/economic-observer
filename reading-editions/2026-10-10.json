@@ -1,0 +1,42 @@
+{
+  "date": "2026-10-10",
+  "material": "2026-10-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "江苏省人民医院：临床出题 科研作答 构建成果转化改革新范式",
+      "source": "光明日报",
+      "published": "2026-10-09",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202610/09/content_26820.html",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "医学科技成果转化是公立医院高质量发展的必答题，也是培育生物医药新质生产力的重要抓手。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院关于发展新质生产力的意见",
+      "source": "中国政府网",
+      "published": "2026-10-09",
+      "url": "https://www.gov.cn/zhengce/202610/content_7082820.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济",
+        "人工智能"
+      ],
+      "takeaway": "坚持面向世界科技前沿、面向经济主战场、面向国家重大需求、面向人民生命健康，聚焦战略性、标志性、引领性产品组织重大科技项目。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2026-03-18",
+  "material": "2026-03-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "发挥好企业在推动科技创新和产业创新深度融合中的关键作用",
+      "source": "光明日报",
+      "published": "2026-03-17",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202603/17/content_8599.html",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "《中华人民共和国国民经济和社会发展第十五个五年规划纲要》强调“推动科技创新和产业创新深度融合”，为中国式现代化建设筑牢持久强劲的科技根基指明了方向。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "抢抓人工智能发展战略机遇期，携手构建网络空间命运共同体",
+      "source": "人民日报",
+      "published": "2026-03-17",
+      "url": "https://www.peopleapp.com/column/30051650249-500007395208",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于修改《社会团体登记管理条例》的决定",
+      "source": "中国政府网",
+      "published": "2026-03-17",
+      "url": "https://www.gov.cn/zhengce/content/202603/content_7063044.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改〈社会团体登记管理条例〉的决定》已经2026年2月24日国务院第80次常务会议通过，现予公布，自公布之日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "date": "2026-07-08",
+  "material": "2026-07-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "北京市机器人产业园（昌平）开园",
+      "source": "人民日报",
+      "published": "2026-07-07",
+      "url": "https://www.peopleapp.com/column/30052582980-500007583385",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "企业创新",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "园区投用运营后，将进一步完善昌平机器人产业生态，补齐产业配套短板，加速科技成果落地转化。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "雄安新区加入全球数字经济城市联盟",
+      "source": "人民日报",
+      "published": "2026-07-07",
+      "url": "https://www.peopleapp.com/column/30052582965-500007583370",
+      "keywords": [
+        "数字经济",
+        "人工智能",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者邵玉姿）7月6日，2026全球数字经济大会雄安数智未来论坛在河北雄安新区举行。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "雄安国际金融科技创新技术应用大赛决赛举办",
+      "source": "人民日报",
+      "published": "2026-07-07",
+      "url": "https://www.peopleapp.com/column/30052582945-500007583350",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "产业经济",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者史自强）7月6日至7日，第三届雄安未来之城场景汇雄安国际金融科技创新技术应用大赛决赛在河北雄安新区成功举办。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "泰国加速布局人工智能产业",
+      "source": "人民日报",
+      "published": "2026-07-07",
+      "url": "https://www.peopleapp.com/column/30052583008-500007583413",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "数据要素",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2025年5月，泰国成立国家人工智能委员会，大力部署云计算系统、中央数据库与算力网络，推动国家级人工智能基础设施建设。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国造船全产业链发展壮大（大数据观察）",
+      "source": "人民日报",
+      "published": "2026-07-07",
+      "url": "https://www.peopleapp.com/column/30052582952-500007583357",
+      "keywords": [
+        "供应链",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "放眼南北沿海造船基地，一艘艘凝聚前沿技术的船舶顺利建造交付，一条条产业链不断完善壮大，为海洋强国建设注入强劲动能。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《旅游强国建设“十五五”规划》的批复",
+      "source": "中国政府网",
+      "published": "2026-07-07",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7074516.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你部《关于呈报〈旅游强国建设“十五五”规划（送审稿）〉的请示》（文旅资源报〔2026〕38号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

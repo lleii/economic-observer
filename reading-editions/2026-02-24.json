@@ -1,0 +1,21 @@
+{
+  "date": "2026-02-24",
+  "material": "2026-02-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中办印发《通知》在全党开展树立和践行正确政绩观学习教育",
+      "source": "中国政府网",
+      "published": "2026-02-23",
+      "url": "https://www.gov.cn/zhengce/202602/content_7058351.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《通知》指出，经党中央同意，在全党开展树立和践行正确政绩观学习教育（以下简称学习教育）。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

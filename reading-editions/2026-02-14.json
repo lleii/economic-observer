@@ -1,0 +1,41 @@
+{
+  "date": "2026-02-14",
+  "material": "2026-02-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "全力打造人工智能产业发展新高地",
+      "source": "人民日报",
+      "published": "2026-02-13",
+      "url": "https://www.peopleapp.com/column/30051430968-500007353429",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "智能经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "青岛分批次研究制定支持人工智能和具身智能机器人产业发展的系列政策，依托其在海洋资源、工业制造、基础设施等方面的特色优势，推动人工智能产业发展与场景落地。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意河北雄安高新技术产业开发区升级为国家高新技术产业开发区的批复",
+      "source": "中国政府网",
+      "published": "2026-02-13",
+      "url": "https://www.gov.cn/zhengce/content/202602/content_7057925.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "takeaway": "你省《关于将河北雄安高新技术产业开发区升级为国家级高新技术产业开发区的请示》（冀政呈〔2024〕4号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

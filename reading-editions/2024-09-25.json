@@ -1,0 +1,54 @@
+{
+  "date": "2024-09-25",
+  "material": "2024-09-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明论坛】用数字技术赋能黄河文化遗产保护传承",
+      "source": "光明日报",
+      "published": "2024-09-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-09/24/nw.D110000gmrb_20240924_1-02.htm",
+      "keywords": [
+        "数字技术",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "运用文化物联网、广域信息采集等数字技术，能够推动黄河文化资源的分类普查、保存保护、传播传承以及开发利用。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于加强耕地保护提升耕地质量完善占补平衡的意见",
+      "source": "中国政府网",
+      "published": "2024-09-24",
+      "url": "https://www.gov.cn/zhengce/202409/content_6976197.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "党的十八大以来，以习近平同志为核心的党中央采取一系列硬措施，坚守耕地保护红线。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "AI+数据资产：开启国家治理数智化新时代",
+      "source": "第一财经",
+      "published": "2024-09-24",
+      "url": "https://www.yicai.com/news/102283659.html",
+      "keywords": [
+        "数据要素",
+        "数字化转型",
+        "人工智能",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "依托政府、区域、行业的高质量数据集资源，训练国家性、区域性、行业性的人工智能大模型，赋能行业数字化转型、数智化发展。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-09-05",
+  "material": "2026-09-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以金融力量支撑人工智能产业高质量发展（论点撷萃）",
+      "source": "人民日报",
+      "published": "2026-09-04",
+      "url": "https://www.peopleapp.com/column/30053082903-500007682114",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "目前，金融体系尚存在信贷模式不匹配、长期耐心资本供给不足、多层次资本市场赋能不足等一些结构性问题，难以完全适配人工智能产业发展需求。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "甘肃出台“人工智能+教育”行动计划",
+      "source": "人民日报",
+      "published": "2026-09-04",
+      "url": "https://www.peopleapp.com/column/30053082881-500007682092",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "智能经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者曾亦辰）为进一步推动国家教育数字化战略，以人工智能为牵引加快教育数智化转型，加快构建高质量教育体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "电力安全事故应急处置和调查处理条例",
+      "source": "中国政府网",
+      "published": "2026-09-04",
+      "url": "https://www.gov.cn/zhengce/content/202609/content_7080188.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《电力安全事故应急处置和调查处理条例》已经2026年8月21日国务院第94次常务会议修订通过，现予公布，自2027年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

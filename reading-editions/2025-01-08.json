@@ -1,0 +1,126 @@
+{
+  "date": "2025-01-08",
+  "material": "2025-01-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "近万家中小企业数字化改造（经济新方位·实体经济和数字经济深度融合）",
+      "source": "人民日报",
+      "published": "2025-01-07",
+      "url": "https://www.peopleapp.com/column/30047939765-500006035742",
+      "keywords": [
+        "数字经济",
+        "数字化转型",
+        "产业经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，我国数字经济发展量质齐升，2023年数字经济核心产业增加值为127555亿元，占国内生产总值的比重为9.9%。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "新型数字基础设施建设促进乡村产业振兴",
+      "source": "光明日报",
+      "published": "2025-01-07",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-01/07/nw.D110000gmrb_20250107_4-11.htm",
+      "keywords": [
+        "数字技术",
+        "产业经济",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "作为新征程促进乡村产业振兴的重要举措，新型数字基础设施的建设及推广应用对于培育和提升乡村产业发展进程中的新质生产力具有至关重要的作用。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "依法严格公正保护科技创新",
+      "source": "人民日报",
+      "published": "2025-01-07",
+      "url": "https://www.peopleapp.com/column/30047939802-500006035779",
+      "keywords": [
+        "企业创新",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "同时，还从工业设计、数字经济、商业秘密、重点领域4个方面提出了科技创新成果的司法保护规则。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“人工智能+”行动引领未来产业培育",
+      "source": "光明日报",
+      "published": "2025-01-07",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-01/07/nw.D110000gmrb_20250107_2-11.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "“人工智能+”行动以生态思维加强未来产业各主体的协同发展，推动未来产业的迭代升级以及科技创新的扩散，助力未来产业数字创新生态建设。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能+ 加快赋能千行百业（经济聚焦）",
+      "source": "人民日报",
+      "published": "2025-01-07",
+      "url": "https://www.peopleapp.com/column/30047939823-500006035800",
+      "keywords": [
+        "人工智能",
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2024年12月举行的中央经济工作会议提出，“以科技创新引领新质生产力发展”“开展‘人工智能+’行动”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于促进政府投资基金高质量发展的指导意见",
+      "source": "中国政府网",
+      "published": "2025-01-07",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202501/content_6996730.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "供应链",
+        "新质生产力",
+        "企业创新"
+      ],
+      "takeaway": "为构建更加科学高效的政府投资基金管理体系，促进政府投资基金高质量发展，经国务院同意，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院关于深化养老服务改革发展的意见",
+      "source": "中国政府网",
+      "published": "2025-01-07",
+      "url": "https://www.gov.cn/zhengce/202501/content_6996776.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "人工智能",
+        "智能技术",
+        "企业创新"
+      ],
+      "takeaway": "深化养老服务改革发展是实施积极应对人口老龄化国家战略的迫切要求，是保障和改善民生的重要任务，事关亿万百姓福祉，事关社会和谐稳定。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

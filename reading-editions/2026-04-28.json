@@ -1,0 +1,82 @@
+{
+  "date": "2026-04-28",
+  "material": "2026-04-27",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "深圳大学教育学部：构建人工智能创新人才贯通培养体系",
+      "source": "光明日报",
+      "published": "2026-04-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/27/content_12158.html",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "学部紧扣人工智能教育“学段割裂、内容重复、衔接不畅”的痛点，历经十年深耕，创新提出“三阶六维”贯通式培养模型。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "推动完善人工智能全球治理（深入学习贯彻习近平新时代中国特色社会主义思想·访谈录）",
+      "source": "人民日报",
+      "published": "2026-04-27",
+      "url": "https://www.peopleapp.com/column/30051999368-500007463587",
+      "keywords": [
+        "人工智能",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "”“十五五”规划纲要提出：“推动建立各国广泛参与的人工智能治理框架，共同构建平权、互信、多元、共赢的全球人工智能开放生态，支持全球南方国家加强人工智能能力建设。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "建好用好平台，以服务链提升产业链（延伸阅读）",
+      "source": "人民日报",
+      "published": "2026-04-27",
+      "url": "https://www.peopleapp.com/column/30051999324-500007463543",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "生产性服务业主要服务于企业、园区和产业链发展，虽不直接生产产品，但能帮助企业把产品做好、成本降低、加快市场响应，是现代化产业体系中不可或缺的重要支撑。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“地震科学智能体”上线",
+      "source": "光明日报",
+      "published": "2026-04-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/27/content_12154.html",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "一是专业图件自动化绘制，用户可直接输入指令，要求智能体生成特定区域的震中分布图、应力场图，并明确要求包含行政边界等作图细节。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "科技创新的高地 世界合作的舞台",
+      "source": "人民日报",
+      "published": "2026-04-27",
+      "url": "https://www.peopleapp.com/column/30051999328-500007463547",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

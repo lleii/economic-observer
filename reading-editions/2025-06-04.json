@@ -1,0 +1,103 @@
+{
+  "date": "2025-06-04",
+  "material": "2025-06-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "加快形成与新质生产力相适应的新型生产关系（深入学习贯彻习近平新时代中国特色社会主义思想·学习《习近平经济文选》第一卷专家谈）",
+      "source": "人民日报",
+      "published": "2025-06-03",
+      "url": "https://www.peopleapp.com/column/30049242280-500006295191",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "发展新质生产力是推动高质量发展的内在要求和重要着力点，客观上要求加快形成新型生产关系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】筑牢人工智能安全防线是应时之举",
+      "source": "光明日报",
+      "published": "2025-06-03",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-06/03/nw.D110000gmrb_20250603_3-02.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "智能经济",
+        "数据治理"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "目前，《新一代人工智能发展规划》《生成式人工智能服务管理暂行办法》等一系列部门规章业已发布，初步明确了数据安全、算法透明、责任追溯等核心规则。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“世界机器人嘉年华”在湖北武汉举行",
+      "source": "光明日报",
+      "published": "2025-06-03",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-06/03/nw.D110000gmrb_20250603_4-08.htm",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本次活动以近百台机器人为表演核心，机器人乐队、机器宠物、化妆机器人等陆续亮相，游客可以近距离与机器人接触，感受科技赋能文化与生活的魅力。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "潍柴集团携手百度智能云 以大模型驱动装备制造业创新变革",
+      "source": "人民日报",
+      "published": "2025-06-03",
+      "url": "https://www.peopleapp.com/column/30049242333-500006295244",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "智能技术",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中国钢研联手百度智能云打造钢铁行业智能大模型",
+      "source": "人民日报",
+      "published": "2025-06-03",
+      "url": "https://www.peopleapp.com/column/30049242327-500006295238",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "政务数据共享条例",
+      "source": "中国政府网",
+      "published": "2025-06-03",
+      "url": "https://www.gov.cn/zhengce/content/202506/content_7026294.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数据要素",
+        "人工智能",
+        "企业创新"
+      ],
+      "takeaway": "《政务数据共享条例》已经2025年5月9日国务院第59次常务会议通过，现予公布，自2025年8月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

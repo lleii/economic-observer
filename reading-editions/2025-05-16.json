@@ -1,0 +1,68 @@
+{
+  "date": "2025-05-16",
+  "material": "2025-05-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "助推中小学人工智能教育发展",
+      "source": "人民日报",
+      "published": "2025-05-15",
+      "url": "https://www.peopleapp.com/column/30049065669-500006258881",
+      "keywords": [
+        "人工智能",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "通过“课程重构、资源融通、评价创新、师资赋能”的联动机制，推动人工智能教育从局部试点转向全域覆盖。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "一箭十二星，把算力送到太空",
+      "source": "光明日报",
+      "published": "2025-05-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-05/15/nw.D110000gmrb_20250515_1-08.htm",
+      "keywords": [
+        "算力",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "“三体计算星座”是由之江实验室协同全球合作伙伴共同打造的千星规模的太空计算基础设施，建成后总算力可达1000POPS（每秒百亿亿次运算）。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "广西推动专精特新中小企业提质进阶",
+      "source": "人民日报",
+      "published": "2025-05-15",
+      "url": "https://www.peopleapp.com/column/30049065677-500006258889",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于持续推进城市更新行动的意见",
+      "source": "中国政府网",
+      "published": "2025-05-15",
+      "url": "https://www.gov.cn/zhengce/202505/content_7023882.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "takeaway": "实施城市更新行动，是推动城市高质量发展、不断满足人民美好生活需要的重要举措。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

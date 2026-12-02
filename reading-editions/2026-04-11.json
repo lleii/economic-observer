@@ -1,0 +1,86 @@
+{
+  "date": "2026-04-11",
+  "material": "2026-04-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让具身智能应用场景扩面成势（专家点评）",
+      "source": "人民日报",
+      "published": "2026-04-10",
+      "url": "https://www.peopleapp.com/column/30051855885-500007435280",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "以具身智能为例，2025年中国人形机器人市场规模突破85亿元，占全球比重超50%。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "淮安大学传动装备智能制造学院：构建基于项目驱动的产业学院人才培养新模式",
+      "source": "光明日报",
+      "published": "2026-04-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/10/content_10775.html",
+      "keywords": [
+        "数字化转型",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "学校传动装备智能制造学院以立足江苏、服务全国传动装备行业高质量发展为定位，全力打造集人才培养、技术创新、成果转化、学生创业等功能为一体的现代产业学院。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "场景训练赋能康养机器人走进现实生活",
+      "source": "光明日报",
+      "published": "2026-04-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/10/content_10773.html",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "该中心依托专业的医疗康复设施和真实服务场景，让具身机器人和智能产品熟练掌握康养所需的技能，加速其适应真实社会需求，走进现实生活。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】持续提升新质生产力的绿色效能",
+      "source": "光明日报",
+      "published": "2026-04-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/10/content_10765.html",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "教育部等五部门关于印发《“人工智能+教育”行动计划》的通知",
+      "source": "国家数据局",
+      "published": "2026-04-10",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0413/20260410162428109058250_pc.html",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "推动人工智能教育全面纳入地方课程体系，指导各地研制人工智能课程指南，明确各学段课程目标、内容与课时要求。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

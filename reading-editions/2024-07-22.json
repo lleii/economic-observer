@@ -1,0 +1,26 @@
+{
+  "date": "2024-07-22",
+  "material": "2024-07-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央关于进一步全面深化改革 推进中国式现代化的决定",
+      "source": "中国政府网",
+      "published": "2024-07-21",
+      "url": "https://www.gov.cn/zhengce/202407/content_6963772.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "供应链",
+        "数字经济"
+      ],
+      "takeaway": "为贯彻落实党的二十大作出的战略部署，二十届中央委员会第三次全体会议研究了进一步全面深化改革、推进中国式现代化问题，作出如下决定。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

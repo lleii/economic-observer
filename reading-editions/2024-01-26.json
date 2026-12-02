@@ -1,0 +1,24 @@
+{
+  "date": "2024-01-26",
+  "material": "2024-01-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中华人民共和国档案法实施条例",
+      "source": "中国政府网",
+      "published": "2024-01-25",
+      "url": "https://www.gov.cn/zhengce/content/202401/content_6928163.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "数据治理"
+      ],
+      "takeaway": "《中华人民共和国档案法实施条例》已经2023年12月29日国务院第22次常务会议通过，现予公布，自2024年3月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2024-06-30",
+  "material": "2024-06-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "一粒小麦的“产业链之旅”（“三夏”一线探新迹）",
+      "source": "人民日报",
+      "published": "2024-06-28",
+      "url": "https://www.peopleapp.com/column/30045571496-500005530654",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "带着这些问题，记者采访了山东、安徽、河南等粮食主产区，看农机作业，看产后服务，看加工链条，观察各类新型经营主体护航一粒小麦完成“产业链之旅”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true,
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "稀土管理条例",
+      "source": "中国政府网",
+      "published": "2024-06-29",
+      "url": "https://www.gov.cn/zhengce/content/202406/content_6960152.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "《稀土管理条例》已经2024年4月26日国务院第31次常务会议通过，现予公布，自2024年10月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "date": "2025-01-24",
+  "material": "2025-01-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央 国务院 中央军委关于给叶光富颁发“二级航天功勋奖章” 授予李聪、李广苏“英雄航天员”荣誉称号并颁发“三级航天功勋奖章”的决定",
+      "source": "中国政府网",
+      "published": "2025-01-23",
+      "url": "https://www.gov.cn/zhengce/202501/content_7000702.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "神舟十八号载人飞行任务的圆满成功，凝聚着广大科技工作者、航天员、干部职工、解放军指战员的智慧和心血。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

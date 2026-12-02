@@ -1,0 +1,54 @@
+{
+  "date": "2024-03-21",
+  "material": "2024-03-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "抢抓机遇推进科技创新（今日谈）",
+      "source": "人民日报",
+      "published": "2024-03-20",
+      "url": "https://www.peopleapp.com/column/30043971861-500005231679",
+      "keywords": [
+        "企业创新",
+        "算力",
+        "产业经济",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "全球数字化转型不断加速",
+      "source": "人民日报",
+      "published": "2024-03-20",
+      "url": "https://www.peopleapp.com/column/30043971897-500005231715",
+      "keywords": [
+        "数字化转型",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "节约用水条例",
+      "source": "中国政府网",
+      "published": "2024-03-20",
+      "url": "https://www.gov.cn/zhengce/content/202403/content_6940435.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "《节约用水条例》已经2024年2月23日国务院第26次常务会议通过，现予公布，自2024年5月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

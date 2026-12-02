@@ -1,0 +1,83 @@
+{
+  "date": "2025-03-22",
+  "material": "2025-03-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让人工智能成为全球发展的普惠引擎（寰宇平）",
+      "source": "人民日报",
+      "published": "2025-03-21",
+      "url": "https://www.peopleapp.com/column/30048572140-500006156283",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "新年以来，中国人工智能大模型DeepSeek火爆全球，推动关于人工智能普惠发展、提升智能服务可及性的讨论进一步升温。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】畅通科技创新和产业创新融合渠道",
+      "source": "光明日报",
+      "published": "2025-03-21",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-03/21/nw.D110000gmrb_20250321_2-02.htm",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "算力",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "今年的《政府工作报告》提出，推动科技创新和产业创新融合发展，大力推进新型工业化，做大做强先进制造业，积极发展现代服务业，促进新动能积厚成势、传统动能焕新升级。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "第四届古巴“祖国”国际对话聚焦人工智能与媒体合作",
+      "source": "人民日报",
+      "published": "2025-03-21",
+      "url": "https://www.peopleapp.com/column/30048572145-500006156288",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "来自47个国家的400余名嘉宾围绕人工智能技术发展、世界信息和传播新秩序的现状与挑战等主题展开深入交流。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "南京国家农创中心：推进农业科技力量协同攻关 因地制宜发展农业新质生产力",
+      "source": "人民日报",
+      "published": "2025-03-21",
+      "url": "https://www.peopleapp.com/column/30048572217-500006156360",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于进一步加强贸易政策合规工作的意见",
+      "source": "中国政府网",
+      "published": "2025-03-21",
+      "url": "https://www.gov.cn/zhengce/content/202503/content_7014874.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "加强贸易政策合规工作是稳步扩大制度型开放的重要手段，是建设更高水平开放型经济新体制的重要内容。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

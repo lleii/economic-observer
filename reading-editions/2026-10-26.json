@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-26",
+  "material": "2026-10-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "2026粤港澳大湾区具身智能机器人大赛举办",
+      "source": "光明日报",
+      "published": "2026-10-25",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202610/25/content_28245.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本报广州10月24日电（记者陈慧娟、吴春燕） 10月20日至24日，2026粤港澳大湾区具身智能机器人大赛在广东梅州岭南国防教育基地举办。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 释放数据要素乘数效应 塑造高质量发展新优势",
+      "source": "国家数据局",
+      "published": "2026-10-25",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/1025/20261025174331093963574_pc.html",
+      "keywords": [
+        "数据要素",
+        "人工智能",
+        "算力"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    }
+  ]
+}

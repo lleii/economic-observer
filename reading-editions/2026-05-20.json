@@ -1,0 +1,100 @@
+{
+  "date": "2026-05-20",
+  "material": "2026-05-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动人工智能与先进制造业深度融合 加快培育塑造经济发展新动能新优势",
+      "source": "人民日报",
+      "published": "2026-05-19",
+      "url": "https://www.peopleapp.com/column/30052167448-500007499316",
+      "keywords": [
+        "产业经济",
+        "人工智能",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "李强指出，智能机器人综合集成大模型、高端制造、新材料等新技术，是人工智能和先进制造业融合发展的重要载体。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "他们以人工智能解码海洋奥秘",
+      "source": "光明日报",
+      "published": "2026-05-19",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/19/content_14196.html",
+      "keywords": [
+        "人工智能",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在李晓峰看来，人工智能与海洋科学的深度融合，是抢占人工智能产业应用制高点的关键路径之一。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "加快构建全国一体化算力网 赋能经济社会高质量发展",
+      "source": "人民日报",
+      "published": "2026-05-19",
+      "url": "https://www.peopleapp.com/column/30052167459-500007499327",
+      "keywords": [
+        "算力",
+        "数据要素",
+        "人工智能",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "他指出，我国数据资源丰富、应用场景广阔，要用好这些优势，协调推进算力设施建设、模型算法发展和数据资源供给，筑牢数智化发展底座。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以科技创新塑造钢铁新动能",
+      "source": "人民日报",
+      "published": "2026-05-19",
+      "url": "https://www.peopleapp.com/column/30052167508-500007499376",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "唯有依靠科技创新，推动产业向高端化、智能化、绿色化、高效化转型升级，才能在激烈的市场竞争中塑造新优势。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅、国务院办公厅印发《关于用好乡镇（街道）履行职责事项清单的具体措施》",
+      "source": "中国政府网",
+      "published": "2026-05-19",
+      "url": "https://www.gov.cn/zhengce/202605/content_7069581.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "要衔接落实上级部门收回事项清单，上级部门要明确承接收回事项的机构，调整优化力量配备，和乡镇（街道）做好工作衔接，避免出现管理空白。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "行政法规制定程序条例",
+      "source": "中国政府网",
+      "published": "2026-05-19",
+      "url": "https://www.gov.cn/zhengce/content/202605/content_7069473.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《行政法规制定程序条例》已经2026年4月24日国务院第84次常务会议修订通过，现予公布，自2026年7月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2025-10-10",
+  "material": "2025-10-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "用人工智能打开文旅新空间（人民时评）",
+      "source": "人民日报",
+      "published": "2025-10-09",
+      "url": "https://www.peopleapp.com/column/30050459501-500007131205",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "依托人工智能技术，文旅产业正逐渐打破传统局限，加速向智慧化、个性化、沉浸式方向升级。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "欧盟发布两项战略加快人工智能应用",
+      "source": "人民日报",
+      "published": "2025-10-09",
+      "url": "https://www.peopleapp.com/column/30050459577-500007131281",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "欧盟统计局的数据显示，2024年，欧盟境内员工数量在10人及以上的企业中，仅有13.5%在日常经营中使用人工智能技术。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "我们可以靠机器人养老吗（新生活新体验）",
+      "source": "人民日报",
+      "published": "2025-10-09",
+      "url": "https://www.peopleapp.com/column/30050459569-500007131273",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于印发《电子印章管理办法》的通知",
+      "source": "中国政府网",
+      "published": "2025-10-09",
+      "url": "https://www.gov.cn/zhengce/content/202510/content_7043696.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数字技术"
+      ],
+      "takeaway": "《电子印章管理办法》已经国务院同意，现印发给你们，请结合实际认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

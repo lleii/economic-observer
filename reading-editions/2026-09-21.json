@@ -1,0 +1,20 @@
+{
+  "date": "2026-09-21",
+  "material": "2026-09-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于分类推进高校改革的意见》",
+      "source": "中国政府网",
+      "published": "2026-09-20",
+      "url": "https://www.gov.cn/zhengce/202609/content_7081587.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "暂未提取",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。"
+    }
+  ]
+}

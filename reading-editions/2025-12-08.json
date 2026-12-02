@@ -1,0 +1,35 @@
+{
+  "date": "2025-12-08",
+  "material": "2025-12-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国已建成高质量数据集总量超500PB",
+      "source": "人民日报",
+      "published": "2025-12-07",
+      "url": "https://www.peopleapp.com/column/30050922670-500007243236",
+      "keywords": [
+        "数据要素",
+        "高质量数据集"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央印发《中国共产党工作机关条例》",
+      "source": "中国政府网",
+      "published": "2025-12-07",
+      "url": "https://www.gov.cn/zhengce/202512/content_7050527.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "通知要求，各级党委要加强对《条例》实施的组织领导，抓好宣传解读和督促检查，确保《条例》各项规定落到实处。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "date": "2024-01-06",
+  "material": "2024-01-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "拓展数据要素应用广度和深度",
+      "source": "人民日报",
+      "published": "2024-01-05",
+      "url": "https://www.peopleapp.com/column/30035591621-500005136016",
+      "keywords": [
+        "数据要素",
+        "数据治理",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者王云杉）近日，国家数据局等17部门联合印发《“数据要素×”三年行动计划（2024—2026年）》（以下简称《行动计划》）。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《数字经济促进共同富裕实施方案》印发",
+      "source": "人民日报",
+      "published": "2024-01-05",
+      "url": "https://www.peopleapp.com/column/30035591991-500005136062",
+      "keywords": [
+        "数字经济",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于修改《消耗臭氧层物质管理条例》的决定",
+      "source": "中国政府网",
+      "published": "2024-01-05",
+      "url": "https://www.gov.cn/zhengce/content/202401/content_6924477.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改〈消耗臭氧层物质管理条例〉的决定》已经2023年12月18日国务院第21次常务会议通过，现予公布，自2024年3月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“数据要素×”三年行动计划出炉，概念股开盘活跃，机构看好相关产业链",
+      "source": "第一财经",
+      "published": "2024-01-05",
+      "url": "https://www.yicai.com/news/101947767.html",
+      "keywords": [
+        "数据要素",
+        "供应链",
+        "数字技术",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "随着数据要素产业落地节奏提速，预计未来国内将加速推进数据要素市场化，加快构建以数据为关键要素的数字中国。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

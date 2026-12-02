@@ -1,0 +1,74 @@
+{
+  "date": "2025-09-12",
+  "material": "2025-09-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "北京人工智能生态伙伴大会举办",
+      "source": "人民日报",
+      "published": "2025-09-11",
+      "url": "https://www.peopleapp.com/column/30050233142-500007082981",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "数字经济",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "会上发布了《北京市通用人工智能产业创新伙伴计划2.0》，并举办伙伴计划十大服务能力共建仪式和首批伙伴计划能力空间点亮仪式。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "科技创新赋能 实现变废为宝",
+      "source": "人民日报",
+      "published": "2025-09-11",
+      "url": "https://www.peopleapp.com/column/30050233187-500007083026",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于全国部分地区要素市场化配置综合改革试点实施方案的批复",
+      "source": "中国政府网",
+      "published": "2025-09-11",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7040121.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "企业创新",
+        "产业经济",
+        "数字化转型"
+      ],
+      "takeaway": "试点过程中凡涉及调整现行法律或行政法规的，按法定程序经全国人大及其常委会或国务院授权后实施。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "金融大模型步入“价值”攻坚战，如何跨越三道门槛？",
+      "source": "第一财经",
+      "published": "2025-09-11",
+      "url": "https://www.yicai.com/news/102820001.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数字经济",
+        "数据要素"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "从“用起来”到“有价值”，2025年正成为中国金融业大模型规模化落地的关键一年。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

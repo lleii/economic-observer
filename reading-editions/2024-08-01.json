@@ -1,0 +1,56 @@
+{
+  "date": "2024-08-01",
+  "material": "2024-07-31",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】让民营企业在科技创新中释放更多活力",
+      "source": "光明日报",
+      "published": "2024-07-31",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-07/31/nw.D110000gmrb_20240731_3-02.htm",
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "民营企业转型发展、加大科技创新投入，是市场需求不断变化的结果，也是经济转型升级的导向使然。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "科技创新类中小企业在保余额上限提至3000万元",
+      "source": "人民日报",
+      "published": "2024-07-30",
+      "url": "https://www.peopleapp.com/column/30046048507-500005628022",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "国务院关于印发《深入实施以人为本的新型城镇化战略五年行动计划》的通知",
+      "source": "中国政府网",
+      "published": "2024-07-31",
+      "url": "https://www.gov.cn/zhengce/content/202407/content_6965542.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "供应链",
+        "数字化转型"
+      ],
+      "takeaway": "现将《深入实施以人为本的新型城镇化战略五年行动计划》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

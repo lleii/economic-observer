@@ -1,0 +1,102 @@
+{
+  "date": "2026-07-25",
+  "material": "2026-07-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "机器人“运动员”是怎样炼成的（国际科技前沿）",
+      "source": "人民日报",
+      "published": "2026-07-24",
+      "url": "https://www.peopleapp.com/column/30052744061-500007614333",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2026北京亦庄半程马拉松暨人形机器人半程马拉松比赛，机器人和人类运动员同台竞技。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "智能制造用例国际标准发布",
+      "source": "光明日报",
+      "published": "2026-07-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/24/content_20217.html",
+      "keywords": [
+        "数字化转型",
+        "智能制造"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "为此，国际电工委员会智能制造系统委员会于2019年成立首个工作组，组织各国专家制定国际统一的智能制造用例模板，以统一的方式描述、存储和使用用例。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "张国清出席2026年亚太经合组织数字和人工智能部长会议开幕式并致辞",
+      "source": "人民日报",
+      "published": "2026-07-24",
+      "url": "https://www.peopleapp.com/column/30052743998-500007614270",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "人工智能治理",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "坚持普惠共享，推进数字和人工智能基础设施建设，促进数据安全有序流动和高效开发利用，更多造福亚太人民。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“展现了推动人工智能普惠向善发展的大国担当”",
+      "source": "人民日报",
+      "published": "2026-07-24",
+      "url": "https://www.peopleapp.com/column/30052743986-500007614258",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "企业创新",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，中国加强人工智能科技创新，全面实施“人工智能+”行动，人工智能已深度融入智能制造、农业、医疗、金融等重点行业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "APEC数字和人工智能部长会议通过成都声明",
+      "source": "人民日报",
+      "published": "2026-07-24",
+      "url": "https://www.peopleapp.com/column/30052743993-500007614265",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数据治理",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者周圆、李倩薇）2026年亚太经合组织（APEC）数字和人工智能部长会议23日在成都举行。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意将山东省潍坊市列为国家历史文化名城的批复",
+      "source": "中国政府网",
+      "published": "2026-07-24",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7076508.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "潍坊市历史悠久、文化厚重，文化遗产资源丰富，传统格局和历史风貌保存较好，地域特色鲜明，具有重要的历史文化价值。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

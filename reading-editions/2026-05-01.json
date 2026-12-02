@@ -1,0 +1,87 @@
+{
+  "date": "2026-05-01",
+  "material": "2026-04-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国数据资源规模保持高速增长",
+      "source": "人民日报",
+      "published": "2026-04-30",
+      "url": "https://www.peopleapp.com/column/30052030542-500007469791",
+      "keywords": [
+        "数据要素",
+        "数字技术",
+        "人工智能",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者王云杉）29日，《全国数据资源调查报告（2025年）》在第九届数字中国建设峰会上发布。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【我在现场】机器人“上岗培训”",
+      "source": "光明日报",
+      "published": "2026-04-30",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/30/content_12483.html",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在两人的默契配合下，一旁的机器人反复学习着模拟授粉、修剪枝叶等活计，动作从开始时的笨拙卡顿，变得越来越流畅。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "大模型助力种小麦，出苗率提升近三成（春耕里的新质生产力）",
+      "source": "人民日报",
+      "published": "2026-04-30",
+      "url": "https://www.peopleapp.com/column/30052030507-500007469756",
+      "keywords": [
+        "人工智能",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "不久后，“慧耕耘”大模型被开发出来，具备了土壤墒情精准监测、水肥一体化管控、数字化种植等功能。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "两部门发文推动人工智能模型与数据资源同频共振",
+      "source": "人民日报",
+      "published": "2026-04-30",
+      "url": "https://www.peopleapp.com/column/30052030510-500007469759",
+      "keywords": [
+        "人工智能",
+        "数据要素",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "丁薛祥出席第九届数字中国建设峰会开幕式并发表主旨讲话",
+      "source": "人民日报",
+      "published": "2026-04-30",
+      "url": "https://www.peopleapp.com/column/30052030524-500007469773",
+      "keywords": [
+        "数字技术",
+        "人工智能",
+        "数字经济",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "要把握人工智能发展大势，加快建设数字中国，全方位赋能经济社会发展，为中国式现代化注入强大动力。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

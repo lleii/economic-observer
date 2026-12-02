@@ -1,0 +1,67 @@
+{
+  "date": "2025-01-16",
+  "material": "2025-01-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国家发展改革委等部门印发《关于完善数据流通安全治理 更好促进数据要素市场化价值化的实施方案》的通知",
+      "source": "国家数据局",
+      "published": "2025-01-15",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0115/20250115173302396617093_pc.html",
+      "keywords": [
+        "数据要素",
+        "数据流通"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "国家发展改革委、国家数据局等六部门联合印发《关于完善数据流通安全治理 更好促进数据要素市场化价值化的实施方案》",
+      "source": "国家发展改革委",
+      "published": "2025-01-15",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202501/t20250115_1395713.html",
+      "keywords": [
+        "数据要素",
+        "数据治理"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "国务院关于规范中介机构为公司公开发行股票提供服务的规定",
+      "source": "中国政府网",
+      "published": "2025-01-15",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6998736.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于规范中介机构为公司公开发行股票提供服务的规定》已经2024年12月23日国务院第49次常务会议通过，现予公布，自2025年2月15日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅转发生态环境部《关于建设美丽中国先行区的实施意见》的通知",
+      "source": "中国政府网",
+      "published": "2025-01-15",
+      "url": "https://www.gov.cn/zhengce/content/202501/content_6998719.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "数据要素"
+      ],
+      "takeaway": "生态环境部《关于建设美丽中国先行区的实施意见》已经国务院同意，现转发给你们，请认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

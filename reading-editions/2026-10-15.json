@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-15",
+  "material": "2026-10-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】数据产权：规范登记，方能顺畅流转",
+      "source": "光明日报",
+      "published": "2026-10-14",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202610/14/content_27272.html",
+      "keywords": [
+        "数据要素",
+        "人工智能",
+        "数据治理",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "数据产权登记制度聚焦数据权属与流转的常态化规范发展，有利于进一步激活数据产权制度效能。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "面对AI，如何成为会提问的人（教育优质均衡发展·四问“人工智能+教育”③）",
+      "source": "人民日报",
+      "published": "2026-10-14",
+      "url": "https://www.peopleapp.com/column/30053336013-500007738843",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "从“工具”到“要素”：人工智能如何加速企业创新",
+      "source": "第一财经",
+      "published": "2026-10-14",
+      "url": "https://www.yicai.com/news/103393814.html",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "数据要素",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "它们共同构成人工智能嵌入企业创新的完整链条，其效应强度又受企业禀赋、行业特征与制度环境的调节——这正是政策需要精准发力的空间。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2025-01-20",
+  "material": "2025-01-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央 国务院印发《教育强国建设规划纲要（2024－2035年）》",
+      "source": "中国政府网",
+      "published": "2025-01-19",
+      "url": "https://www.gov.cn/zhengce/202501/content_6999914.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "数字经济",
+        "智能技术"
+      ],
+      "takeaway": "为深入贯彻党的二十大关于加快建设教育强国的战略部署，制定本规划纲要。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

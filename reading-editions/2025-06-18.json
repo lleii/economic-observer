@@ -1,0 +1,67 @@
+{
+  "date": "2025-06-18",
+  "material": "2025-06-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "广西启动人工智能开放创新平台建设",
+      "source": "人民日报",
+      "published": "2025-06-17",
+      "url": "https://www.peopleapp.com/column/30049379933-500006321118",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "强化科技创新支撑，加快传统产业转型发展（调查研究 凝聚共识）",
+      "source": "人民日报",
+      "published": "2025-06-16",
+      "url": "https://www.peopleapp.com/column/30049368395-500006319248",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "加快科技创新，亟待金融再发力（财经眼）",
+      "source": "人民日报",
+      "published": "2025-06-16",
+      "url": "https://www.peopleapp.com/column/30049368448-500006319301",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "国务院办公厅关于同意湖南省承办2029年第十六届全国运动会的函",
+      "source": "中国政府网",
+      "published": "2025-06-17",
+      "url": "https://www.gov.cn/zhengce/content/202506/content_7028409.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们《关于湖南承办第十六届全国运动会的请示》（体竞字〔2025〕57号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

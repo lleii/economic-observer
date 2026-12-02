@@ -1,0 +1,54 @@
+{
+  "date": "2026-09-22",
+  "material": "2026-09-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动人工智能更好赋能卫生健康治理（专题深思）",
+      "source": "人民日报",
+      "published": "2026-09-21",
+      "url": "https://www.peopleapp.com/column/30053187152-500007708308",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "习近平主席在2026世界人工智能大会暨人工智能全球治理高级别会议开幕式上指出：“全面促进人工智能科技创新、产业发展、场景应用”“让人工智能赋能千行百业”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "全产业链育人 培养涉农高层次复合应用型人才",
+      "source": "光明日报",
+      "published": "2026-09-21",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202609/21/content_25609.html",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "人工智能",
+        "数字技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "学校紧扣山东千百亿级农业主导产业与特色产业发展需求，重构全产业链培养顶层设计，推动育人逻辑由“学科单点育人”向“全产业链系统育人”转变。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《粮油仓储物流设施保护办法》 2026年第46号",
+      "source": "国家发展改革委",
+      "published": "2026-09-21",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202609/t20260921_1407733.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    }
+  ]
+}

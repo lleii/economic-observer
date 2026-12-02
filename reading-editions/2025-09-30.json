@@ -1,0 +1,37 @@
+{
+  "date": "2025-09-30",
+  "material": "2025-09-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "为新质生产力培厚知识土壤（人民时评）",
+      "source": "人民日报",
+      "published": "2025-09-29",
+      "url": "https://www.peopleapp.com/column/30050396750-500007117423",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "数字化转型"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "科普的意义，不止于传播科技知识本身，更在于架起前沿科技与日常生活之间的桥梁，为发展新质生产力培厚知识土壤。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于修改《中华人民共和国国际海运条例》的决定",
+      "source": "中国政府网",
+      "published": "2025-09-29",
+      "url": "https://www.gov.cn/zhengce/content/202509/content_7042832.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于修改〈中华人民共和国国际海运条例〉的决定》已经2025年9月12日国务院第68次常务会议通过，现予公布，自公布之日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

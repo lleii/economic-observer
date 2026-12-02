@@ -1,0 +1,39 @@
+{
+  "date": "2024-10-12",
+  "material": "2024-10-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "加快释放公共数据的要素价值（权威发布）",
+      "source": "人民日报",
+      "published": "2024-10-11",
+      "url": "https://www.peopleapp.com/column/30046908758-500005823643",
+      "keywords": [
+        "数据要素",
+        "公共数据"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "各级党政机关、企事业单位依法履职或提供公共服务过程中产生的公共数据，是国家重要的基础性战略资源。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅转发中国证监会等部门《关于加强监管防范风险促进期货市场高质量发展的意见》的通知",
+      "source": "中国政府网",
+      "published": "2024-10-11",
+      "url": "https://www.gov.cn/zhengce/content/202410/content_6979353.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "产业经济"
+      ],
+      "takeaway": "压实中介机构客户管理责任，严格落实账户实名制、交易者适当性等监管要求。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

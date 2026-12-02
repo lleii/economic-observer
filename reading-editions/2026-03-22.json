@@ -1,0 +1,37 @@
+{
+  "date": "2026-03-22",
+  "material": "2026-03-21",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "河北发布“人工智能+”典型案例",
+      "source": "人民日报",
+      "published": "2026-03-21",
+      "url": "https://www.peopleapp.com/column/30051687675-500007402975",
+      "keywords": [
+        "人工智能",
+        "数字化转型",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "政策解读 | 数据产权保护与安全治理",
+      "source": "国家数据局",
+      "published": "2026-03-21",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcjd/0320/20260320161239407376381_pc.html",
+      "keywords": [
+        "数据要素",
+        "数据产权"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "数据产权取得、流转、行使等过程中，如何落实好统筹发展和安全的原则，防范数据泄露、违规转卖、数据滥用等安全风险？",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

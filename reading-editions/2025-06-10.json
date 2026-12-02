@@ -1,0 +1,101 @@
+{
+  "date": "2025-06-10",
+  "material": "2025-06-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我国具身智能机器人基础软件领域取得进展",
+      "source": "人民日报",
+      "published": "2025-06-09",
+      "url": "https://www.peopleapp.com/column/30049297159-500006306026",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "该操作系统拥有微内核架构、高实时确定性、分布式协同计算、安全可靠等核心技术，搭建起大小脑融合机器人电子架构，标志着我国在具身智能机器人基础软件领域取得显著进展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】厚植新质生产力的绿色底色",
+      "source": "光明日报",
+      "published": "2025-06-09",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-06/09/nw.D110000gmrb_20250609_1-02.htm",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "中国式现代化的根本特征和艰巨任务也决定了中国必须推动制造业高端化、智能化、绿色化发展，培育高科技、高效能、高质量的新质生产力。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "促进科技创新和产业创新融合发展（调查研究 凝聚共识）",
+      "source": "人民日报",
+      "published": "2025-06-09",
+      "url": "https://www.peopleapp.com/column/30049297149-500006306016",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "抓科技创新和产业创新融合，要搭建平台、健全体制机制，强化企业创新主体地位，让创新链和产业链无缝对接。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "小海参撬动超300亿元产业链",
+      "source": "人民日报",
+      "published": "2025-06-09",
+      "url": "https://www.peopleapp.com/column/30049297144-500006306011",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅转发住房城乡建设部《关于进一步加强城市建筑垃圾治理的意见》的通知",
+      "source": "中国政府网",
+      "published": "2025-06-09",
+      "url": "https://www.gov.cn/zhengce/content/202506/content_7027026.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "住房城乡建设部《关于进一步加强城市建筑垃圾治理的意见》已经国务院同意，现转发给你们，请认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于进一步保障和改善民生 着力解决群众急难愁盼的意见",
+      "source": "中国政府网",
+      "published": "2025-06-09",
+      "url": "https://www.gov.cn/zhengce/202506/content_7027016.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "智能技术"
+      ],
+      "takeaway": "为进一步保障和改善民生，着力解决群众急难愁盼，推动民生建设更加公平、均衡、普惠、可及，经党中央、国务院同意，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

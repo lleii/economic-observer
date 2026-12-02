@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-10",
+  "material": "2026-11-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】夯实发展新质生产力的人才根基",
+      "source": "光明日报",
+      "published": "2026-11-09",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202611/09/content_29456.html",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "供应链",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "培养科创人才，是夯实新质生产力发展根基、实现高水平科技自立自强、推动经济高质量发展的战略之举。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中医药传统知识保护条例",
+      "source": "中国政府网",
+      "published": "2026-11-09",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《中医药传统知识保护条例》已经2026年9月18日国务院第97次常务会议通过，现予公布，自2027年1月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

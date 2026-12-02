@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-28",
+  "material": "2026-10-27",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "探访南京AI智能体集散中心",
+      "source": "光明日报",
+      "published": "2026-10-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202610/27/content_28416.html",
+      "keywords": [
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "南京AI智能体集散中心位于江苏省南京市雨花台区，是AI·镜界—南京人工智能生态街区科技创新成果的展示窗口。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 从“数据要素×”大赛看数据产业发展",
+      "source": "国家数据局",
+      "published": "2026-10-27",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/1027/20261027141332472831830_pc.html",
+      "keywords": [
+        "数据要素",
+        "产业经济"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    }
+  ]
+}

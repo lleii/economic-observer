@@ -1,0 +1,70 @@
+{
+  "date": "2026-09-11",
+  "material": "2026-09-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "智能仿生机器人比赛看点多",
+      "source": "人民日报",
+      "published": "2026-09-10",
+      "url": "https://www.peopleapp.com/column/30053117593-500007691535",
+      "keywords": [
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本届赛事以“科技突破、创意无限”为主题，设置了机器人自主叠衣、微型扑翼飞行等比赛项目，吸引了100余支创新团队参赛。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "墨西哥发力人工智能基础设施产业",
+      "source": "人民日报",
+      "published": "2026-09-10",
+      "url": "https://www.peopleapp.com/column/30053117685-500007691627",
+      "keywords": [
+        "人工智能",
+        "供应链",
+        "算力",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "墨西哥凭借制造业基础和深度嵌入北美供应链的优势，正加快承接全球人工智能产业扩张带来的制造和基础设施需求。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "我国研发投入前1000家民企持续加强自主创新",
+      "source": "人民日报",
+      "published": "2026-09-10",
+      "url": "https://www.peopleapp.com/column/30053117634-500007691576",
+      "keywords": [
+        "企业创新",
+        "研发投入"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于加强中小企业回款难问题治理有关工作的通知",
+      "source": "中国政府网",
+      "published": "2026-09-10",
+      "url": "https://www.gov.cn/zhengce/content/202609/content_7080627.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "专精特新"
+      ],
+      "takeaway": "在尊重交易习惯的同时，引导本行业领域大型企业及其全资或控股子公司（以下统称大型企业）将对中小企业最长付款期限限制在60日内。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

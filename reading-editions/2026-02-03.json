@@ -1,0 +1,57 @@
+{
+  "date": "2026-02-03",
+  "material": "2026-02-02",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "人工智能大模型要敢于持续“摸高”（“咖”说科技）",
+      "source": "人民日报",
+      "published": "2026-02-02",
+      "url": "https://www.peopleapp.com/column/30051349042-500007336434",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "基于大模型的人工智能研发，由于投入巨大，每一代模型的研发周期往往长达半年到一年，因此研究方向的选择非常关键。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国内首个混凝土材料科学大模型发布",
+      "source": "光明日报",
+      "published": "2026-02-02",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202602/02/content_5449.html",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本报南京2月1日电（记者邹晓菁、苏雁 通讯员孙艳） 1日，“砼真砼知”混凝土材料科学大模型在江苏南京首发。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院关于《现代化首都都市圈空间协同规划（2023－2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2026-02-02",
+      "url": "https://www.gov.cn/zhengce/202602/content_7056809.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "takeaway": "你们报请审批《现代化首都都市圈空间协同规划（2023－2035年）》（以下简称《规划》）的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

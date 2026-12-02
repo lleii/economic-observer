@@ -1,0 +1,37 @@
+{
+  "date": "2025-02-12",
+  "material": "2025-02-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "通过智能制造提高产业链供应链韧性",
+      "source": "光明日报",
+      "published": "2025-02-11",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-02/11/nw.D110000gmrb_20250211_5-11.htm",
+      "keywords": [
+        "供应链",
+        "数字化转型",
+        "数据要素"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "天津重点产业链发展蹄疾步稳",
+      "source": "人民日报",
+      "published": "2025-02-11",
+      "url": "https://www.peopleapp.com/column/30048225341-500006086291",
+      "keywords": [
+        "供应链",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2024年底，京津冀汽车供应链产业联盟在天津成立，聚力打造三地整车企业互补共赢的供应体系，目前，天津已汇聚汽车产业链企业1000余家。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

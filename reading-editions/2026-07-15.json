@@ -1,0 +1,55 @@
+{
+  "date": "2026-07-15",
+  "material": "2026-07-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "2026世界人工智能大会暨人工智能全球治理高级别会议整体情况",
+      "source": "人民日报",
+      "published": "2026-07-14",
+      "url": "https://www.peopleapp.com/column/30052649367-500007595916",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "人工智能治理",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "林剑表示，当前，人工智能技术创新呈现群体性突破，进入前所未有的活跃期，给国际社会带来的机遇和挑战并存，成为全球治理的重大时代课题。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能逼出“真演技”（锐见）",
+      "source": "人民日报",
+      "published": "2026-07-14",
+      "url": "https://www.peopleapp.com/column/30052649478-500007596027",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于转发生态环境部等部门《群众身边水体保护治理行动方案》的通知",
+      "source": "中国政府网",
+      "published": "2026-07-14",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7075364.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "数字化转型"
+      ],
+      "takeaway": "生态环境部、国家发展改革委、工业和信息化部、住房城乡建设部、水利部、农业农村部《群众身边水体保护治理行动方案》已经国务院同意，现转发给你们，请认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

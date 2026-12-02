@@ -1,0 +1,82 @@
+{
+  "date": "2025-03-29",
+  "material": "2025-03-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "无人机成为新农具（从春耕一线看农业新质生产力）",
+      "source": "人民日报",
+      "published": "2025-03-28",
+      "url": "https://www.peopleapp.com/column/30048638188-500006169027",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年中央一号文件提出，以科技创新引领先进生产要素集聚，因地制宜发展农业新质生产力。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【新闻随笔】人工智能时代，语文教育的变与不变",
+      "source": "光明日报",
+      "published": "2025-03-28",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-03/28/nw.D110000gmrb_20250328_4-03.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "而人工智能纵使算法先进、数据庞大，也无法给予孩子们温暖的情感滋养与心灵的深度启迪。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "把握好发展农业新质生产力的科学内涵（专家谈）",
+      "source": "人民日报",
+      "published": "2025-03-28",
+      "url": "https://www.peopleapp.com/column/30048638189-500006169028",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年中央一号文件提出，以科技创新引领先进生产要素集聚，正是因为科技创新能够催生新产业、新模式、新动能，是发展农业新质生产力的核心要素。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 以高质量数据治理标准促进高质量数据资源流通利用",
+      "source": "国家数据局",
+      "published": "2025-03-28",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/0328/20250328102657630743597_pc.html",
+      "keywords": [
+        "数据治理",
+        "数据要素"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    },
+    {
+      "title": "国务院办公厅关于建立健全涉企收费长效监管机制的指导意见",
+      "source": "中国政府网",
+      "published": "2025-03-28",
+      "url": "https://www.gov.cn/zhengce/content/202503/content_7016164.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "加强涉企收费监管是降低企业经营成本、优化营商环境的重要举措，对激发市场活力、促进经济社会高质量发展具有重要意义。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

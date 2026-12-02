@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-04",
+  "material": "2026-11-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "拉美国家挖掘人工智能产业潜能（国际视点）",
+      "source": "人民日报",
+      "published": "2026-11-03",
+      "url": "https://www.peopleapp.com/column/30053477007-500007768882",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，拉美多国推出一系列支持政策和举措，不断拓宽人工智能应用场景，扩大数字基建投入，进一步密切区域和国际合作，加速推动人工智能产业发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【新闻随笔】“国内一半算力都在造爽剧”论断不可信",
+      "source": "光明日报",
+      "published": "2026-11-03",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202611/03/content_28962.html",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "产业经济",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "Token是模型处理信息的计费单位，反映调用次数和输出量，不是算力投入的等价物。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "大力发展先进制造业 培育壮大专精特新企业",
+      "source": "人民日报",
+      "published": "2026-11-03",
+      "url": "https://www.peopleapp.com/column/30053476951-500007768826",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "人工智能",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中共中央政治局委员、国务院副总理张国清1日至2日在江苏调研先进制造业、专精特新企业发展等工作。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 张俊妮：以利用反哺保护 激活文物数据要素价值",
+      "source": "国家数据局",
+      "published": "2026-11-03",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/1102/20261102154050857038757_pc.html",
+      "keywords": [
+        "数据要素",
+        "企业创新"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。"
+    }
+  ]
+}

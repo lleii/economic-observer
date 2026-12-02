@@ -1,0 +1,24 @@
+{
+  "date": "2025-04-01",
+  "material": "2025-03-31",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅 国务院办公厅关于健全社会信用体系的意见",
+      "source": "中国政府网",
+      "published": "2025-03-31",
+      "url": "https://www.gov.cn/zhengce/202503/content_7016537.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "供应链"
+      ],
+      "takeaway": "强化经营主体信用管理，支持经营主体完善合规经营制度、管控信用风险，引导经营主体诚信经营、守信践诺。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

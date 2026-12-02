@@ -1,0 +1,37 @@
+{
+  "date": "2025-01-01",
+  "material": "2024-12-31",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "长沙银行：金融活水赋能新质生产力发展",
+      "source": "人民日报",
+      "published": "2024-12-31",
+      "url": "https://www.peopleapp.com/column/30047874499-500006022853",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，长沙银行大力做好金融5篇文章，尤其在科技金融、绿色金融等领域持续发力，积极助力湖南现代化产业体系建设，赋能新质生产力发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意继续在中国（上海）自由贸易试验区临港新片区暂时调整适用有关行政法规规定的批复",
+      "source": "中国政府网",
+      "published": "2024-12-31",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6995555.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于继续在中国（上海）自由贸易试验区临港新片区暂时调整适用有关行政法规规定的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

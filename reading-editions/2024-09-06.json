@@ -1,0 +1,53 @@
+{
+  "date": "2024-09-06",
+  "material": "2024-09-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "如何让人工智能实现认知正义",
+      "source": "光明日报",
+      "published": "2024-09-05",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-09/05/nw.D110000gmrb_20240905_2-16.htm",
+      "keywords": [
+        "人工智能",
+        "数据要素",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "认知正义要求多元的知识生成、平等的知识获取、无偏的知识传播和负责的知识使用，这些都需要高水平的人工智能伦理治理。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能＋建造，传统行业的新未来",
+      "source": "光明日报",
+      "published": "2024-09-05",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-09/05/nw.D110000gmrb_20240905_1-16.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "法规规章备案审查条例",
+      "source": "中国政府网",
+      "published": "2024-09-05",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6972540.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《法规规章备案审查条例》已经2024年8月19日国务院第39次常务会议通过，现予公布，自2024年11月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

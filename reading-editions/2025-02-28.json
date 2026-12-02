@@ -1,0 +1,39 @@
+{
+  "date": "2025-02-28",
+  "material": "2025-02-27",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "税惠政策支持科技创新和制造业发展",
+      "source": "人民日报",
+      "published": "2025-02-27",
+      "url": "https://www.peopleapp.com/column/30048362151-500006114200",
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅印发《全国党员教育培训工作规划（2024－2028年）》",
+      "source": "中国政府网",
+      "published": "2025-02-27",
+      "url": "https://www.gov.cn/zhengce/202502/content_7007481.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "新质生产力",
+        "产业经济"
+      ],
+      "takeaway": "基层党组织书记5年内参加各类集中学习培训累计不少于35天或280学时，其中每年参加县级以上党委举办的脱产培训累计一般不少于5天或40学时。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

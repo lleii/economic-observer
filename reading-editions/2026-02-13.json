@@ -1,0 +1,68 @@
+{
+  "date": "2026-02-13",
+  "material": "2026-02-12",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "机器人演婺剧",
+      "source": "人民日报",
+      "published": "2026-02-12",
+      "url": "https://www.peopleapp.com/column/30051422806-500007351626",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "随后在一位婺剧演员的指导下，机器人又展示了经典的耍枪动作，现场爆发出热烈的欢呼声。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能成健康管理好帮手",
+      "source": "人民日报",
+      "published": "2026-02-12",
+      "url": "https://www.peopleapp.com/column/30051422816-500007351636",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2025年8月，国务院印发《关于深入实施“人工智能+”行动的意见》，提出探索推广人人可享的高水平居民健康助手。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅印发《党委（党组）对下级党组织“一把手”开展监督谈话工作办法》",
+      "source": "中国政府网",
+      "published": "2026-02-12",
+      "url": "https://www.gov.cn/zhengce/202602/content_7057860.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《党委（党组）对下级党组织“一把手”开展监督谈话工作办法》全文如下。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "新年国务院首次专题学习，为什么聚焦人工智能",
+      "source": "第一财经",
+      "published": "2026-02-12",
+      "url": "https://www.yicai.com/news/103050411.html",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "产业经济",
+        "智能技术"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "会议强调中央企业要进一步发挥战略支撑和示范带动作用，切实当好智算基础设施的供给者、人工智能赋能千行百业的推动者、产业体系化布局的组织者。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

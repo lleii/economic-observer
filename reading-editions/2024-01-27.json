@@ -1,0 +1,38 @@
+{
+  "date": "2024-01-27",
+  "material": "2024-01-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院关于经营者集中申报标准的规定",
+      "source": "中国政府网",
+      "published": "2024-01-26",
+      "url": "https://www.gov.cn/zhengce/content/202401/content_6928387.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《国务院关于经营者集中申报标准的规定》已经2023年12月29日国务院第22次常务会议修订通过，现予公布，自公布之日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《甘肃省国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-01-26",
+      "url": "https://www.gov.cn/zhengce/content/202401/content_6928391.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "你们关于报请批准《甘肃省国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

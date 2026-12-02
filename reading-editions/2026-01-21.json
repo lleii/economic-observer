@@ -1,0 +1,36 @@
+{
+  "date": "2026-01-21",
+  "material": "2026-01-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "盾构掘进运维与风险防控智能体发布",
+      "source": "光明日报",
+      "published": "2026-01-20",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202601/20/content_4533.html",
+      "keywords": [
+        "人工智能",
+        "智能体"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这次发布的智能体，系统性打通了“性态感知—风险预警—智能决策”的完整链路，推动复杂地质条件下的隧道掘进实现从“经验驱动”到“数据驱动”的跨越。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "智能技术助推国产汽车工业“换道超车”",
+      "source": "人民日报",
+      "published": "2026-01-20",
+      "url": "https://www.peopleapp.com/column/30051254595-500007315215",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

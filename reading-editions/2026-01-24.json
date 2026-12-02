@@ -1,0 +1,34 @@
+{
+  "date": "2026-01-24",
+  "material": "2026-01-23",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "南水北调“天河”大模型正式发布",
+      "source": "人民日报",
+      "published": "2026-01-23",
+      "url": "https://www.peopleapp.com/column/30051281241-500007320762",
+      "keywords": [
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "《国家发展改革委企业技术中心认定管理办法》 2025年第39号令",
+      "source": "国家发展改革委",
+      "published": "2026-01-23",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202601/t20260123_1403413.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "date": "2024-11-30",
+  "material": "2024-11-29",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "百项创新成果亮相科技创新巾帼行动主题展",
+      "source": "光明日报",
+      "published": "2024-11-29",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-11/29/nw.D110000gmrb_20241129_3-08.htm",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本报北京11月28日电（记者王海磬） “巾帼科技创新未来——科技创新巾帼行动主题展”28日在中国妇女儿童博物馆开幕。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅国务院办公厅关于数字贸易改革创新发展的意见",
+      "source": "人民日报",
+      "published": "2024-11-29",
+      "url": "https://www.peopleapp.com/column/30047524385-500005958924",
+      "keywords": [
+        "数字经济",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "按照创新为要、安全为基，扩大开放、合作共赢，深化改革、系统治理，试点先行、重点突破的原则，促进数字贸易改革创新发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "南方电网互联网服务有限公司：激活数据要素潜能 赋能新质生产力发展 打造全链路数字化的能源产业互联网平台",
+      "source": "人民日报",
+      "published": "2024-11-29",
+      "url": "https://www.peopleapp.com/column/30047524415-500005958954",
+      "keywords": [
+        "数据要素",
+        "新质生产力",
+        "数字经济",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《秦皇岛市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-11-29",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6990102.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业集群"
+      ],
+      "takeaway": "你们关于报请批准《秦皇岛市国土空间总体规划(2021—2035年)》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《海口市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-11-29",
+      "url": "https://www.gov.cn/zhengce/content/202411/content_6990100.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们关于报请批准《海口市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

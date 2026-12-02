@@ -1,0 +1,70 @@
+{
+  "date": "2026-01-23",
+  "material": "2026-01-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "海南省脑空间信息学与脑机接口技术创新中心揭牌",
+      "source": "光明日报",
+      "published": "2026-01-22",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202601/22/content_4664.html",
+      "keywords": [
+        "企业创新",
+        "技术创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本报海口1月21日电（记者王晓樱 通讯员张阳） 20日，海南省脑空间信息学与脑机接口技术创新中心揭牌。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "手术机器人、远程手术等全国统一价格立项",
+      "source": "人民日报",
+      "published": "2026-01-22",
+      "url": "https://www.peopleapp.com/column/30051273088-500007318949",
+      "keywords": [
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "立项指南聚焦手术机器人在手术中的参与程度和促进精准手术的临床价值，分档次设立了导航、参与执行、精准执行等3个价格项目。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人形机器人何以“跑得快”（记者手记）",
+      "source": "人民日报",
+      "published": "2026-01-22",
+      "url": "https://www.peopleapp.com/column/30051273050-500007318911",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "产业经济",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2025年，工业和信息化部人形机器人与具身智能标准化技术委员会成立，70余家头部企业、科研院所携手构建标准体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能产业亮点纷呈（权威发布）",
+      "source": "人民日报",
+      "published": "2026-01-22",
+      "url": "https://www.peopleapp.com/column/30051273049-500007318910",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

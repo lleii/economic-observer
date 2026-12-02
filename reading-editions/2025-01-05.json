@@ -1,0 +1,38 @@
+{
+  "date": "2025-01-05",
+  "material": "2025-01-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "人形机器人知多少（趣科普）",
+      "source": "人民日报",
+      "published": "2025-01-04",
+      "url": "https://www.peopleapp.com/column/30047916193-500006031015",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "波士顿动力公司推出的人形机器人Atlas，头部设计为类似环形灯的圆形屏幕，增强功能性的同时提升人机互动的体验。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "数字人与机器人，更加“通情达理”（瞰前沿）",
+      "source": "人民日报",
+      "published": "2025-01-04",
+      "url": "https://www.peopleapp.com/column/30047916191-500006031013",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

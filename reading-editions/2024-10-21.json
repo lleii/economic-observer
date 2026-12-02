@@ -1,0 +1,24 @@
+{
+  "date": "2024-10-21",
+  "material": "2024-10-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于加快推动博士研究生教育高质量发展的意见》",
+      "source": "中国政府网",
+      "published": "2024-10-20",
+      "url": "https://www.gov.cn/zhengce/202410/content_6981723.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "takeaway": "《意见》指出，博士研究生教育是国民教育的最高层次，是国家创新体系的关键支撑。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

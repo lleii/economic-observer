@@ -1,0 +1,70 @@
+{
+  "date": "2026-03-23",
+  "material": "2026-03-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动绿色电力与算力协同布局（延伸阅读）",
+      "source": "人民日报",
+      "published": "2026-03-22",
+      "url": "https://www.peopleapp.com/column/30051692620-500007403772",
+      "keywords": [
+        "算力",
+        "新质生产力",
+        "数字经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "“十五五”规划纲要提出，“统筹布局、有序建设算力设施，推进算力资源规模化、集约化、绿色化、普惠化发展”“推动绿色电力与算力协同布局”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "算力供给如何更绿色（经济新方位）",
+      "source": "人民日报",
+      "published": "2026-03-22",
+      "url": "https://www.peopleapp.com/column/30051692619-500007403771",
+      "keywords": [
+        "算力",
+        "数字经济",
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "江苏科技创新和产业创新深度融合气象新（“十五五”开好局起好步）",
+      "source": "人民日报",
+      "published": "2026-03-22",
+      "url": "https://www.peopleapp.com/column/30051692612-500007403764",
+      "keywords": [
+        "企业创新",
+        "智能技术",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《国有企业领导人员廉洁从业规定》",
+      "source": "中国政府网",
+      "published": "2026-03-22",
+      "url": "https://www.gov.cn/zhengce/202603/content_7063468.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "（三）列入上级党组织管理或者由本企业党组织管理的其他高级管理人员。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

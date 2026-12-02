@@ -1,0 +1,37 @@
+{
+  "date": "2026-09-25",
+  "material": "2026-09-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "太空算力，“联”是关键",
+      "source": "光明日报",
+      "published": "2026-09-24",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202609/24/content_25920.html",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "异构卫星的接口标准、算力与存储分配、单星异常时任务迁移、模型版本管理与安全回滚等都需要长期验证。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中华人民共和国审计法实施条例",
+      "source": "中国政府网",
+      "published": "2026-09-24",
+      "url": "https://www.gov.cn/zhengce/content/202609/content_7081972.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《中华人民共和国审计法实施条例》已经2026年8月31日国务院第95次常务会议修订通过，现予公布，自2026年12月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

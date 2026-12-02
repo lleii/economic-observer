@@ -1,0 +1,37 @@
+{
+  "date": "2025-08-08",
+  "material": "2025-08-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "全国一体化算力网建设进入落地应用阶段",
+      "source": "人民日报",
+      "published": "2025-08-07",
+      "url": "https://www.peopleapp.com/column/30049901909-500006420673",
+      "keywords": [
+        "算力",
+        "数据要素",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "至此，全国一体化算力网9项技术文件已全部发布，全国一体化算力网标准体系建设基本完善。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《自然灾害调查评估暂行办法》的通知",
+      "source": "中国政府网",
+      "published": "2025-08-07",
+      "url": "https://www.gov.cn/zhengce/content/202508/content_7035567.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《自然灾害调查评估暂行办法》已经国务院同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "date": "2026-08-05",
+  "material": "2026-08-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】金融人工智能如何释放潜能又守住底线",
+      "source": "光明日报",
+      "published": "2026-08-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/04/content_21136.html",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "数据要素",
+        "数据治理"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "技术迭代与成本下降相互叠加，正在推动人工智能从外围辅助走向风险管理、投资研究、合规审查等关键环节。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "调用大模型 省钱又方便",
+      "source": "人民日报",
+      "published": "2026-08-04",
+      "url": "https://www.peopleapp.com/column/30052838414-500007632385",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

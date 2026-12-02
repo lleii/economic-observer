@@ -1,0 +1,73 @@
+{
+  "date": "2024-09-03",
+  "material": "2024-09-02",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推进人工智能治理法治化（有的放矢）",
+      "source": "人民日报",
+      "published": "2024-09-02",
+      "url": "https://www.peopleapp.com/column/30046457239-500005722914",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "新时代，以习近平同志为核心的党中央高度重视人工智能发展，积极推动互联网、大数据、人工智能和实体经济深度融合。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "航天领域公布12款“天”系列工业软件",
+      "source": "光明日报",
+      "published": "2024-09-02",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-09/02/nw.D110000gmrb_20240902_6-08.htm",
+      "keywords": [
+        "数字技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "进入数字化智能化时代，中国航天人与时俱进，把信息技术和原有的系统工程理念实践充分融合，在航天领域充分发挥工业软件的作用，在实际工作中促进了航天工业软件的发展。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "科技成果加快转化为现实生产力（科技视点·深化科技成果转化机制改革）",
+      "source": "人民日报",
+      "published": "2024-09-02",
+      "url": "https://www.peopleapp.com/column/30046457277-500005722952",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中核集团中国核动力研究设计院（以下简称“核动力院”）医用同位素成果转化又迈出了坚实一步。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于以高水平开放推动服务贸易高质量发展的意见",
+      "source": "中国政府网",
+      "published": "2024-09-02",
+      "url": "https://www.gov.cn/zhengce/content/202409/content_6971879.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "企业创新",
+        "产业经济",
+        "数字经济"
+      ],
+      "takeaway": "服务贸易是国际贸易的重要组成部分和国际经贸合作的重要领域，在构建新发展格局中具有重要作用。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

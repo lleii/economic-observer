@@ -1,0 +1,75 @@
+{
+  "date": "2025-05-27",
+  "material": "2025-05-26",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "用好金融“活水”，让科技创新枝繁叶茂（财经观·改革说）",
+      "source": "人民日报",
+      "published": "2025-05-26",
+      "url": "https://www.peopleapp.com/column/30049172696-500006280201",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "从国内外实践看，发展科技金融是促进科技创新与产业创新深度融合的必由之路，金融是支撑高水平科技自立自强的重要力量，不可或缺。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "2025全球智能机器人发展大会在广州举办",
+      "source": "人民日报",
+      "published": "2025-05-26",
+      "url": "https://www.peopleapp.com/column/30049172658-500006280163",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "与会人员还围绕“人工智能和机器人技术如何为有抱负的年轻职业人士提供帮助”“人类与智能机器互联的劳动力”及“成熟工人如何接应新兴技术”等热点主题展开了探讨。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "重要军工设施保护条例",
+      "source": "中国政府网",
+      "published": "2025-05-26",
+      "url": "https://www.gov.cn/zhengce/content/202505/content_7025325.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数据安全"
+      ],
+      "takeaway": "第四条 国务院国防科技工业主管部门对全国的重要军工设施保护实施监督管理，中央军事委员会装备发展部协同履行相关职责。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于完善中国特色现代企业制度的意见",
+      "source": "中国政府网",
+      "published": "2025-05-26",
+      "url": "https://www.gov.cn/zhengce/202505/content_7025307.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "企业创新",
+        "数据治理",
+        "产业经济"
+      ],
+      "takeaway": "为贯彻落实党中央关于完善中国特色现代企业制度的战略部署，经党中央、国务院同意，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

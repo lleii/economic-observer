@@ -1,0 +1,121 @@
+{
+  "date": "2024-03-14",
+  "material": "2024-03-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "发展新质生产力的核心要素（评论员观察）",
+      "source": "人民日报",
+      "published": "2024-03-13",
+      "url": "https://www.peopleapp.com/column/30043805406-500005210081",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "发展新质生产力，必须加强科技创新特别是原创性、颠覆性科技创新，加快实现高水平科技自立自强。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】积极探索把新质生产力理论融入高校思政课教学",
+      "source": "光明日报",
+      "published": "2024-03-13",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-03/13/nw.D110000gmrb_20240313_1-11.htm",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "供应链",
+        "数字经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "当前，党和国家围绕加快发展新质生产力所作的谋划部署，既是立足当下、破解经济社会发展难题的重要举措，也是着眼长远、为未来发展储备能量的关键布局。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "从创新链的好技术到产业链的新应用（科技自立自强）",
+      "source": "人民日报",
+      "published": "2024-03-13",
+      "url": "https://www.peopleapp.com/column/30043805442-500005210117",
+      "keywords": [
+        "供应链",
+        "企业创新",
+        "新质生产力",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "各地区各部门探索制度创新、院企合作、强化激励等方式，推动创新链与产业链深度融合，为加快推动高水平科技自立自强、发展新质生产力培育新动能。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】发展银发经济，数字技术大有可为",
+      "source": "光明日报",
+      "published": "2024-03-13",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-03/13/nw.D110000gmrb_20240313_3-11.htm",
+      "keywords": [
+        "数字技术",
+        "智能技术",
+        "数据要素",
+        "人工智能"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "新技术蓬勃发展和迭代演进是产业化的过程，伴随着数字技术日益成熟并应用，诸多新产品新产业蓬勃发展，类似智能可穿戴设备、服务机器人等产品的市场规模不断扩大。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "加强基础研究，培育新质生产力（科技自立自强）",
+      "source": "人民日报",
+      "published": "2024-03-12",
+      "url": "https://www.peopleapp.com/column/30043790431-500005206930",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "国务院关于印发《推动大规模设备更新和消费品以旧换新行动方案》的通知",
+      "source": "中国政府网",
+      "published": "2024-03-13",
+      "url": "https://www.gov.cn/zhengce/content/202403/content_6939232.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "数字化转型",
+        "数字经济",
+        "智能技术"
+      ],
+      "takeaway": "现将《推动大规模设备更新和消费品以旧换新行动方案》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中办印发关于做好国家勋章和国家荣誉称号提名评选工作的通知",
+      "source": "中国政府网",
+      "published": "2024-03-13",
+      "url": "https://www.gov.cn/zhengce/202403/content_6939228.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为中华人民共和国建设和发展作出杰出贡献的个人均可被提名，符合条件的已故人员可以追授。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

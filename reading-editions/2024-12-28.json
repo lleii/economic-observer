@@ -1,0 +1,24 @@
+{
+  "date": "2024-12-28",
+  "material": "2024-12-27",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院关于《西宁市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-12-27",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6994837.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "你们关于报请批准《西宁市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

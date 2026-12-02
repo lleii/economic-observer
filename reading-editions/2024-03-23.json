@@ -1,0 +1,52 @@
+{
+  "date": "2024-03-23",
+  "material": "2024-03-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "加快推进农业科技创新 大面积提高粮食单产",
+      "source": "人民日报",
+      "published": "2024-03-22",
+      "url": "https://www.peopleapp.com/column/30044005287-500005237911",
+      "keywords": [
+        "企业创新",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "要发挥新型举国体制优势，打造农业科技创新平台和战略科技力量，强化创新协同和资源开放共享，聚力打好关键核心技术攻坚战，加快实现高水平农业科技自立自强。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于设立中蒙二连浩特—扎门乌德经济合作区的批复",
+      "source": "中国政府网",
+      "published": "2024-03-22",
+      "url": "https://www.gov.cn/zhengce/content/202403/content_6940964.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们《关于设立中蒙二连浩特—扎门乌德经济合作区的请示》（商资发〔2024〕23号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "黄益平：以高水平对外开放推动新质生产力发展",
+      "source": "北大国发院",
+      "published": "2024-03-22",
+      "url": "https://nsd.pku.edu.cn/sylm/gd/535010.htm",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 2,
+      "takeaway": "发展新质生产力就是要提高总要素生产力，背后的关键是创新，包括科技创新、经济创新、企业创新、行业创新、业务模式创新等各个层面的创新。",
+      "verification": "已核对出版方原网页的正文与发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "date": "2024-12-13",
+  "material": "2024-12-12",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "从新质生产力看高质量发展",
+      "source": "人民日报",
+      "published": "2024-12-12",
+      "url": "https://www.peopleapp.com/column/30047670310-500005986781",
+      "keywords": [
+        "新质生产力",
+        "供应链",
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2023年7月以来，习近平总书记创造性提出新质生产力概念，发表一系列重要论述，作出发展新质生产力的重大部署，引领和推动高质量发展取得新进展新成效。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国网北京电力 奋力推动首都电力科技创新跨越式发展",
+      "source": "人民日报",
+      "published": "2024-12-12",
+      "url": "https://www.peopleapp.com/column/30047670394-500005986865",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于《合肥市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-12-12",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6992163.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《合肥市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《福州市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-12-12",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6992161.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "takeaway": "你们关于报请批准《福州市国土空间总体规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

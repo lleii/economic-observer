@@ -1,0 +1,37 @@
+{
+  "date": "2024-06-12",
+  "material": "2024-06-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "复旦将实现人工智能大课全覆盖",
+      "source": "光明日报",
+      "published": "2024-06-11",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-06/11/nw.D110000gmrb_20240611_2-08.htm",
+      "keywords": [
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "从今年秋季学期开始，复旦大学将推出至少100门AI（人工智能）领域课程，加快科学智能创新生态构建，打开AI+融合创新人才培养新局面。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国建设银行 提升科技金融服务质效 助力发展新质生产力",
+      "source": "人民日报",
+      "published": "2024-06-11",
+      "url": "https://www.peopleapp.com/column/30045277831-500005479763",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

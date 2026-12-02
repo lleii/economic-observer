@@ -1,0 +1,21 @@
+{
+  "date": "2024-09-29",
+  "material": "2024-09-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央 国务院关于表彰全国民族团结进步模范集体和模范个人的决定",
+      "source": "中国政府网",
+      "published": "2024-09-28",
+      "url": "https://www.gov.cn/zhengce/202409/content_6977070.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "各族人民积极投身全面建设社会主义现代化国家的伟大实践，涌现出一大批坚持以铸牢中华民族共同体意识为主线，为我国民族团结进步事业作出突出贡献的模范集体和模范个人。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

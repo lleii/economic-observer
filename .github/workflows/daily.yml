@@ -16,9 +16,12 @@ on:
       - 'editions/**'
       - 'reading-editions/**'
       - 'brief-preview/reading-template.html'
+      - 'brief-preview/govcn-policy-catalog.html'
       - 'site-archive/**'
       - 'brief-preview/build.py'
       - 'brief-preview/theme.css'
+      - 'data/govcn-policy-index.json'
+      - 'data/miit-policy-additions.json'
       - '.github/workflows/daily.yml'
 
 permissions: {}
@@ -48,6 +51,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/candidates.json data/candidate_run.json
+          if [ -f data/govcn-policy-index.json ]; then git add data/govcn-policy-index.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update economic observatory candidates"
             git pull --rebase

@@ -1,0 +1,83 @@
+{
+  "date": "2026-09-29",
+  "material": "2026-09-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "创新链对接产业链",
+      "source": "人民日报",
+      "published": "2026-09-28",
+      "url": "https://www.peopleapp.com/column/30053237647-500007718773",
+      "keywords": [
+        "供应链",
+        "企业创新",
+        "产业经济",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在安徽，现代金融的功能定位不是简单的资金供给，而是嵌入产业链运转的金融基础设施。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】公共数据要从“跑起来”到“用得好”",
+      "source": "光明日报",
+      "published": "2026-09-28",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202609/28/content_26049.html",
+      "keywords": [
+        "数据要素",
+        "数据治理"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "2024年国家出台《关于加快公共数据资源开发利用的意见》，旨在加快公共数据资源开发利用，充分释放公共数据要素潜能，推动高质量发展。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以数智化开拓无限可能（评论员观察）",
+      "source": "人民日报",
+      "published": "2026-09-28",
+      "url": "https://www.peopleapp.com/column/30053237608-500007718734",
+      "keywords": [
+        "数字化转型",
+        "数字技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "比如，有的企业把数智化简单理解为上系统、上设备，重建设轻运营；有的企业盲目赶风口、追热点，脱离业务实际；有的企业谋求一步到位，反而超出承受能力、加重经营负担。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以精准治理激发人工智能创新活力（财经茶座）",
+      "source": "人民日报",
+      "published": "2026-09-28",
+      "url": "https://www.peopleapp.com/column/30053237656-500007718782",
+      "keywords": [
+        "人工智能",
+        "数字经济",
+        "人工智能治理",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "《水电站大坝运行安全监督管理规定》 2026第47号令",
+      "source": "国家发展改革委",
+      "published": "2026-09-28",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202609/t20260928_1407859.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    }
+  ]
+}

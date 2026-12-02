@@ -1,0 +1,99 @@
+{
+  "date": "2026-08-21",
+  "material": "2026-08-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "为携手构建公正合理的全球人工智能治理体系贡献中国方案（人民要论）",
+      "source": "人民日报",
+      "published": "2026-08-20",
+      "url": "https://www.peopleapp.com/column/30052968996-500007658666",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "准确把握全球人工智能发展的时代方位，正视风险与挑战，深化协作与共治，才能切实推动人工智能朝着向上向善、造福人类的方向发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "北京自研大模型网络安全能力升级",
+      "source": "光明日报",
+      "published": "2026-08-20",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/20/content_22825.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "网络安全被视为代码能力的“高阶考场”，要求大模型不仅要读懂代码，还要从海量系统中还原逻辑、定位漏洞、判断影响并协助推动修复。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以丰富国际公共产品供给引领人工智能全球治理（人民要论）",
+      "source": "人民日报",
+      "published": "2026-08-20",
+      "url": "https://www.peopleapp.com/column/30052968995-500007658665",
+      "keywords": [
+        "人工智能",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "要高度重视人工智能引发的各类内生和衍生风险，推动构建法律法规、技术监测、风险预警、应急响应体系，筑牢安全底线，防范滥用恶用，确保人工智能始终处于人类控制之下。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "百日千万招聘专项行动推出人工智能等线上招聘专场",
+      "source": "人民日报",
+      "published": "2026-08-20",
+      "url": "https://www.peopleapp.com/column/30052968949-500007658619",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "大豆垂直大模型“丰菽”2.0正式发布",
+      "source": "人民日报",
+      "published": "2026-08-19",
+      "url": "https://www.peopleapp.com/column/30052961390-500007656352",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "中共中央 国务院 中央军委关于给张陆颁发“二级航天功勋奖章” 授予武飞、张洪章“英雄航天员”荣誉称号并颁发“三级航天功勋奖章”的决定",
+      "source": "中国政府网",
+      "published": "2026-08-20",
+      "url": "https://www.gov.cn/zhengce/202608/content_7078711.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "神舟二十一号载人飞行任务的圆满成功，凝聚着广大科技工作者、航天员、干部职工、解放军指战员的智慧和心血。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

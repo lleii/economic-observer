@@ -1,0 +1,99 @@
+{
+  "date": "2025-03-25",
+  "material": "2025-03-24",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "广西科技创新七大行动支撑人工智能发展",
+      "source": "人民日报",
+      "published": "2025-03-24",
+      "url": "https://www.peopleapp.com/column/30048593598-500006161838",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "《方案》旨在充分发挥科技创新对人工智能发展的支撑作用，推动“人工智能+”赋能千行百业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "一条产业链看金融赋能科技创新（财经眼·政策更给力，经济有活力）",
+      "source": "人民日报",
+      "published": "2025-03-24",
+      "url": "https://www.peopleapp.com/column/30048593653-500006161893",
+      "keywords": [
+        "企业创新",
+        "供应链",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "记者选取了电子信息产业链上的3家企业，看科技金融如何推动科技创新和产业创新融合发展，让更多科技成果加速从实验室走向生产线。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "三问具身智能（新知）",
+      "source": "人民日报",
+      "published": "2025-03-24",
+      "url": "https://www.peopleapp.com/column/30048593658-500006161898",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年的《政府工作报告》提出，建立未来产业投入增长机制，培育生物制造、量子科技、具身智能、6G等未来产业。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "AI相助，政务服务跑出“智能加速度”（深阅读·关注人工智能+）",
+      "source": "人民日报",
+      "published": "2025-03-24",
+      "url": "https://www.peopleapp.com/column/30048593582-500006161822",
+      "keywords": [
+        "人工智能",
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "多地开始探索使用人工智能大模型等技术升级政务服务系统，近日，记者进行了采访，看看AI相助能给政务服务带来哪些新变化。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "实施《中华人民共和国反外国制裁法》的规定",
+      "source": "中国政府网",
+      "published": "2025-03-24",
+      "url": "https://www.gov.cn/zhengce/content/202503/content_7015400.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《实施〈中华人民共和国反外国制裁法〉的规定》已经2025年3月21日国务院第55次常务会议通过，现予公布，自公布之日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "保障中小企业款项支付条例",
+      "source": "中国政府网",
+      "published": "2025-03-24",
+      "url": "https://www.gov.cn/zhengce/content/202503/content_7015401.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《 保障 中小企业款项支付条例》已 经 20 24年10月 1 8 日 国 务院第43次常务会议修订通过，现予公布，自2025年 6月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

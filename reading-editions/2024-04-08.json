@@ -1,0 +1,38 @@
+{
+  "date": "2024-04-08",
+  "material": "2024-04-07",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推进城市全域数字化转型",
+      "source": "人民日报",
+      "published": "2024-04-07",
+      "url": "https://www.peopleapp.com/column/30044251189-500005286913",
+      "keywords": [
+        "数字化转型",
+        "算力",
+        "数据要素",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "推进城市全域数字化转型的指导意见》（以下简称“指导意见”），向社会公开征求意见。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅印发《通知》 在全党开展党纪学习教育",
+      "source": "中国政府网",
+      "published": "2024-04-07",
+      "url": "https://www.gov.cn/zhengce/202404/content_6943824.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《通知》指出，为深入学习贯彻修订后的《中国共产党纪律处分条例》（以下简称《条例》），经党中央同意，自2024年4月至7月，在全党开展党纪学习教育。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

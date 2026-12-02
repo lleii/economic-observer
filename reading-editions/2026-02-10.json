@@ -1,0 +1,38 @@
+{
+  "date": "2026-02-10",
+  "material": "2026-02-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以新质生产力为高质量发展注入澎湃动力",
+      "source": "人民日报",
+      "published": "2026-02-09",
+      "url": "https://www.peopleapp.com/column/30051398348-500007346785",
+      "keywords": [
+        "新质生产力",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中华人民共和国自然保护区条例",
+      "source": "中国政府网",
+      "published": "2026-02-09",
+      "url": "https://www.gov.cn/zhengce/content/202602/content_7057532.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "企业创新"
+      ],
+      "takeaway": "《中华人民共和国自然保护区条例》已经2026年1月9日国务院第77次常务会议修订通过，现予公布，自2026年3月15日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

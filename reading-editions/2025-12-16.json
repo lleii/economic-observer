@@ -1,0 +1,82 @@
+{
+  "date": "2025-12-16",
+  "material": "2025-12-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "今年人工智能核心产业规模有望超万亿元",
+      "source": "人民日报",
+      "published": "2025-12-15",
+      "url": "https://www.peopleapp.com/column/30050981401-500007256390",
+      "keywords": [
+        "人工智能",
+        "智能经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "数据显示，今年以来生产制造环节的大模型应用增长显著，应用案例占比由去年的19.9%增长至25.9%，带动人工智能产业规模快速增长。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】加快构建绿色技术创新体系",
+      "source": "光明日报",
+      "published": "2025-12-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-12/15/nw.D110000gmrb_20251215_3-03.htm",
+      "keywords": [
+        "企业创新",
+        "产业经济",
+        "人工智能",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "“中国科技创新成果惠及非洲国家”",
+      "source": "人民日报",
+      "published": "2025-12-15",
+      "url": "https://www.peopleapp.com/column/30050981414-500007256403",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "专家解读 | 健全数据要素学科专业建设 加快推进数字人才队伍建设",
+      "source": "国家数据局",
+      "published": "2025-12-15",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/1215/20251215225207485764363_pc.html",
+      "keywords": [
+        "数据要素",
+        "数字经济",
+        "数字技术"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "西安交通大学管理学院迅速响应，积极组织学习研讨，系统梳理了学院在数据科学、数字经济等与数据要素密切相关领域的长期积累与创新实践。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅 中央军委办公厅关于印发《兵役登记工作规定》的通知",
+      "source": "中国政府网",
+      "published": "2025-12-15",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7051362.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《兵役登记工作规定》已经国务院、中央军委同意，现印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

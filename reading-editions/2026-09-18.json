@@ -1,0 +1,109 @@
+{
+  "date": "2026-09-18",
+  "material": "2026-09-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "善用人工智能技术促进文明交流互鉴（专题深思）",
+      "source": "人民日报",
+      "published": "2026-09-17",
+      "url": "https://www.peopleapp.com/column/30053159428-500007702502",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "善用人工智能技术，有利于扩大文明交流的参与主体，丰富文明互鉴的内容形态，提升数字人文交流的覆盖面和可及性。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明时评】用司法为人工智能系牢“安全带”",
+      "source": "光明日报",
+      "published": "2026-09-17",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202609/17/content_25367.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "人工智能治理",
+        "智能经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "我国对人工智能治理的探索由来已久，早在2017年，国务院就印发了《新一代人工智能发展规划》，从国家战略层面提出要建立人工智能法律法规、伦理规范和政策体系。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "依法规制，促进人工智能向上向善（金台锐评）",
+      "source": "人民日报",
+      "published": "2026-09-17",
+      "url": "https://www.peopleapp.com/column/30053159480-500007702552",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "此次由最高人民法院出台涉人工智能裁判规则文件，向利用AI侵权乱象“亮剑”，进一步织密民生权益保障网，彰显了司法及时出手、回应群众关切的鲜明态度。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中文互联网基础语料4.0等三类高质量数据集正式发布",
+      "source": "人民日报",
+      "published": "2026-09-17",
+      "url": "https://www.peopleapp.com/column/30053159421-500007702495",
+      "keywords": [
+        "数据要素",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "人工智能等招聘专场提供17.8万人次招聘需求",
+      "source": "人民日报",
+      "published": "2026-09-17",
+      "url": "https://www.peopleapp.com/column/30053159398-500007702472",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "《人民防空工程开发利用和维护管理办法》 2026年第48号令",
+      "source": "国家发展改革委",
+      "published": "2026-09-17",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202609/t20260917_1407686.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    },
+    {
+      "title": "国务院办公厅关于进一步加强烟花爆竹全链条安全监管的意见",
+      "source": "中国政府网",
+      "published": "2026-09-17",
+      "url": "https://www.gov.cn/zhengce/content/202609/content_7081356.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为进一步加强烟花爆竹全链条安全监管，防范化解重大安全风险，有效遏制事故发生，切实维护人民群众生命财产安全和社会稳定，经国务院同意，现提出以下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

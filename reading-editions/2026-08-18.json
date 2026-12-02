@@ -1,0 +1,68 @@
+{
+  "date": "2026-08-18",
+  "material": "2026-08-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "广西人工智能学院：以“破局者”姿态拥抱智能时代",
+      "source": "光明日报",
+      "published": "2026-08-17",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202608/17/content_22342.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "广西明确了人工智能“北上广研发+广西集成+东盟应用”的发展路径，已与8个东盟国家签署了人工智能相关合作协议。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "向上向善 推动人工智能健康有序发展（总书记的关切·落地的回响）",
+      "source": "人民日报",
+      "published": "2026-08-17",
+      "url": "https://www.peopleapp.com/column/30052945899-500007653356",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "人形机器人融合人工智能的感知、认知、决策等能力，是人工智能进入物理世界的重要载体。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“改善专项”助力农业科技创新（深度观察）",
+      "source": "人民日报",
+      "published": "2026-08-17",
+      "url": "https://www.peopleapp.com/column/30052945985-500007653442",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "其中，2021年实施的中央级科学事业单位改善科研条件专项（以下简称“改善专项”）在推进农业科技创新能力建设上发挥了重要作用。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《特殊教育发展提升“十五五”行动计划》的批复",
+      "source": "中国政府网",
+      "published": "2026-08-17",
+      "url": "https://www.gov.cn/zhengce/content/202608/content_7078320.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《教育部关于报送〈特殊教育发展提升“十五五”行动计划（送审稿）〉的请示》（教基〔2026〕7号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

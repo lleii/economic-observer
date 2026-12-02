@@ -1,0 +1,54 @@
+{
+  "date": "2025-05-29",
+  "material": "2025-05-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动人工智能健康有序发展",
+      "source": "人民日报",
+      "published": "2025-05-28",
+      "url": "https://www.peopleapp.com/column/30049193306-500006283961",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "加强社会信用体系建设，有利于为人工智能发展营造稳定、公平、可信的环境，推动人工智能技术安全、可靠、可持续发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能人才需求大（新视点）",
+      "source": "人民日报",
+      "published": "2025-05-28",
+      "url": "https://www.peopleapp.com/column/30049193352-500006284007",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "智能经济",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "”腾讯集团招聘负责人罗海波说，“我们希望打造‘离产业最近的AI’，随着金融、医疗等行业大模型落地，需要更多既精通人工智能技术又了解具体行业的复合型人才。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "三部门关于印发《电子信息制造业数字化转型实施方案》的通知",
+      "source": "工业和信息化部",
+      "published": "2025-05-28",
+      "url": "https://www.miit.gov.cn/zwgk/zcwj/wjfb/tz/art/2025/art_c7ca028cf702451e9c4e67aabd05fa74.html",
+      "keywords": [
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "已核对工信部官网发布页标题、正文和发布日期。"
+    }
+  ]
+}

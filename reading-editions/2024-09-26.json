@@ -1,0 +1,41 @@
+{
+  "date": "2024-09-26",
+  "material": "2024-09-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "大企业研发投入持续增长（新视点）",
+      "source": "人民日报",
+      "published": "2024-09-25",
+      "url": "https://www.peopleapp.com/column/30046720376-500005785788",
+      "keywords": [
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "从榜单来看，当前我国大企业在创新方面呈现出研发投入快速增长、专利质量继续提升、产业结构持续优化等特点。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央 国务院关于实施就业优先战略促进高质量充分就业的意见",
+      "source": "中国政府网",
+      "published": "2024-09-25",
+      "url": "https://www.gov.cn/zhengce/202409/content_6976470.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数字经济",
+        "产业经济",
+        "人工智能",
+        "新质生产力"
+      ],
+      "takeaway": "就业是最基本的民生，事关人民群众切身利益，事关经济社会健康发展，事关国家长治久安。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

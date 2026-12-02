@@ -1,0 +1,24 @@
+{
+  "date": "2026-05-21",
+  "material": "2026-05-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中华人民共和国矿产资源法实施条例",
+      "source": "中国政府网",
+      "published": "2026-05-20",
+      "url": "https://www.gov.cn/zhengce/content/202605/content_7069679.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "takeaway": "《中华人民共和国矿产资源法实施条例》已经2026年5月9日国务院第85次常务会议通过，现予公布，自2026年6月15日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

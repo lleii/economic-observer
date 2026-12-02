@@ -1,0 +1,24 @@
+{
+  "date": "2026-11-02",
+  "material": "2026-11-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央关于持之以恒推进全面从严治党若干重大问题的决定",
+      "source": "中国政府网",
+      "published": "2026-11-01",
+      "url": "https://www.gov.cn/zhengce/202611/content_7084690.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "takeaway": "新时代全面从严治党开辟了百年大党自我革命新境界，推动党和国家事业取得历史性成就、发生历史性变革，党和人民赢得强党强国的历史主动。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

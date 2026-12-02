@@ -1,0 +1,55 @@
+{
+  "date": "2025-08-01",
+  "material": "2025-07-31",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【新闻随笔】具身智能，未来值得期待",
+      "source": "光明日报",
+      "published": "2025-07-31",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-07/31/nw.D110000gmrb_20250731_4-02.htm",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "具身智能备受关注,是因为如今很多人都已经习惯使用各种各样的人工智能大模型来辅助完成工作，并从中获得极大便利。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国产AI视频大模型赋能产业发展",
+      "source": "人民日报",
+      "published": "2025-07-31",
+      "url": "https://www.peopleapp.com/column/30049830380-500006407391",
+      "keywords": [
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅关于加强重度残疾人托养照护服务的意见",
+      "source": "中国政府网",
+      "published": "2025-07-31",
+      "url": "https://www.gov.cn/zhengce/content/202507/content_7034631.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新"
+      ],
+      "takeaway": "重度残疾人是需要格外关心、格外关注的特殊困难群体，托养照护是重度残疾人及其家庭的急难愁盼问题。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

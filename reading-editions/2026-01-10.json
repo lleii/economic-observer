@@ -1,0 +1,85 @@
+{
+  "date": "2026-01-10",
+  "material": "2026-01-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "“人工智能+制造”怎么干（政策解读）",
+      "source": "人民日报",
+      "published": "2026-01-09",
+      "url": "https://www.peopleapp.com/column/30051172632-500007298285",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "数据要素",
+        "智能技术"
+      ],
+      "type": "政策解读",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "重庆人工智能湾区：数智赋能筑高地 创新驱动启新程",
+      "source": "人民日报",
+      "published": "2026-01-09",
+      "url": "https://www.peopleapp.com/column/30051172693-500007298344",
+      "keywords": [
+        "人工智能",
+        "智能经济",
+        "产业经济",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2025年8月，国务院印发《关于深入实施“人工智能+”行动的意见》，明确提出“推动人工智能与经济社会各行业各领域广泛深度融合”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "把数据资源用好护好（编辑手记）",
+      "source": "人民日报",
+      "published": "2026-01-09",
+      "url": "https://www.peopleapp.com/column/30051172634-500007298287",
+      "keywords": [
+        "数据要素",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，数据资源的价值正越来越多进入人们的视野，以深化数据资源开发利用凝聚起各方共识，把数据资源真正用好、护好，数据带来的巨大经济效益和社会效益值得期待。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "工业和信息化部等八部门关于印发《“人工智能+制造”专项行动实施意见》的通知",
+      "source": "国家数据局",
+      "published": "2026-01-09",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcfb/0112/20260107214358696030895_pc.html",
+      "keywords": [
+        "人工智能",
+        "数字化转型",
+        "数据要素",
+        "智能技术"
+      ],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "构建行业高质量数据集、数据资源节点等数据基础设施，支撑行业大模型、智能体训练与开发，提升复杂场景人工智能应用水平。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《中央预算内投资补助和贴息项目管理办法》 2025年第38号令",
+      "source": "国家发展改革委",
+      "published": "2026-01-09",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202601/t20260109_1403140.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "date": "2026-10-16",
+  "material": "2026-10-15",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明论坛】推动全球人工智能治理制度构建",
+      "source": "光明日报",
+      "published": "2026-10-15",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202610/15/content_27325.html",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "智能技术",
+        "算力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "这表明，全球人工智能治理的政策之窗已经打开，为全球人工智能治理制度建构提供了空前的机遇。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能如何赋能基础研究（议政·委员说AI②）",
+      "source": "人民日报",
+      "published": "2026-10-15",
+      "url": "https://www.peopleapp.com/column/30053343390-500007740866",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

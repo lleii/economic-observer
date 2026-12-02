@@ -1,0 +1,25 @@
+{
+  "date": "2025-08-26",
+  "material": "2025-08-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中共中央办公厅 国务院办公厅关于推进绿色低碳转型加强全国碳市场建设的意见",
+      "source": "中国政府网",
+      "published": "2025-08-25",
+      "url": "https://www.gov.cn/zhengce/202508/content_7037718.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "供应链",
+        "数据治理",
+        "新质生产力"
+      ],
+      "takeaway": "碳市场是利用市场机制积极应对气候变化、加快经济社会发展全面绿色转型的重要政策工具。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "date": "2025-05-02",
+  "material": "2025-05-01",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以科技创新赢得未来发展新优势",
+      "source": "光明日报",
+      "published": "2025-05-01",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-05/01/nw.D110000gmrb_20250501_4-01.htm",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "江苏泰州：对接创新链和产业链 为高质量发展添动能",
+      "source": "人民日报",
+      "published": "2025-04-30",
+      "url": "https://www.peopleapp.com/column/30048938358-500006233188",
+      "keywords": [
+        "供应链",
+        "企业创新",
+        "新质生产力",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "recent_supplement": true
+    },
+    {
+      "title": "中华人民共和国植物新品种保护条例",
+      "source": "中国政府网",
+      "published": "2025-05-01",
+      "url": "https://www.gov.cn/zhengce/content/202505/content_7022127.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《中华人民共和国植物新品种保护条例》已经2025年4月18日国务院第57次常务会议修订通过，现予公布，自2025年6月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

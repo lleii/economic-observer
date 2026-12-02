@@ -1,0 +1,117 @@
+{
+  "date": "2025-06-06",
+  "material": "2025-06-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "智能经济加速发展",
+      "source": "人民日报",
+      "published": "2025-06-05",
+      "url": "https://www.peopleapp.com/column/30049262388-500006298888",
+      "keywords": [
+        "数字经济",
+        "智能经济",
+        "人工智能",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，人工智能与医疗、交通、科研等领域加快融合，智能经济加速发展，数字中国建设迈出新步伐。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "让算力像水、电一样便捷使用",
+      "source": "人民日报",
+      "published": "2025-06-05",
+      "url": "https://www.peopleapp.com/column/30049262396-500006298896",
+      "keywords": [
+        "算力",
+        "人工智能",
+        "数字化转型",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "根据行动计划，到2026年，我国将建立较为完备的算力互联互通标准、标识和规则体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "深化计量与数字技术融合对接",
+      "source": "人民日报",
+      "published": "2025-06-05",
+      "url": "https://www.peopleapp.com/column/30049262365-500006298865",
+      "keywords": [
+        "数字技术",
+        "数字化转型",
+        "数字经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "《政务数据共享条例》解读 | 国家数据局张望：抓好《政务数据共享条例》落实 提高公共数据资源开发利用水平",
+      "source": "国家数据局",
+      "published": "2025-06-05",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zcjd/0605/20250605212556956136805_pc.html",
+      "keywords": [
+        "数据要素",
+        "公共数据"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "国家数据局数据资源司司长张望在接受专访时表示，政务数据是国家重要的基础性战略资源，是公共数据资源开发利用的重要领域。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于开展第四次全国农业普查的通知",
+      "source": "中国政府网",
+      "published": "2025-06-05",
+      "url": "https://www.gov.cn/zhengce/content/202506/content_7026597.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "数据治理",
+        "新质生产力"
+      ],
+      "takeaway": "根据《中华人民共和国统计法》和《全国农业普查条例》规定，国务院决定于2026年开展第四次全国农业普查。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意授权海南省人民政府审批有关用地事项的批复",
+      "source": "中国政府网",
+      "published": "2025-06-05",
+      "url": "https://www.gov.cn/zhengce/content/202506/content_7026581.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《海南省人民政府关于继续授权审批土地征收和授权审批农用地转为建设用地事项的请示》（琼府〔2024〕33号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅印发《党组讨论和决定党员处分事项工作程序规定》",
+      "source": "中国政府网",
+      "published": "2025-06-05",
+      "url": "https://www.gov.cn/zhengce/202506/content_7026579.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "第一条 为了规范党组讨论和决定党员处分事项，根据《中国共产党党组工作条例》、《中国共产党处分违纪党员批准权限和程序规定》，制定本规定。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

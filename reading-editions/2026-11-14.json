@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-14",
+  "material": "2026-11-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "百度世界2026 聚焦人工智能 驱动组织进化",
+      "source": "人民日报",
+      "published": "2026-11-13",
+      "url": "https://www.peopleapp.com/column/30053550239-500007783902",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "大会上，百度提出“人工智能的下一幕是智能组织”的判断，并首次提出“组织进化三原则”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“中训边推”把大模型装进小车间",
+      "source": "光明日报",
+      "published": "2026-11-13",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202611/13/content_30158.html",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "数字化转型",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "以科技创新筑牢“大国棉仓”（“咖”说科技）",
+      "source": "人民日报",
+      "published": "2026-11-13",
+      "url": "https://www.peopleapp.com/column/30053550242-500007783905",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "人工智能时代，技能人才何为（连线评论员）",
+      "source": "人民日报",
+      "published": "2026-11-13",
+      "url": "https://www.peopleapp.com/column/30053550194-500007783857",
+      "keywords": [
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

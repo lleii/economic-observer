@@ -1,0 +1,132 @@
+{
+  "date": "2026-04-10",
+  "material": "2026-04-09",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "机器人进课堂",
+      "source": "人民日报",
+      "published": "2026-04-09",
+      "url": "https://www.peopleapp.com/column/30051845983-500007433332",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，四川大学锦江学院持续深化与优质企业合作，将越来越多的机器人应用场景搬进课堂，培养更多懂智能、懂数据、懂算法的高素质应用型人才。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "全球首个全景式碳核算大模型发布",
+      "source": "光明日报",
+      "published": "2026-04-09",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/09/content_10644.html",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "该模型以中国科学院上海高等研究院牵头打造的“磐石科学基础大模型”为基座，构建数据、算法、算力三层支撑体系。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以有效治理保障人工智能健康有序发展（人民要论）",
+      "source": "人民日报",
+      "published": "2026-04-09",
+      "url": "https://www.peopleapp.com/column/30051846000-500007433349",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "面对人工智能技术加速迭代、应用深度渗透、风险复杂交织的新形势，准确把握人工智能发展趋势和规律，加强人工智能治理，才能切实推动我国人工智能健康有序发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "广西推出人工智能跨境科技合作新模式",
+      "source": "人民日报",
+      "published": "2026-04-09",
+      "url": "https://www.peopleapp.com/column/30051845982-500007433331",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "专家解读 | 以数据产权登记深化数据要素市场化配置改革",
+      "source": "国家数据局",
+      "published": "2026-04-09",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/0409/20260409182442191030403_pc.html",
+      "keywords": [
+        "数据要素",
+        "数据治理",
+        "数字经济"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "树立典型应用场景，强化权属证明效力 《指引》明确了数据产权登记凭证的证明效力，并提出了鼓励凭证使用的部分场景，为后续的数据流通交易、数据资产化应用等奠定基础。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "《电力重大事故隐患判定标准及治理监督管理规定》 2026年第41号令",
+      "source": "国家发展改革委",
+      "published": "2026-04-09",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202604/t20260409_1404577.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    },
+    {
+      "title": "国务院办公厅印发《关于加快建设分级诊疗体系的若干措施》的通知",
+      "source": "中国政府网",
+      "published": "2026-04-09",
+      "url": "https://www.gov.cn/zhengce/content/202604/content_7065030.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《关于加快建设分级诊疗体系的若干措施》已经国务院同意，现印发给你们，请结合实际认真组织实施。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于印发《中国（内蒙古）自由贸易试验区总体方案》的通知",
+      "source": "中国政府网",
+      "published": "2026-04-09",
+      "url": "https://www.gov.cn/zhengce/content/202604/content_7065009.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "数据要素",
+        "算力",
+        "人工智能"
+      ],
+      "takeaway": "现将《中国（内蒙古）自由贸易试验区总体方案》印发给你们，请认真贯彻执行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

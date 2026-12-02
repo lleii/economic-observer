@@ -1,0 +1,68 @@
+{
+  "date": "2025-12-05",
+  "material": "2025-12-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "多措并举提升产业链供应链韧性和安全水平",
+      "source": "人民日报",
+      "published": "2025-12-04",
+      "url": "https://www.peopleapp.com/column/30050901956-500007238292",
+      "keywords": [
+        "供应链",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "党的二十届四中全会《建议》提出：“夯实国家安全基础保障，确保粮食、能源资源、重要产业链供应链、重大基础设施安全”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "发展人工智能，要有长期主义精神（与企业家谈“新”）",
+      "source": "人民日报",
+      "published": "2025-12-04",
+      "url": "https://www.peopleapp.com/column/30050901949-500007238285",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，人工智能技术加速迭代演进，正在深刻改变人类生产生活方式、重塑全球产业格局。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 以数据要素驱动超大城市治理数智化转型",
+      "source": "国家数据局",
+      "published": "2025-12-04",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/1204/20251204165402750157749_pc.html",
+      "keywords": [
+        "数据要素",
+        "数字化转型"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "2025年“数据要素×”大赛全国总决赛近日落下帷幕，住建行业的11支数智住建项目代表队在城市治理赛道进入决赛并获奖，展示了数智住建工作的阶段性成效。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意萧山临江高新技术产业开发区更名为杭州钱塘高新技术产业开发区的批复",
+      "source": "中国政府网",
+      "published": "2025-12-04",
+      "url": "https://www.gov.cn/zhengce/content/202512/content_7050299.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你省《关于萧山临江高新技术产业开发区更名为杭州钱塘高新技术产业开发区的请示》（浙政〔2024〕37号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

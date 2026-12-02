@@ -1,0 +1,142 @@
+{
+  "date": "2024-12-06",
+  "material": "2024-12-05",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "让世界共享人工智能发展红利（和音）",
+      "source": "人民日报",
+      "published": "2024-12-05",
+      "url": "https://www.peopleapp.com/column/30047591834-500005973181",
+      "keywords": [
+        "人工智能",
+        "人工智能治理",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "这是中国推动人工智能包容普惠发展的又一重要举措，充分彰显中国作为人工智能大国的胸怀与担当。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "哈尔滨商业大学数字经济学科：深化产教融合 助力打造龙江数字经济新引擎",
+      "source": "光明日报",
+      "published": "2024-12-05",
+      "url": "https://epaper.gmw.cn/gmrb/html/2024-12/05/nw.D110000gmrb_20241205_5-07.htm",
+      "keywords": [
+        "数字经济",
+        "数字化转型",
+        "产业经济",
+        "数据要素"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "学校数字经济学科带头人、骨干教师聚焦数字经济“一号工程”建设现实需求，立足场景应用技术特征，开展关键技术攻坚行动。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能能力建设国际合作之友小组在联合国成立",
+      "source": "人民日报",
+      "published": "2024-12-05",
+      "url": "https://www.peopleapp.com/column/30047591907-500005973254",
+      "keywords": [
+        "人工智能",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "傅聪表示，中国提出《全球人工智能治理倡议》，围绕人工智能治理的重大课题贡献了中国智慧。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于推进新型城市基础设施建设打造韧性城市的意见",
+      "source": "中国政府网",
+      "published": "2024-12-05",
+      "url": "https://www.gov.cn/zhengce/202412/content_6991173.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据治理",
+        "数字化转型",
+        "数据要素",
+        "智能技术"
+      ],
+      "takeaway": "主要目标是：到2027年，新型城市基础设施建设取得明显进展，对韧性城市建设的支撑作用不断增强，形成一批可复制可推广的经验做法。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《呼和浩特市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-12-05",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6991119.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《呼和浩特市国土空间总体规划（2021—2035年 ） 》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《湖北省国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-12-05",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6991117.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "takeaway": "你们关于报请批准《湖北省国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《南昌市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-12-05",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6991118.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "制造业"
+      ],
+      "takeaway": "你们关于报请批准《南昌市国土空间总体规划（2021—2035年 ） 》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《兰州市国土空间总体规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-12-05",
+      "url": "https://www.gov.cn/zhengce/content/202412/content_6991123.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "企业创新"
+      ],
+      "takeaway": "你们关于报请批准《兰州市国土空间总体规划（2021—2035年 ） 》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

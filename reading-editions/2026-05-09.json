@@ -1,0 +1,82 @@
+{
+  "date": "2026-05-09",
+  "material": "2026-05-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以数智化技术赋能野外实践教学",
+      "source": "光明日报",
+      "published": "2026-05-08",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/08/content_12953.html",
+      "keywords": [
+        "数字化转型",
+        "数字技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "在数智化浪潮中坚守野外传统，在虚实融合中培养时代新人，南京师范大学地理科学学院让地理学的根深深扎入祖国大地，让实践育人的魂始终与国家战略同频共振。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "产业链上“解忧铺” 多方联动化纠纷",
+      "source": "人民日报",
+      "published": "2026-05-08",
+      "url": "https://www.peopleapp.com/column/30052080531-500007481011",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "位于江西省南昌市施尧路的青云谱区建筑产业链商会，几间寻常的办公室，成了众多企业家的“解忧铺”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】数字产业迈入提质升级新阶段",
+      "source": "光明日报",
+      "published": "2026-05-08",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/08/content_12967.html",
+      "keywords": [
+        "数字经济",
+        "产业经济",
+        "数字化转型",
+        "数据要素"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "我国数字产业实现跨越式迈进，关键在于牢牢抓住了战略引领、基建提质、数实融合、智能驱动四条主线，走出一条具有中国特色的数字产业发展壮大之路。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中华人民共和国行政复议法实施条例",
+      "source": "中国政府网",
+      "published": "2026-05-08",
+      "url": "https://www.gov.cn/zhengce/content/202605/content_7068115.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《中华人民共和国行政复议法实施条例》已经2026年4月17日国务院第83次常务会议修订通过，现予公布，自2026年7月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意在上海市暂时调整实施有关行政法规规定的批复",
+      "source": "中国政府网",
+      "published": "2026-05-08",
+      "url": "https://www.gov.cn/zhengce/content/202605/content_7068117.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "一、同意自即日起在上海市暂时调整实施《外国律师事务所驻华代表机构管理条例》的有关规定（目录附后）。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

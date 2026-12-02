@@ -1,0 +1,98 @@
+{
+  "date": "2025-07-29",
+  "material": "2025-07-28",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "飞鹤：亮相2025世界人工智能大会 向世界展示中国乳企“AI+”落地样本",
+      "source": "人民日报",
+      "published": "2025-07-28",
+      "url": "https://www.peopleapp.com/column/30049794814-500006401758",
+      "keywords": [
+        "人工智能",
+        "数字化转型",
+        "供应链",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "随着人工智能技术的迅猛发展，飞鹤创新探索“AI+乳业”实践路径，于2023年全力构建AI能力中台，开启新一轮转型。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "让机器人“心灵手巧”（科技视点·一线探创新）",
+      "source": "人民日报",
+      "published": "2025-07-28",
+      "url": "https://www.peopleapp.com/column/30049794847-500006401791",
+      "keywords": [
+        "智能技术",
+        "企业创新",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为具身智能的关键技术之一，具身大脑的目标是让机器人“心灵手巧”，从而与外界实现互动。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "完善收入分配机制与发展新质生产力（深入学习贯彻习近平新时代中国特色社会主义思想·学习《习近平经济文选》第一卷专家谈）",
+      "source": "人民日报",
+      "published": "2025-07-28",
+      "url": "https://www.peopleapp.com/column/30049794801-500006401745",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "新质生产力是习近平经济思想的重要理论成果，标志着我们党对马克思主义生产力理论认识的重大突破和创新。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以数字技术赋能城市能级提升",
+      "source": "人民日报",
+      "published": "2025-07-28",
+      "url": "https://www.peopleapp.com/column/30049794803-500006401747",
+      "keywords": [
+        "数字技术",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当前，数字技术全面融入人类生产生活，也推动城市在数字化转型、智慧化发展中不断实现能级提升。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能技术让美好生活加速“智”变",
+      "source": "人民日报",
+      "published": "2025-07-28",
+      "url": "https://www.peopleapp.com/column/30049794763-500006401707",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《育儿补贴制度实施方案》",
+      "source": "中国政府网",
+      "published": "2025-07-28",
+      "url": "https://www.gov.cn/zhengce/202507/content_7034133.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为贯彻落实党中央关于完善生育支持政策体系和激励机制的决策部署，推动建设生育友好型社会，制定本方案。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

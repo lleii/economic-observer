@@ -1,0 +1,96 @@
+{
+  "date": "2024-02-20",
+  "material": "2024-02-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "贝宁加快发展数字经济",
+      "source": "人民日报",
+      "published": "2024-02-19",
+      "url": "https://www.peopleapp.com/column/30042763276-500004969725",
+      "keywords": [
+        "数字经济",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "近年来，贝宁加快推进数字化转型，提出到2026年力争将数字经济对国内生产总值（GDP）的贡献率提升至25%，促进了本国经济发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "江苏奋力推进产业科技创新",
+      "source": "人民日报",
+      "published": "2024-02-19",
+      "url": "https://www.peopleapp.com/column/30042763235-500005139215",
+      "keywords": [
+        "企业创新",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "2023年3月，习近平总书记在参加十四届全国人大一次会议江苏代表团审议时强调，“着力打造具有全球影响力的产业科技创新中心”。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "加大对科技创新金融支持（财经眼·走进金融改革试验区）",
+      "source": "人民日报",
+      "published": "2024-02-19",
+      "url": "https://www.peopleapp.com/column/30042763329-500004969771",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院关于进一步规范和监督罚款设定与实施的指导意见",
+      "source": "中国政府网",
+      "published": "2024-02-19",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6932004.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "行政执法工作面广量大，一头连着政府，一头连着群众，直接关系群众对党和政府的信任、对法治的信心。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央印发《党史学习教育工作条例》",
+      "source": "中国政府网",
+      "published": "2024-02-19",
+      "url": "https://www.gov.cn/zhengce/202402/content_6932027.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "takeaway": "通知指出，开展党史学习教育，充分发挥党史以史鉴今、资政育人的作用，是党和国家工作大局中的一件十分重要的工作。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《上海东方枢纽国际商务合作区建设总体方案》的批复",
+      "source": "中国政府网",
+      "published": "2024-02-19",
+      "url": "https://www.gov.cn/zhengce/content/202402/content_6931997.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "你们《关于设立上海东方枢纽国际商务合作区的请示》（署贸发字〔2024〕4号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

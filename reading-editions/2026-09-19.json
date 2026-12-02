@@ -1,0 +1,39 @@
+{
+  "date": "2026-09-19",
+  "material": "2026-09-18",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "向上向善向未来 发展智能经济新形态",
+      "source": "人民日报",
+      "published": "2026-09-18",
+      "url": "https://www.peopleapp.com/column/30053167333-500007704162",
+      "keywords": [
+        "数字经济",
+        "智能经济",
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    },
+    {
+      "title": "国务院办公厅转发文化和旅游部等部门《关于促进房车消费的若干措施》的通知",
+      "source": "中国政府网",
+      "published": "2026-09-18",
+      "url": "https://www.gov.cn/zhengce/content/202609/content_7081441.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能"
+      ],
+      "takeaway": "鼓励企业做好产品适用性开发设计，提升房车体验感和舒适度，满足多样化、个性化消费需求。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

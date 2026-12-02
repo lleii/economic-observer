@@ -1,0 +1,85 @@
+{
+  "date": "2026-04-21",
+  "material": "2026-04-20",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "人工智能时代 如何构建我们的阅读“大模型”（全民阅读特别报道）",
+      "source": "人民日报",
+      "published": "2026-04-20",
+      "url": "https://www.peopleapp.com/column/30051939863-500007451132",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今天，AI（人工智能）以其即时、海量、交互的特性，极大地拓宽了人们获取信息的广度。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "追问：机器人跑马拉松有啥用",
+      "source": "光明日报",
+      "published": "2026-04-20",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/20/content_11556.html",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "新质生产力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "最终，深圳荣耀智慧科技开发有限公司齐天大圣队的“闪电”机器人以50分26秒的净时成绩夺得冠军。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国产机器人超越人类半马纪录，靠什么（体谈）",
+      "source": "人民日报",
+      "published": "2026-04-20",
+      "url": "https://www.peopleapp.com/column/30051939894-500007451163",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "犹记得去年首届人形机器人半程马拉松，参赛队伍少，且参赛机器人多为遥控指挥，一路状况百出，完赛最好成绩是2小时40分42秒。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】走出具身智能发展“有效”之路",
+      "source": "光明日报",
+      "published": "2026-04-20",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/20/content_11552.html",
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "供应链",
+        "新质生产力"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "当前，全球具身智能产业进入从实验室研发到产业化落地的关键跃升期，成为大国科技博弈的重点领域。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "加速奔跑的，不只是机器人（体育科技范儿·机器人中的体育生）",
+      "source": "人民日报",
+      "published": "2026-04-20",
+      "url": "https://www.peopleapp.com/column/30051939892-500007451161",
+      "keywords": [
+        "智能技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "”中国电子学会副秘书长梁靓说，模型、算法、身体结构以及硬件方面，都实现了技术突破，“举办人形机器人马拉松，目的就是推动技术进步和产业发展。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

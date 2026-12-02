@@ -1,0 +1,93 @@
+{
+  "date": "2026-07-14",
+  "material": "2026-07-13",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】智慧农业须以高质量数据集为支撑",
+      "source": "光明日报",
+      "published": "2026-07-13",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202607/13/content_19122.html",
+      "keywords": [
+        "数据要素",
+        "人工智能",
+        "数据治理",
+        "数字技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "实施方案围绕行业高质量数据集供给、流通、应用等关键环节，推动形成“场景牵引数据、数据驱动模型、模型赋能应用、应用创造价值”的良性循环。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国产工业软件跑出加速度（新场景新动能）",
+      "source": "人民日报",
+      "published": "2026-07-13",
+      "url": "https://www.peopleapp.com/column/30052639146-500007593783",
+      "keywords": [
+        "数字技术",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "当时，国内工业软件市场基本被海外企业垄断，国内企业研发的工业软件场景验证不足、关键技术缺失，很多企业不愿意用，如何破局？",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅关于完善自然资源资产管理制度体系的意见",
+      "source": "中国政府网",
+      "published": "2026-07-13",
+      "url": "https://www.gov.cn/zhengce/202607/content_7075234.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数字化转型"
+      ],
+      "takeaway": "到2035年，自然资源资产管理体制机制运转顺畅，系统完备的自然资源资产管理制度体系全面建立，自然资源资产管理水平全面提升。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《扩大消费“十五五”规划》的批复",
+      "source": "中国政府网",
+      "published": "2026-07-13",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7075216.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "产业经济",
+        "供应链",
+        "智能技术"
+      ],
+      "takeaway": "你们《关于报送〈扩大消费“十五五”规划〉（送审稿）的请示》（发改就业〔2026〕847号）收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于印发《国民健康“十五五”规划》的通知",
+      "source": "中国政府网",
+      "published": "2026-07-13",
+      "url": "https://www.gov.cn/zhengce/content/202607/content_7075213.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "企业创新",
+        "数据要素",
+        "人工智能",
+        "数字化转型"
+      ],
+      "takeaway": "为实施健康优先发展战略，加快建设健康中国，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》和《“健康中国2030”规划纲要》，制定本规划。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

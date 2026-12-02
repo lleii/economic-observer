@@ -1,0 +1,85 @@
+{
+  "date": "2026-04-18",
+  "material": "2026-04-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "统筹发展新质生产力与促进高质量充分就业（有的放矢）",
+      "source": "人民日报",
+      "published": "2026-04-17",
+      "url": "https://www.peopleapp.com/column/30051919396-500007447187",
+      "keywords": [
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "构建就业友好型发展方式，要统筹发展新质生产力与促进高质量充分就业，使产业升级与就业结构优化同步，实现创新驱动与就业扩容的协调联动。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【新闻随笔】在消博会感受中国科技创新活力",
+      "source": "光明日报",
+      "published": "2026-04-17",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202604/17/content_11320.html",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "数字技术"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "我国将探索词元交易等新型数据集交易模式",
+      "source": "人民日报",
+      "published": "2026-04-17",
+      "url": "https://www.peopleapp.com/column/30051919341-500007447133",
+      "keywords": [
+        "数据要素",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "方案明确，面向人工智能预训练、强化学习等阶段，持续推进文本、图像、音频、视频等多模态高质量数据集建设。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "京津冀高校首个智能机器人服务中心揭牌",
+      "source": "人民日报",
+      "published": "2026-04-17",
+      "url": "https://www.peopleapp.com/column/30051919381-500007447172",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "该中心配备了包括具身智能机器人、多功能服务机器人、四足机器狗、无人机在内的数十台先进设备，能够帮助学生全面掌握硬件、算法、数据等方面的知识。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅转发海关总署《关于促进综合保税区扩能提质的若干措施》的通知",
+      "source": "中国政府网",
+      "published": "2026-04-17",
+      "url": "https://www.gov.cn/zhengce/content/202604/content_7066113.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "供应链",
+        "数字技术"
+      ],
+      "takeaway": "海关总署《关于促进综合保税区扩能提质的若干措施》已经国务院同意，现转发给你们，请认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

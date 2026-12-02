@@ -1,0 +1,54 @@
+{
+  "date": "2025-07-09",
+  "material": "2025-07-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "优化企业创新生态 加速发展新质生产力（调查研究 凝聚共识）",
+      "source": "人民日报",
+      "published": "2025-07-08",
+      "url": "https://www.peopleapp.com/column/30049594551-500006363287",
+      "keywords": [
+        "新质生产力",
+        "企业创新",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "一段时间以来，浙江省积极布局新赛道、新产业，彰显其在推动科技创新、培育新质生产力中的重要作用。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于印发《“高效办成一件事”2025年度第二批重点事项清单》的通知",
+      "source": "中国政府网",
+      "published": "2025-07-08",
+      "url": "https://www.gov.cn/zhengce/content/202507/content_7031052.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《“高效办成一件事”2025年度第二批重点事项清单》已经国务院同意，现印发给你们，请结合实际认真组织实施。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅关于健全“高效办成一件事”重点事项常态化推进机制的意见",
+      "source": "中国政府网",
+      "published": "2025-07-08",
+      "url": "https://www.gov.cn/zhengce/content/202507/content_7031050.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能",
+        "供应链"
+      ],
+      "takeaway": "为贯彻落实党中央、国务院决策部署，进一步优化政务服务、提升行政效能，健全“高效办成一件事”重点事项常态化推进机制，经国务院同意，现提出以下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

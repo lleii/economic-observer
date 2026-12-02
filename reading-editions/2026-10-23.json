@@ -1,0 +1,39 @@
+{
+  "date": "2026-10-23",
+  "material": "2026-10-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "《对外投资管理办法》 2026年第49号令",
+      "source": "国家发展改革委",
+      "published": "2026-10-22",
+      "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261022_1408298.html",
+      "keywords": [],
+      "type": "政策文件",
+      "section": 1,
+      "takeaway": "暂未提取",
+      "source_rule": "ndrc_orders",
+      "related_policies": [],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。"
+    },
+    {
+      "title": "国家发展改革委有关负责同志就《对外投资管理办法》答记者问",
+      "source": "国家发展改革委",
+      "published": "2026-10-22",
+      "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202610/t20261022_1408302.html",
+      "keywords": [],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "2026年10月22日，国家发展改革委公布《对外投资管理办法》（国家发展改革委令2026年第49号，以下称“新办法”），在制度上更好保障对外投资发展和安全。",
+      "source_rule": "ndrc_orders",
+      "related_policies": [
+        {
+          "title": "《对外投资管理办法》 2026年第49号令",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202610/t20261022_1408298.html"
+        }
+      ],
+      "verification": "已核对发改委令栏目、官方原文链接和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

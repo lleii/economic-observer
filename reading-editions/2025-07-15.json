@@ -1,0 +1,71 @@
+{
+  "date": "2025-07-15",
+  "material": "2025-07-14",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "新西兰发布首个国家人工智能战略",
+      "source": "人民日报",
+      "published": "2025-07-14",
+      "url": "https://www.peopleapp.com/column/30049655457-500006374773",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "私营部门应用和推动人工智能创新将有望带来新产品和服务，提高效率并优化决策，进而提高生产力。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "北京发布加快人工智能赋能科学研究行动计划",
+      "source": "人民日报",
+      "published": "2025-07-14",
+      "url": "https://www.peopleapp.com/column/30049655415-500006374731",
+      "keywords": [
+        "人工智能",
+        "产业经济"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "（记者王昊男）日前，《北京市加快人工智能赋能科学研究高质量发展行动计划（2025—2027年）》正式发布。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "专家解读 | 激活数据要素潜能 以新质生产力赋能应急管理新质战斗力",
+      "source": "国家数据局",
+      "published": "2025-07-14",
+      "url": "https://www.nda.gov.cn/sjj/zwgk/zjjd/0714/20250714195641363504475_pc.html",
+      "keywords": [
+        "数据要素",
+        "新质生产力",
+        "人工智能"
+      ],
+      "type": "政策解读",
+      "section": 1,
+      "takeaway": "应急管理部认真贯彻落实习近平总书记关于应急管理的重要论述，在2025年全国应急管理工作会议明确提出，要深化实施“智慧应急”战略，以新质生产力赋能新质战斗力。",
+      "verification": "已读取主管部门官网文章正文和网页发布日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央关于加强新时代审判工作的意见",
+      "source": "中国政府网",
+      "published": "2025-07-14",
+      "url": "https://www.gov.cn/zhengce/202507/content_7031862.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "数据要素",
+        "数据治理",
+        "企业创新"
+      ],
+      "takeaway": "人民法院是国家的审判机关，承担着惩罚犯罪、保护人民，定分止争、维护公正的重要职能。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

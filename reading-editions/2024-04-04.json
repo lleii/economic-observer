@@ -1,0 +1,71 @@
+{
+  "date": "2024-04-04",
+  "material": "2024-04-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "以科技创新培育和发展新质生产力（人民要论）",
+      "source": "人民日报",
+      "published": "2024-04-03",
+      "url": "https://www.peopleapp.com/column/30044198913-500005276726",
+      "keywords": [
+        "新质生产力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "今年以来，习近平总书记在主持二十届中共中央政治局第十一次集体学习、参加十四届全国人大二次会议江苏代表团审议时，对发展新质生产力作出深入阐述、提出明确要求。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "积极参与和引领人工智能全球治理（和音）",
+      "source": "人民日报",
+      "published": "2024-04-03",
+      "url": "https://www.peopleapp.com/column/30044198889-500005276702",
+      "keywords": [
+        "人工智能",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "倡议聚焦人工智能这一事关人类未来的重要领域，系统回答了为什么要加强全球治理以及如何治理的问题，为保障人工智能健康发展提供了中国方案。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "持续深化国有企业改革 大力发展专精特新企业",
+      "source": "人民日报",
+      "published": "2024-04-03",
+      "url": "https://www.peopleapp.com/column/30044198945-500005276758",
+      "keywords": [
+        "企业创新",
+        "新质生产力",
+        "供应链",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中共中央政治局委员、国务院副总理张国清1日至2日在天津调研国企改革、专精特新企业发展等有关工作。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于《辽宁省国土空间规划（2021—2035年）》的批复",
+      "source": "中国政府网",
+      "published": "2024-04-03",
+      "url": "https://www.gov.cn/zhengce/content/202404/content_6943412.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "制造业"
+      ],
+      "takeaway": "你们关于报请批准《辽宁省国土空间规划（2021—2035年）》的请示收悉。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

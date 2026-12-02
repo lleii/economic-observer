@@ -1,0 +1,24 @@
+{
+  "date": "2025-04-26",
+  "material": "2025-04-25",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院关于同意在海南全岛和秦皇岛等15个城市（地区）设立跨境电子商务综合试验区的批复",
+      "source": "中国政府网",
+      "published": "2025-04-25",
+      "url": "https://www.gov.cn/zhengce/content/202504/content_7020994.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "同时，撤销在海口市、三亚市、阿拉山口市设立的跨境电子商务综合试验区。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "date": "2026-03-20",
+  "material": "2026-03-19",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "推动科技创新与产业创新深度融合（权威发布）",
+      "source": "人民日报",
+      "published": "2026-03-19",
+      "url": "https://www.peopleapp.com/column/30051669482-500007399087",
+      "keywords": [
+        "企业创新",
+        "科技创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "本次年会有以下特点：突出国际科创中心建设扩围，突出科技创新和产业创新深度融合，突出教育科技人才一体推进，突出高水平科技开放合作。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】提升农业科技创新效能是“破局”之路",
+      "source": "光明日报",
+      "published": "2026-03-19",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202603/19/content_8845.html",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "新质生产力",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "同时，突出企业创新主体地位，培育壮大农业科技领军企业，促进创新资源向企业集聚，推动企业在科技创新中“唱主角”。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于同意将四川省眉山市列为国家历史文化名城的批复",
+      "source": "中国政府网",
+      "published": "2026-03-19",
+      "url": "https://www.gov.cn/zhengce/content/202603/content_7063204.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "眉山市历史悠久、文化厚重，文化遗产资源丰富，传统格局和历史风貌保存较好，地域特色鲜明，具有重要的历史文化价值。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

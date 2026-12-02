@@ -1,0 +1,37 @@
+{
+  "date": "2025-01-31",
+  "material": "2025-01-30",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "小番茄蕴藏大智慧（新春走基层·探访新质生产力）",
+      "source": "人民日报",
+      "published": "2025-01-30",
+      "url": "https://www.peopleapp.com/column/30048144259-500006071954",
+      "keywords": [
+        "新质生产力",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "市场设施升级、智慧管理引入，万邦的智慧转型，是新质生产力提升物流效率的生动注脚。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "数智化干出精细活（新春走基层·探访新质生产力）",
+      "source": "人民日报",
+      "published": "2025-01-30",
+      "url": "https://www.peopleapp.com/column/30048144260-500006071955",
+      "keywords": [
+        "数字化转型",
+        "新质生产力",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

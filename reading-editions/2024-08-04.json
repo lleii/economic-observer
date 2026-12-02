@@ -1,0 +1,24 @@
+{
+  "date": "2024-08-04",
+  "material": "2024-08-03",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院关于促进服务消费高质量发展的意见",
+      "source": "中国政府网",
+      "published": "2024-08-03",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202408/content_6966275.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "takeaway": "为优化和扩大服务供给，释放服务消费潜力，更好满足人民群众个性化、多样化、品质化服务消费需求，现提出以下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

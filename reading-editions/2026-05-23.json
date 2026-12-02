@@ -1,0 +1,38 @@
+{
+  "date": "2026-05-23",
+  "material": "2026-05-22",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "【光明时评】以人工智能技术提升教育评价效率与效度",
+      "source": "光明日报",
+      "published": "2026-05-22",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202605/22/content_14476.html",
+      "keywords": [
+        "人工智能",
+        "智能技术",
+        "企业创新",
+        "产业经济"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "人工智能技术创新赋能学生评价的核心价值在于驱动一场从认识论到方法论的深刻变革，实现从“选拔甄别”向“育人导向”的根本性转型。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院关于推行常住地提供基本公共服务的实施意见",
+      "source": "中国政府网",
+      "published": "2026-05-22",
+      "url": "https://www.gov.cn/zhengce/content/202605/content_7069960.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为推行常住地提供基本公共服务，促进基本公共服务均等化水平明显提升，有力支撑深入实施以人为本的新型城镇化战略，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

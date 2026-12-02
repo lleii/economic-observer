@@ -1,0 +1,23 @@
+{
+  "date": "2025-10-18",
+  "material": "2025-10-17",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "国务院办公厅关于印发《国家地震应急预案》的通知",
+      "source": "中国政府网",
+      "published": "2025-10-17",
+      "url": "https://www.gov.cn/zhengce/content/202510/content_7044767.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [
+        "人工智能"
+      ],
+      "takeaway": "经国务院同意，现将修订后的《国家地震应急预案》印发给你们，请结合实际认真贯彻落实。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

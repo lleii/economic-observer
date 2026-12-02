@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-09",
+  "material": "2026-11-08",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "第十四届中欧论坛聚焦对话与人工智能合作",
+      "source": "人民日报",
+      "published": "2026-11-08",
+      "url": "https://www.peopleapp.com/column/30053514177-500007776271",
+      "keywords": [
+        "人工智能",
+        "人工智能治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "中方愿同欧方拓展在人工智能领域交流合作，共同推动构建公正合理的全球人工智能治理体系。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "做深度嵌入中国产业链的同行者",
+      "source": "人民日报",
+      "published": "2026-11-08",
+      "url": "https://www.peopleapp.com/column/30053514194-500007776288",
+      "keywords": [
+        "供应链",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。"
+    }
+  ]
+}

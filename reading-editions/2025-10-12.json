@@ -1,0 +1,51 @@
+{
+  "date": "2025-10-12",
+  "material": "2025-10-11",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "中央网信办、国家发展改革委印发《政务领域人工智能大模型部署应用指引》",
+      "source": "人民日报",
+      "published": "2025-10-11",
+      "url": "https://www.peopleapp.com/column/30050476925-500007134829",
+      "keywords": [
+        "人工智能",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "应建立健全全周期管理体系，明确应用方式和边界，落实人工智能大模型“辅助型”定位，防范模型“幻觉”等风险。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中小企业创新活力稳步提升",
+      "source": "光明日报",
+      "published": "2025-10-11",
+      "url": "https://epaper.gmw.cn/gmrb/html/2025-10/11/nw.D110000gmrb_20251011_6-01.htm",
+      "keywords": [
+        "企业创新",
+        "数字化转型"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "目前，我国已遴选101个中小企业数字化转型试点城市，推动4.5万家中小企业分类梯次转型改造，中小企业创新活力稳步提升。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "密云水库水源保护条例",
+      "source": "中国政府网",
+      "published": "2025-10-11",
+      "url": "https://www.gov.cn/zhengce/content/202510/content_7043916.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "《密云水库水源保护条例》已经2025年8月29日国务院第67次常务会议通过，现予公布，自2025年12月1日起施行。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}

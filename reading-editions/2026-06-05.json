@@ -1,0 +1,82 @@
+{
+  "date": "2026-06-05",
+  "material": "2026-06-04",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "北京太空智算研究院成立",
+      "source": "人民日报",
+      "published": "2026-06-04",
+      "url": "https://www.peopleapp.com/column/30052307026-500007528275",
+      "keywords": [
+        "算力",
+        "企业创新"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "未来，研究院将进行多颗试验星组网，实现“天地一体化智算网”试运营，为用户提供高效、稳定、安全的算力服务。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国机器人及人工智能大赛西藏赛区线下赛举行",
+      "source": "光明日报",
+      "published": "2026-06-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202606/04/content_15733.html",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    },
+    {
+      "title": "【我在现场】海底巡检用上了机器人",
+      "source": "光明日报",
+      "published": "2026-06-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202606/04/content_15724.html",
+      "keywords": [
+        "智能技术",
+        "机器人"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "海底电缆巡检关乎海岛供电安全，以前全是靠人工巡检，如今，山东省青岛市灵山岛海域的电缆巡检用上了机器人。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【“十五五”我们躬身加油干】搭建桥梁，助科研成果转化",
+      "source": "光明日报",
+      "published": "2026-06-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202606/04/content_15720.html",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "王苏莉的职责，则是帮双方在学校制度框架里找到一条合法合规、又行得通的成果转化路。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【光明论坛】以正确政绩观护航科技创新生态建设",
+      "source": "光明日报",
+      "published": "2026-06-04",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202606/04/content_15736.html",
+      "keywords": [
+        "企业创新",
+        "人工智能",
+        "产业经济",
+        "供应链"
+      ],
+      "type": "观点评论",
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "已核对光明日报电子报文章正文与版面日期。"
+    }
+  ]
+}

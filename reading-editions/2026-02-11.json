@@ -1,0 +1,100 @@
+{
+  "date": "2026-02-11",
+  "material": "2026-02-10",
+  "status": "历史补录",
+  "items": [
+    {
+      "title": "我科学家为人工智能打造“通用大脑”",
+      "source": "光明日报",
+      "published": "2026-02-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202602/10/content_6109.html",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "黄铁军表示，这项成果证实了生成式人工智能技术路线的普适性：人类已经掌握了让不同智能在同一体系内涌现的方式，正稳步走上通用人工智能持续演进的道路。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "善用人工智能 赋能语文素养",
+      "source": "人民日报",
+      "published": "2026-02-10",
+      "url": "https://www.peopleapp.com/column/30051406549-500007348657",
+      "keywords": [
+        "人工智能",
+        "生成式人工智能"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "生成式人工智能各类产品在语文教育学习中的应用，既有经验，也有反思，还需辩证看待。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "南海区域海－气双向耦合智能大模型“飞鱼-1.0”发布",
+      "source": "光明日报",
+      "published": "2026-02-10",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202602/10/content_6111.html",
+      "keywords": [
+        "人工智能",
+        "数据要素",
+        "企业创新",
+        "算力"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "作为全球首个面向南海区域的海－气双向耦合智能大模型，该模型实现了三项核心技术创新：核心数据自主可控；海－气双向智能耦合；“即插即用”式的低成本学习与灵活可扩展。",
+      "verification": "已核对光明日报电子报文章正文与版面日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "人工智能赋能教育创新 推动高等教育高质量发展",
+      "source": "人民日报",
+      "published": "2026-02-10",
+      "url": "https://www.peopleapp.com/column/30051406536-500007348644",
+      "keywords": [
+        "人工智能",
+        "数据治理"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "来自全国百余所高校的嘉宾聚焦“人工智能赋能教育教学改革”“推动教育科技人才良性循环”“加快构建智能时代教育新形态”等话题展开研讨与交流。",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "300余家 北京亦庄集聚机器人企业",
+      "source": "人民日报",
+      "published": "2026-02-10",
+      "url": "https://www.peopleapp.com/column/30051406486-500007348594",
+      "keywords": [
+        "智能技术",
+        "人工智能",
+        "数字化转型",
+        "供应链"
+      ],
+      "type": "新闻动态",
+      "section": 0,
+      "takeaway": "聚集相关企业300余家，机器人产业链规模超百亿元……北京亦庄，为何扎堆这么多机器人企业？",
+      "verification": "已读取人民日报电子报对应期号正文和出版日期。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国务院办公厅转发民政部等部门《关于进一步加强养老机构安全管理的意见》的通知",
+      "source": "中国政府网",
+      "published": "2026-02-10",
+      "url": "https://www.gov.cn/zhengce/content/202602/content_7057651.htm",
+      "type": "政策文件",
+      "section": 1,
+      "keywords": [],
+      "takeaway": "为深入贯彻落实党中央、国务院决策部署，进一步加强养老机构安全管理，现提出如下意见。",
+      "source_rule": "govcn_latest",
+      "publisher": "中国政府网",
+      "verification": "标题和发布日期源自中国政府网最新政策栏目。",
+      "takeaway_kind": "正文摘句"
+    }
+  ]
+}
