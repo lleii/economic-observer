@@ -1,53 +1,49 @@
 {
-  "updated": "2026-12-03T01:57:26.466822+08:00",
-  "total": 800,
+  "updated": "2026-12-03T14:38:03.764631+08:00",
+  "total": 840,
   "sources": [
     {
       "source": "人民日报",
-      "lists": 2,
-      "links": 174,
+      "lists": 3,
+      "links": 266,
       "checked": 75,
       "dated": 75,
-      "body": 64,
-      "accepted": 9,
+      "body": 71,
+      "accepted": 17,
       "other_origin": 0,
-      "warnings": [
-        "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/03/node_01.html"
-      ]
+      "warnings": []
     },
     {
       "source": "经济日报",
       "lists": 2,
-      "links": 71,
-      "checked": 65,
-      "dated": 21,
-      "body": 21,
-      "accepted": 5,
-      "other_origin": 44,
+      "links": 75,
+      "checked": 74,
+      "dated": 14,
+      "body": 14,
+      "accepted": 3,
+      "other_origin": 60,
       "warnings": []
     },
     {
       "source": "光明日报",
-      "lists": 2,
-      "links": 149,
+      "lists": 3,
+      "links": 212,
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 11,
+      "accepted": 22,
       "other_origin": 0,
-      "warnings": [
-        "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/03/node_01.html"
-      ]
+      "warnings": []
     },
     {
       "source": "求是",
       "lists": 1,
-      "links": 92,
+      "links": 94,
       "checked": 75,
-      "dated": 38,
-      "body": 38,
+      "dated": 36,
+      "body": 36,
       "accepted": 3,
-      "other_origin": 37,
+      "other_origin": 39,
       "warnings": []
     },
     {
@@ -102,6 +98,16 @@
       "warnings": [],
       "library_pages": 2,
       "department_unverified": 0
+    },
+    {
+      "source": "国家知识产权局",
+      "lists": 1,
+      "links": 13,
+      "checked": 2,
+      "dated": 2,
+      "body": 2,
+      "accepted": 2,
+      "warnings": []
     }
   ]
 }
