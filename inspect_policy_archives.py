@@ -4,6 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 from pathlib import Path
+from urllib.parse import urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 import requests
@@ -41,6 +42,30 @@ def main():
                         scripts=[s.get('src') for s in soup.select('script[src]')],
                         frames=[s.get('src') for s in soup.select('iframe[src]')])
             response.close()
+            if agency['domains'][0] == 'miit.gov.cn' and '/search/' in url:
+                item['assets'] = []
+                for src in item['scripts']:
+                    target = urljoin(url, src)
+                    basename = Path(urlsplit(target).path).name
+                    if basename not in ('search.js', 'common.js', 'mainframe.js', 'condition.js', 'main.js', 'home-ty.js', '6739fa53f588483e8a8797469af1a84f.js') or not allowed(target, agency['domains']):
+                        continue
+                    asset = dict(url=target)
+                    try:
+                        with requests.get(target, timeout=(6, 15), stream=True) as script:
+                            script.raise_for_status()
+                            if not allowed(script.url, agency['domains']):
+                                raise ValueError('script redirect left approved domains')
+                            content = bytearray()
+                            for chunk in script.iter_content(65536):
+                                content.extend(chunk)
+                                if len(content) > 2 * 1024 * 1024:
+                                    raise ValueError('script exceeded diagnostic size limit')
+                            script_file = hashlib.sha256(target.encode()).hexdigest()[:16] + '.js'
+                            (args.output / script_file).write_bytes(content)
+                            asset['file'] = script_file
+                    except (requests.RequestException, ValueError) as error:
+                        asset['error'] = str(error)
+                    item['assets'].append(asset)
         except (requests.RequestException, ValueError) as error:
             item['error'] = str(error)
         return item
