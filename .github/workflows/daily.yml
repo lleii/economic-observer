@@ -132,6 +132,7 @@ jobs:
           path: public
   deploy:
     needs: build
+    if: always() && !cancelled() && needs.build.result == 'success'
     runs-on: ubuntu-latest
     concurrency:
       group: economic-observer-pages
