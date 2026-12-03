@@ -234,6 +234,24 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "浙江诸暨：针头起落间，绣出全球大市场",
+    "published": "2026-12-03",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202612/03/content_31946.html",
+    "tags": [
+      "产业经济",
+      "供应链",
+      "人工智能",
+      "智能技术"
+    ],
+    "type": "新闻动态",
+    "summary": "同时结合本地特色产业，诸暨还开发了“珍珠绣”胸针等产品；推动人工智能、机器视觉和机器人等技术与刺绣装备融合，推动单机智能向系统级智能转型升级。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "浙江嘉兴 锚定“万亿”目标 描绘“共富”画卷",
     "published": "2026-12-03",
     "source": "人民日报",
@@ -370,6 +388,23 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "太空电站，是科幻还是“刚需”？",
+    "published": "2026-12-03",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202612/03/content_31963.html",
+    "tags": [
+      "人工智能",
+      "算力",
+      "智能技术"
+    ],
+    "type": "新闻动态",
+    "summary": "国际能源署预计，到2030年，人工智能数据中心的年耗电量可能超过945太瓦时，相当于近10座三峡水电站的年发电总量。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "大模型为何画不准鸡蛋",
     "published": "2026-12-03",
     "source": "经济日报",
@@ -381,6 +416,24 @@
     ],
     "type": "新闻动态",
     "summary": "由于大模型内部没有专门的计数模块，提示词里的数字是弱信号，最终生成多少枚鸡蛋更多靠概率拟合。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "在新征程上奋力书写兵器工业的忠诚与担当",
+    "published": "2026-12-03",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/03/content_30194373.html",
+    "tags": [
+      "产业经济",
+      "企业创新",
+      "人工智能",
+      "智能技术"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -432,6 +485,22 @@
     ],
     "type": "新闻动态",
     "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "以“三农”之稳夯实经济底盘",
+    "published": "2026-12-03",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202612/03/content_31945.html",
+    "tags": [
+      "产业经济",
+      "新质生产力"
+    ],
+    "type": "新闻动态",
+    "summary": "各地立足“土特产”，强龙头、补链条、兴业态，农业产业强镇、现代农业产业园、优势特色产业集群项目梯次推进。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -597,6 +666,40 @@
     ],
     "type": "新闻动态",
     "summary": "制定《关于加快发展康复辅助器具产业的若干意见》和《康复辅助器具产业扩能提质三年行动方案（2026－2028年）》，推动中国康复辅助器具产业发展。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "“吉他小镇”音飘海外",
+    "published": "2026-12-03",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/03/content_30194523.html",
+    "tags": [
+      "供应链",
+      "产业链"
+    ],
+    "type": "新闻动态",
+    "summary": "鄌郚乐器产业萌芽于20世纪70年代初，如今已形成完整的产业链，培育出40多个本土品牌。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "“一人公司”托起青年数字梦想",
+    "published": "2026-12-03",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/03/content_30194521.html",
+    "tags": [
+      "人工智能",
+      "算力",
+      "数字经济",
+      "数字技术"
+    ],
+    "type": "新闻动态",
+    "summary": "在邯郸武安市青年武界OPC数字创业社区，不少青年创业者围坐电脑前，依托AI（人工智能）工具快速生成人物形象与场景画面。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -5473,6 +5576,27 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "关于印发《全国心理健康和精神卫生“十五五”规划》的通知",
+    "published": "2026-11-26",
+    "source": "应急管理部",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087390.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "国家卫生健康委等",
+    "document_number": "国卫医政发〔2026〕26号",
+    "tags": [
+      "数据要素",
+      "数据资源"
+    ],
+    "summary": "以习近平新时代中国特色社会主义思想为指导，深入贯彻落实党的二十大及二十届历次全会精神，推动心理健康和精神卫生工作高质量发展。",
+    "byline": "应急管理部",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "先进制造业成为高质量发展的重要引擎",
     "published": "2026-11-26",
     "source": "光明日报",
@@ -5557,6 +5681,29 @@
     "summary": "中国文字学会正积极推动甲骨文等古文字研究与人工智能技术结合，并参与国家“古文字与中华文明传承发展工程”等重大项目。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "人力资源社会保障部等5部门关于推进技工教育高质量特色发展的意见",
+    "published": "2026-11-26",
+    "source": "人力资源和社会保障部",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087415.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "人力资源社会保障部 国家发展改革委 教育部 财政部 国务院国资委",
+    "document_number": "人社部发〔2026〕77号",
+    "tags": [
+      "人工智能",
+      "产业经济",
+      "数字经济",
+      "新质生产力"
+    ],
+    "summary": "技工教育是国民教育体系和人力资源开发的重要组成部分，承担着为经济社会发展培养高素质技能人才的重要任务。",
+    "byline": "人力资源和社会保障部",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
     "editorial_status": "待复核"
   },
   {
@@ -6242,6 +6389,24 @@
     "summary": "智能喷灌机器人堪称“浇地神器”，可以自主巡航、全天候作业，在提高效率的同时有效节水。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "关于印发 《常态化帮扶资金绩效评价办法》的通知",
+    "published": "2026-11-25",
+    "source": "农业农村部",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087319.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "财政部 农业农村部 国家发展改革委 国家民委 国家林草局",
+    "document_number": "财农〔2026〕84号",
+    "tags": [],
+    "summary": "按照党中央、国务院决策部署，2026年起，原衔接推进乡村振兴补助资金调整为常态化帮扶资金。",
+    "byline": "农业农村部",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
     "editorial_status": "待复核"
   },
   {
@@ -7821,6 +7986,24 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "国家卫生健康委办公厅关于加强生育友好医院和儿童友好医院建设与管理的通知",
+    "published": "2026-11-23",
+    "source": "国家卫生健康委员会",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087036.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "国家卫生健康委办公厅",
+    "document_number": "国卫办妇幼函〔2026〕362号",
+    "tags": [],
+    "summary": "推进生育友好医院和儿童友好医院（以下统称“双友好医院”）建设是提升生育和儿童医疗服务水平、建设生育友好型社会的重要举措。",
+    "byline": "国家卫生健康委员会",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "和解和平，中国中东外交政策的基石（国际论坛）",
     "published": "2026-11-23",
     "source": "人民日报",
@@ -7880,6 +8063,24 @@
     "tags": [],
     "summary": "暂未提取",
     "byline": "工业和信息化部",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "关于印发《“一老一小”服务体系建设实施方案》的通知",
+    "published": "2026-11-23",
+    "source": "国家卫生健康委员会",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7087024.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "国家发展改革委 民政部 国家卫生健康委 教育部",
+    "document_number": "发改社会〔2026〕1623号",
+    "tags": [],
+    "summary": "《“一老一小”服务体系建设实施方案》已经国务院同意，现印发给你们，请认真贯彻执行。",
+    "byline": "国家卫生健康委员会",
     "detail_status": "原文已核验",
     "evidence_status": "正文已提取",
     "department_verified": true,
@@ -9490,6 +9691,24 @@
     "summary": "暂未提取",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "自然资源部 国家发展改革委 中国人民银行 金融监管总局 中国证监会关于印发《海洋产业投融资指导目录（2026版）》的通知",
+    "published": "2026-11-20",
+    "source": "中国人民银行",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7086964.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "自然资源部 国家发展改革委 中国人民银行 金融监管总局 中国证监会",
+    "document_number": "自然资发〔2026〕147号",
+    "tags": [],
+    "summary": "暂未提取",
+    "byline": "中国人民银行",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
     "editorial_status": "待复核"
   },
   {
@@ -12646,6 +12865,27 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "国家广播电视总局 民政部关于进一步加强老年人广电视听公共文化服务工作的通知",
+    "published": "2026-11-17",
+    "source": "民政部",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7086443.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "广电总局 民政部",
+    "document_number": "广电发〔2026〕50号",
+    "tags": [
+      "人工智能",
+      "数字化转型"
+    ],
+    "summary": "为广大老年人提供广电视听公共服务，是推动基本公共文化服务均等化、保障老年人文化权益、促进老龄事业全面发展的基本要求。",
+    "byline": "民政部",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "因地制宜推进宜居宜业和美乡村建设（有的放矢）",
     "published": "2026-11-17",
     "source": "人民日报",
@@ -13691,6 +13931,47 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "关于印发《会计改革与发展“十五五”规划》的通知",
+    "published": "2026-11-11",
+    "source": "财政部",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085832.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "财政部",
+    "document_number": "财会〔2026〕13号",
+    "tags": [
+      "数字化转型",
+      "人工智能",
+      "数据要素",
+      "企业创新"
+    ],
+    "summary": "会计是经济管理的重要组成部分，是市场经济运行、宏观经济治理、高水平对外开放的基础，在优化资源配置、维护经济秩序、畅通国民经济循环中发挥重要作用。",
+    "byline": "财政部",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "教育部 公安部 农业农村部关于实施服务乡村振兴高校招生专项计划的通知",
+    "published": "2026-11-10",
+    "source": "农业农村部",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085682.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "教育部 公安部 农业农村部",
+    "document_number": "教学〔2026〕3号",
+    "tags": [],
+    "summary": "国家类实施区域为国家乡村振兴重点帮扶县和中西部地区省级乡村振兴重点帮扶县，以及西藏、新疆按国家有关规定确定的实施区域。",
+    "byline": "农业农村部",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "基金会管理条例",
     "published": "2026-11-10",
     "url": "https://www.gov.cn/zhengce/content/202611/content_7085661.htm",
@@ -13915,6 +14196,24 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "国家发展改革委 自然资源部 国家统计局关于印发《生态产品总值核算规范》的通知",
+    "published": "2026-11-04",
+    "source": "自然资源部",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7085041.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "国家发展改革委 自然资源部 国家统计局",
+    "document_number": "国家发展改革委网站",
+    "tags": [],
+    "summary": "生态产品总值核算是建立健全生态产品价值实现机制的重要内容，是推动生态产品价值实现的重要支撑。",
+    "byline": "自然资源部",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "关于印发《全国农药产业发展“十五五”规划》的通知",
     "published": "2026-11-04",
     "source": "工业和信息化部",
@@ -13997,6 +14296,24 @@
     "tags": [],
     "summary": "现将 《专利和商标审查“十五五”规划》 印发给你们，请认真贯彻落实。",
     "byline": "国家知识产权局",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取",
+    "department_verified": true,
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "国家发展改革委等部门关于加强消费基础设施建设 促进消费投资良性互动的指导意见",
+    "published": "2026-11-03",
+    "source": "文化和旅游部",
+    "url": "https://www.gov.cn/zhengce/zhengceku/202611/content_7084883.htm",
+    "type": "政策文件",
+    "source_rule": "department_library",
+    "publisher": "国家发展改革委 交通运输部 商务部 文化和旅游部 市场监管总局",
+    "document_number": "发改就业〔2026〕1508号",
+    "tags": [],
+    "summary": "为深入实施提振消费专项行动，持续扩大内需，增加有效投资，激发消费活力，促进消费和投资良性互动，现就加强消费基础设施建设，提出以下意见。",
+    "byline": "文化和旅游部",
     "detail_status": "原文已核验",
     "evidence_status": "正文已提取",
     "department_verified": true,
