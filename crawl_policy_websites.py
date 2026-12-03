@@ -83,7 +83,7 @@ def save(path, value):
     temporary.replace(path)
 
 
-def harvest(agency, seconds, page_budget):
+def harvest(agency, seconds, page_budget, retry_network=False):
     name = agency['name']
     state_path = ROOT / 'data/policy-web-checkpoints' / f'{name}.json'
     records_path = ROOT / 'data/policy-web-records' / f'{name}.json'
@@ -95,6 +95,14 @@ def harvest(agency, seconds, page_budget):
                      seen=[], errors={}, pages=0, channels=[], requires_adapter=[])
     records = {r['url']: r for r in json.loads(records_path.read_text(encoding='utf-8'))} if records_path.exists() else {}
     seen, queued = set(state['seen']), {x['url'] for x in state['pending']}
+    if retry_network:
+        for failed, reason in list(state['errors'].items()):
+            if re.search(r'NameResolutionError|Read timed out|Network is unreachable|502|Temporary failure', reason):
+                seen.discard(failed)
+                if failed not in queued:
+                    state['pending'].insert(0, dict(url=failed, kind='hub' if urlsplit(failed).path in ('', '/') else 'list', depth=0))
+                    queued.add(failed)
+                state['errors'].pop(failed)
     deadline = time.monotonic() + seconds
     processed = 0
 
@@ -166,6 +174,23 @@ def harvest(agency, seconds, page_budget):
                                             publisher=publisher, type='政策解读' if re.search(r'解读|答记者问|问答', title) else '政策文件', source_rule='official_website',
                                             verification=basis + '；已读取官网页面，未声明全文或效力核验')
                     continue
+                links = soup.select('a[href]')
+                for frame in soup.select('iframe[src], frame[src]'):
+                    if frame.get('src'):
+                        enqueue(urljoin(response.url, frame['src']), 'list', depth + 1)
+                if not links:
+                    redirects = []
+                    for meta in soup.select('meta[http-equiv]'):
+                        if meta.get('http-equiv', '').lower() == 'refresh':
+                            match = re.search(r'url\s*=\s*(.+)', meta.get('content', ''), re.I)
+                            if match:
+                                redirects.append(match[1].strip(' \"\''))
+                    redirects += re.findall(r"(?:window\.)?location(?:\.href)?\s*=\s*['\"]([^'\"]+)['\"]", text)
+                    redirects += re.findall(r"location\.(?:replace|assign)\(['\"]([^'\"]+)['\"]\)", text)
+                    for target in sorted(set(redirects), key=lambda x: (not x.startswith('/'), 'm.' in x)):
+                        enqueue(urljoin(response.url, target), 'list', depth + 1)
+                    if not redirects and url not in state['requires_adapter']:
+                        state['requires_adapter'].append(url)
                 found_articles = 0
                 for anchor in soup.select('a[href]'):
                     target = urljoin(response.url, anchor['href'])
@@ -210,11 +235,17 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--seconds-per-agency', type=int, default=180)
     parser.add_argument('--pages-per-agency', type=int, default=2000)
+    parser.add_argument('--only', action='append')
+    parser.add_argument('--retry-network-errors', action='store_true')
     args = parser.parse_args()
     agencies = json.loads((ROOT / 'policy-agencies.json').read_text(encoding='utf-8'))['agencies']
+    selected = [a for a in agencies if not args.only or a['name'] in args.only]
     with ThreadPoolExecutor(max_workers=6) as pool:
-        states = list(pool.map(lambda a: harvest(a, args.seconds_per_agency, args.pages_per_agency), agencies))
-    save(ROOT / 'data/policy-web-progress.json', states)
+        states = list(pool.map(lambda a: harvest(a, args.seconds_per_agency, args.pages_per_agency, args.retry_network_errors), selected))
+    path = ROOT / 'data/policy-web-progress.json'
+    previous = {x['name']: x for x in json.loads(path.read_text(encoding='utf-8'))} if path.exists() else {}
+    previous.update({x['name']: x for x in states})
+    save(path, [previous[a['name']] for a in agencies if a['name'] in previous])
 
 
 if __name__ == '__main__':

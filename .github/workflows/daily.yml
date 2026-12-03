@@ -100,9 +100,9 @@ jobs:
         if: github.event_name == 'schedule' || inputs.websites == true
         run: |
           if [ "${{ inputs.websites }}" = "true" ]; then
-            python crawl_policy_websites.py --seconds-per-agency 180
+            python crawl_policy_websites.py --seconds-per-agency 180 --retry-network-errors
           else
-            python crawl_policy_websites.py --seconds-per-agency 45
+            python crawl_policy_websites.py --seconds-per-agency 45 --retry-network-errors
           fi
       - name: 保存官网补采及未完成项目
         if: github.event_name == 'schedule' || inputs.websites == true
