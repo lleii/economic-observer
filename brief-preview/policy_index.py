@@ -161,7 +161,8 @@ def build(root, output):
         archive = web.get('official_archive_years', {})
         if archive:
             issue_counts.append('官方文件库逐年分页：' + '；'.join(
-                f'{year}年 {part.get("checked_pages", 0)}/{part.get("pages", "?")}页' +
+                f'{part.get("year", year)}年' + ('（原国土资源部）' if part.get('channel') == '168669' else '') +
+                f' {part.get("checked_pages", 0)}/{part.get("pages", "?")}页' +
                 ('（目录已遍历）' if part.get('directory_checked') else '（未完成）') for year, part in sorted(archive.items())))
         if web.get('official_archive_error'):
             issue_counts.append('官方目录接口待重试：' + web['official_archive_error'][:160])

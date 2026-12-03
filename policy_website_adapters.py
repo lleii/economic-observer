@@ -3,11 +3,107 @@ from datetime import datetime
 import hashlib
 import json
 import math
+import re
 import time
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlsplit, parse_qs
 
 from bs4 import BeautifulSoup
 import requests
+
+
+def mnr_directory(html, year):
+    from crawl_policy_websites import stamp, DOCUMENT, allowed
+    soup = BeautifulSoup(html, 'html.parser')
+    total_match = re.search(r'找到相关结果约\s*(\d+)\s*条', soup.get_text(' ', strip=True))
+    if not total_match:
+        raise ValueError('历史目录未声明结果数量')
+    docs, read_rows = [], 0
+    for tr in soup.select('tr'):
+        cells = tr.find_all('td', recursive=False)
+        if len(cells) != 4:
+            continue
+        day = stamp(cells[-1].get_text(' ', strip=True))
+        anchor = next((a for a in cells[1].select('a[href]') if allowed(a['href'], ['mnr.gov.cn'])), None)
+        if not day or anchor is None:
+            continue
+        if not day.startswith(str(year)):
+            raise ValueError('历史目录返回的日期超出请求年份')
+        read_rows += 1
+        title = anchor.get_text(' ', strip=True)
+        if not DOCUMENT.search(title):
+            continue
+        issuer = ''
+        for cell in cells[1].select('td'):
+            if cell.get_text(strip=True) == '发布机构':
+                value = cell.find_next_sibling('td')
+                issuer = value.get_text(' ', strip=True) if value else ''
+        docs.append(dict(title=title, published=day, url=anchor['href'],
+                         number=cells[2].get_text(' ', strip=True), publisher=issuer or '历史发文机关待核'))
+    last = soup.select_one('a.last-page[href]')
+    total = int(total_match.group(1))
+    pages = max(1, math.ceil(total / 50))
+    if last and int(parse_qs(urlsplit(last['href']).query)['page'][0]) != pages:
+        raise ValueError('历史目录总数与尾页不一致')
+    return docs, total, pages, read_rows
+
+
+def harvest_mnr(root, agency, seconds):
+    from crawl_policy_websites import save
+    name = agency['name']
+    path = root / 'data/policy-web-checkpoints' / f'{name}.json'
+    record_path = root / 'data/policy-web-records' / f'{name}.json'
+    state = json.loads(path.read_text(encoding='utf-8'))
+    rows = {r['url']: r for r in json.loads(record_path.read_text(encoding='utf-8'))}
+    partitions = state.setdefault('official_archive_years', {})
+    deadline = time.monotonic() + seconds
+    selections = [(year, '168669') for year in range(2015, 2019)] + [(year, '216640') for year in range(2018, datetime.now().year + 1)]
+    try:
+        with requests.Session() as session:
+            session.headers['User-Agent'] = 'Mozilla/5.0 (compatible; EconResearchDaily/1.0; public-policy-index)'
+            for year, channel in selections:
+                part = partitions.setdefault(f'{year}@{channel}', dict(year=year, channel=channel, next_page=1, checked_pages=0, records=0, read_rows=0))
+                today = datetime.now().date().isoformat()
+                if year == datetime.now().year and part.get('directory_checked') and part.get('checked_at') != today:
+                    part.update(next_page=1, checked_pages=0, records=0, read_rows=0, directory_checked=False)
+                if part.get('directory_checked'):
+                    continue
+                while time.monotonic() < deadline:
+                    page = part['next_page']
+                    query = dict(channelid=channel, searchword=f"pubdate>='{year}-01-01' and pubdate<'{year+1}-01-01'", perpage=50, page=page)
+                    time.sleep(.4)
+                    response = session.get('https://search.mnr.gov.cn/was5/web/search', params=query, timeout=(6, 20))
+                    response.raise_for_status()
+                    docs, total, pages, read_rows = mnr_directory(response.content.decode('utf-8'), year)
+                    if total != part.get('total', total):
+                        raise ValueError('目录总数在遍历中变化，需重新核验')
+                    digest = hashlib.sha256(json.dumps(docs, sort_keys=True).encode()).hexdigest()
+                    if page > 1 and docs and digest == part.get('last_page_digest'):
+                        raise ValueError('历史检索重复返回同一页')
+                    if read_rows != min(50, max(0, total - (page - 1) * 50)):
+                        raise ValueError('历史检索分页条数不完整')
+                    for doc in docs:
+                        rows[doc['url']] = dict(doc, source=name, sources=[name], type='政策文件', source_rule='official_website',
+                                              verification='官网历史信息公开检索日期；目录已索引，原文链接未逐条核验')
+                    part.update(total=total, pages=pages, checked_pages=page, next_page=page + 1,
+                                read_rows=part['read_rows'] + read_rows, records=part['records'] + len(docs),
+                                last_page_digest=digest, checked_at=today,
+                                directory_checked=page >= pages and part['read_rows'] + read_rows == total)
+                    save(path, state)
+                    save(record_path, list(rows.values()))
+                    if part['directory_checked']:
+                        print(f'mnr/{year}/{channel}: checked {page} pages; {part["records"]} policy records', flush=True)
+                        break
+                if time.monotonic() >= deadline:
+                    break
+    except (requests.RequestException, ValueError, KeyError, TypeError) as error:
+        state['official_archive_error'] = str(error)
+    else:
+        state.pop('official_archive_error', None)
+    state.update(records=len(rows), year_2015=sum(r['published'].startswith('2015') for r in rows.values()),
+                 updated=datetime.now().astimezone().isoformat(), coverage_status='官方历史检索逐年核查中；完整性仍需核验')
+    save(path, state)
+    save(record_path, sorted(rows.values(), key=lambda r: r['published'], reverse=True))
+    return state
 
 
 def unit_directory(html, year):

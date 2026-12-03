@@ -14,7 +14,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parent
-POLICY = re.compile(r'政策|法规|规章|规范性文件|文件发布|公报|行政许可|政府信息公开|政务公开|通知公告|政策文件')
+POLICY = re.compile(r'政策|法规|规章|规范性文件|文件发布|公报|行政许可|政府信息公开|政务公开|通知公告|政策文件|^(?:通知|通报|决定|公告|函|意见|其他文件|总局令|信息公开目录历史数据)$')
 DOCUMENT = re.compile(r'关于|通知|办法|意见|规定|方案|条例|决定|细则|公告|令[（(第]|规划|指导|标准|批复|核准|名单|目录|清单|准则|规则|规程|制度|要点|计划|措施|指引')
 STAMP = re.compile(r'(?<!\d)(20\d{2})[年./-](\d{1,2})[月./-](\d{1,2})(?:日)?')
 FORMATS = ('.html', '.htm', '.shtml', '.shtm', '.jsp')
@@ -54,6 +54,12 @@ def pagination(soup, base):
             r'createPageHTML\s*\(\s*(\d+)\s*,\s*\d+\s*,\s*[\'"]([^\'"]+)[\'"]\s*,\s*[\'"]([^\'"]+)[\'"]', str(soup)):
         for page in range(1, int(total)):
             links.append(urljoin(base, f'{name}_{page}.{extension}'))
+    # MOT's public template emits the same static filenames with document.write.
+    scripts = '\n'.join(node.get_text() for node in soup.select('script:not([src])'))
+    count = re.search(r'\bvar\s+countPage\s*=\s*(\d+)', scripts)
+    if count and re.search(r'document\.write\([^\n]*index', scripts) and ('prevPage' in scripts or 'nextPage' in scripts):
+        for page in range(1, int(count.group(1))):
+            links.append(urljoin(base, f'index_{page}.html'))
     return links
 
 
@@ -85,6 +91,24 @@ def document_link(path, host=''):
     return path.endswith(FORMATS + ('.pdf',)) and not re.search(r'index(?:_\d+)?\.', path)
 
 
+def directory_date(anchor):
+    row = anchor.find_parent('li') or anchor.find_parent('tr')
+    if row is None:
+        return ''
+    text = row.get_text(' ', strip=True)
+    # A navigation wrapper containing multiple documents is not a dated row.
+    if len(STAMP.findall(text)) != 1:
+        return ''
+    return stamp(text)
+
+
+def directory_record(agency, title, url, day):
+    publisher = next((n for n in [agency['name']] + agency.get('predecessors', []) if n in title), '发文机关待核')
+    return dict(title=title, published=day, url=url, source=agency['name'], sources=[agency['name']],
+                publisher=publisher, type='政策解读' if re.search(r'解读|答记者问|问答', title) else '政策文件',
+                source_rule='official_website', verification='官网目录日期；目录已索引，政策全文尚未读取')
+
+
 def save(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix('.json.tmp')
@@ -104,6 +128,15 @@ def harvest(agency, seconds, page_budget, retry_network=False):
                      seen=[], errors={}, pages=0, channels=[], requires_adapter=[])
     records = {r['url']: r for r in json.loads(records_path.read_text(encoding='utf-8'))} if records_path.exists() else {}
     seen, queued = set(state['seen']), {x['url'] for x in state['pending']}
+    if state.get('directory_parser_revision', 0) < 1:
+        for channel in state['channels']:
+            if not re.search(r'(?:index[^/]*\.(?:s?html?|jsp)|/)$', urlsplit(channel).path):
+                continue
+            seen.discard(channel)
+            if channel not in queued:
+                state['pending'].append(dict(url=channel, kind='list', depth=0))
+                queued.add(channel)
+        state['directory_parser_revision'] = 1
     if agency['domains'][0] == 'pbc.gov.cn' and state.get('link_parser_revision', 0) < 2:
         for channel in state['channels']:
             seen.discard(channel)
@@ -142,7 +175,8 @@ def harvest(agency, seconds, page_budget, retry_network=False):
         session.headers['User-Agent'] = 'Mozilla/5.0 (compatible; EconResearchDaily/1.0; public-policy-index)'
         session.mount('https://', HTTPAdapter(max_retries=Retry(total=1, backoff_factor=1, status_forcelist=[429,502,503,504])))
         while state['pending'] and time.monotonic() < deadline and processed < page_budget:
-            state['pending'].sort(key=lambda t: (0 if t.get('listed', '').startswith('2015') or re.search(r'2015', t['url']) else 1 if t['kind'] == 'list' else 2))
+            state['pending'].sort(key=lambda t: (0 if t.get('listed', '').startswith('2015') or re.search(r'2015', t['url'])
+                                                 else .5 if t['kind'] == 'hub' else 1 if t['kind'] == 'list' else 2))
             task = state['pending'].pop(0)
             url, kind, depth = task['url'], task['kind'], task['depth']
             queued.discard(url)
@@ -221,14 +255,21 @@ def harvest(agency, seconds, page_budget, retry_network=False):
                     if not allowed(target, agency['domains']):
                         continue
                     path = urlsplit(target).path.lower()
-                    row = anchor.find_parent('li') or anchor.find_parent('tr')
-                    listed = stamp(row.get_text(' ', strip=True)) if row else ''
+                    listed = directory_date(anchor)
                     is_document = kind == 'list' and DOCUMENT.search(label) and len(label) >= 8 and document_link(path, urlsplit(target).hostname or '')
                     if is_document:
                         if not listed or listed >= '2015-01-01':
-                            enqueue(target, 'article', title=label, listed=listed)
+                            restricted = next((pattern for domain, pattern in agency.get('legacy_filters', {}).items()
+                                               if urlsplit(target).hostname == domain or (urlsplit(target).hostname or '').endswith('.' + domain)), None)
+                            if restricted and not re.search(restricted, label):
+                                continue
+                            if listed:
+                                key = canonical(target)
+                                records.setdefault(key, directory_record(agency, label, key, listed))
+                            else:
+                                enqueue(target, 'article', title=label, listed=listed)
                             found_articles += 1
-                    elif POLICY.search(label) and len(label) <= 45 and depth < 4:
+                    elif (POLICY.search(label) or re.fullmatch(r'20\d{2}', label) and '2015' <= label <= str(datetime.now().year)) and len(label) <= 45 and depth < 4:
                         enqueue(target, 'list', depth + 1)
                         if target not in state['channels']:
                             state['channels'].append(target)
@@ -269,6 +310,10 @@ def main():
         if agency['domains'][0] == 'mohurd.gov.cn':
             from policy_website_adapters import harvest_mohurd
             adapted = harvest_mohurd(ROOT, agency, args.seconds_per_agency)
+            states = [adapted if s['name'] == agency['name'] else s for s in states]
+        if agency['domains'][0] == 'mnr.gov.cn':
+            from policy_website_adapters import harvest_mnr
+            adapted = harvest_mnr(ROOT, agency, args.seconds_per_agency)
             states = [adapted if s['name'] == agency['name'] else s for s in states]
     path = ROOT / 'data/policy-web-progress.json'
     previous = {x['name']: x for x in json.loads(path.read_text(encoding='utf-8'))} if path.exists() else {}

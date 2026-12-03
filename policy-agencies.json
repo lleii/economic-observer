@@ -73,7 +73,9 @@
       "predecessors": [],
       "website_seeds": [
         "https://www.miit.gov.cn/",
-        "https://www.miit.gov.cn/zwgk/zcwj/"
+        "https://www.miit.gov.cn/zwgk/zcwj/",
+        "https://www.miit.gov.cn/search/wjfb.html",
+        "https://www.miit.gov.cn/search/zcwjk.html?category=183&p=&pg=&tpl=14&websiteid=110000000000000"
       ]
     },
     {
@@ -150,7 +152,8 @@
       ],
       "predecessors": [],
       "website_seeds": [
-        "https://www.mohrss.gov.cn/"
+        "https://www.mohrss.gov.cn/",
+        "https://search.mohrss.gov.cn/was5/web/search?channelid=226064&perpage=50"
       ]
     },
     {
@@ -164,7 +167,12 @@
         "国土资源部"
       ],
       "website_seeds": [
-        "https://www.mnr.gov.cn/"
+        "https://www.mnr.gov.cn/",
+        "https://g.mnr.gov.cn/",
+        "https://gi.mnr.gov.cn/",
+        "https://gk.mnr.gov.cn/zc/zxgfxwj/",
+        "https://g.mnr.gov.cn/gkml2016/659/674/index_3501.html",
+        "https://g.mnr.gov.cn/gkml2016/659/674/677/index_3501.html"
       ]
     },
     {
@@ -200,7 +208,11 @@
       ],
       "predecessors": [],
       "website_seeds": [
-        "https://www.mot.gov.cn/"
+        "https://www.mot.gov.cn/",
+        "https://xxgk.mot.gov.cn/zhengce/",
+        "https://xxgk.mot.gov.cn/gz/",
+        "https://xxgk.mot.gov.cn/xzgfxwj/",
+        "https://xxgk.mot.gov.cn/zhengce/qtwjlist.html"
       ]
     },
     {
@@ -211,7 +223,8 @@
       ],
       "predecessors": [],
       "website_seeds": [
-        "https://www.mwr.gov.cn/"
+        "https://www.mwr.gov.cn/",
+        "https://slqjd.mwr.gov.cn/slbgxxxcx/"
       ]
     },
     {
@@ -224,7 +237,8 @@
         "农业部"
       ],
       "website_seeds": [
-        "https://www.moa.gov.cn/"
+        "https://www.moa.gov.cn/",
+        "https://www.moa.gov.cn/nybgb/2015/"
       ]
     },
     {
@@ -295,10 +309,13 @@
         "chinasafety.gov.cn"
       ],
       "predecessors": [
-        "国家安全生产监督管理总局"
+        "国家安全生产监督管理总局",
+        "国家安全监管总局"
       ],
       "website_seeds": [
-        "https://www.mem.gov.cn/"
+        "https://www.mem.gov.cn/",
+        "https://www.mem.gov.cn/gk/gwgg/",
+        "https://www.mem.gov.cn/gk/gwgg/agwzlfl/gfxwj/2015/"
       ]
     },
     {

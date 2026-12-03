@@ -1,10 +1,33 @@
 import unittest
 from bs4 import BeautifulSoup
-from crawl_policy_websites import allowed, article_date, pagination, document_link
-from policy_website_adapters import unit_directory
+from crawl_policy_websites import allowed, article_date, pagination, document_link, directory_date, directory_record
+from policy_website_adapters import unit_directory, mnr_directory
 
 
 class WebsiteArchiveTests(unittest.TestCase):
+    def test_mnr_uses_directory_date_instead_of_migration_url_date(self):
+        html = '''<p>找到相关结果约1条</p><table><tr><td>2015-001</td><td>
+          <a href="http://g.mnr.gov.cn/201701/t20170123_1428943.html">国土资源部关于管理的通知</a>
+          <table><tr><td>发布机构</td><td>国土资源部</td></tr></table></td>
+          <td>国土资发〔2015〕1号</td><td>2015年05月15日</td></tr></table>'''
+        rows, total, pages, count = mnr_directory(html, 2015)
+        self.assertEqual((total, pages, count), (1, 1, 1))
+        self.assertEqual(rows[0]['published'], '2015-05-15')
+        self.assertEqual(rows[0]['publisher'], '国土资源部')
+        with self.assertRaises(ValueError):
+            mnr_directory(html, 2017)
+
+    def test_dated_directory_does_not_borrow_other_documents_date(self):
+        soup = BeautifulSoup('<li><a href="a.html">关于管理的通知</a><span>2015-03-01</span></li>', 'html.parser')
+        self.assertEqual(directory_date(soup.a), '2015-03-01')
+        soup = BeautifulSoup('<li><a href="a.html">关于管理的通知</a><span>2015-03-01</span><a href="b.html">其他通知</a><span>2026-03-01</span></li>', 'html.parser')
+        self.assertEqual(directory_date(soup.a), '')
+
+    def test_directory_keeps_historical_issuer_and_discloses_index_scope(self):
+        row = directory_record({'name': '自然资源部', 'predecessors': ['国土资源部']}, '国土资源部关于管理的通知', 'https://g.mnr.gov.cn/a.html', '2015-03-01')
+        self.assertEqual(row['publisher'], '国土资源部')
+        self.assertIn('全文尚未读取', row['verification'])
+
     def test_pbc_dated_index_is_document_but_channel_index_is_not(self):
         self.assertTrue(document_link('/zhengce/2026120308492568945/index.html'))
         self.assertFalse(document_link('/zhengce/125207/index.html'))
@@ -35,6 +58,11 @@ class WebsiteArchiveTests(unittest.TestCase):
         soup = BeautifulSoup('<script>createPageHTML(3,0,"index","html")</script>', 'html.parser')
         self.assertEqual(pagination(soup, 'https://www.moe.gov.cn/policies/index.html'),
                          ['https://www.moe.gov.cn/policies/index_1.html', 'https://www.moe.gov.cn/policies/index_2.html'])
+
+    def test_mot_declared_static_pagination(self):
+        soup = BeautifulSoup('<script>var countPage = 3; var prevPage=0; document.write("index" + "_" + prevPage + ".html");</script>', 'html.parser')
+        self.assertEqual(pagination(soup, 'https://xxgk.mot.gov.cn/gz/'),
+                         ['https://xxgk.mot.gov.cn/gz/index_1.html', 'https://xxgk.mot.gov.cn/gz/index_2.html'])
 
     def test_official_domain_boundaries(self):
         self.assertTrue(allowed('https://www.moe.gov.cn/a', ['moe.gov.cn']))
