@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>智能找政策｜经济观察</title><meta name="description" content="用自然语言从历年政策档案中寻找相关政策，查看匹配依据和官方原文。">
+<link rel="stylesheet" href="policy-search/style.css"></head>
+<body><header><div class="wrap"><a class="brand" href="index.html">经济观察</a><p>Economic Observatory · 政策与经济研究</p>
+<nav aria-label="主导航"><a href="index.html">每日阅读</a><a href="archive.html">历史归档</a><a href="policy-search.html" aria-current="page">智能找政策</a></nav></div></header>
+<main class="wrap"><div class="eyebrow">跨日期政策检索 · __POLICY_COUNT__ 条政策档案</div>
+<h1>说说你想找什么政策</h1><p class="intro">不用记住文件名。描述你的问题、研究主题或企业面临的情境，寻找意思相关的政策。</p>
+<form id="search-form"><label class="sr-only" for="policy-question">你的问题</label>
+<div class="query-row"><input id="policy-question" type="search" maxlength="400" placeholder="例如：企业把数据提供给别人使用，怎样保障收益和安全？" autocomplete="off" required><button id="search-submit" type="submit">智能找政策 <span aria-hidden="true">↗</span></button></div>
+<div class="filters"><label>检索方式 <select id="search-mode"><option value="semantic">语义理解</option><option value="keyword">关键词匹配</option></select></label><label>发布日期 <select id="search-year"><option value="">全部年份</option></select></label><label>机关 <select id="search-publisher"><option value="">全部机关</option></select></label></div></form>
+<div class="examples"><span>试着问</span><button type="button" data-query="工厂想用机器人替代重复劳动，有哪些支持政策？">工厂如何智能化改造</button><button type="button" data-query="企业把数据提供给别人使用，怎样保障收益和安全？">数据如何合规流通</button><button type="button" data-query="中小企业研发新产品可以获得哪些支持？">中小企业创新支持</button></div>
+<p class="privacy">语义模型在你的浏览器内运行，问题不会发送给第三方。首次使用需加载约 24 MB 模型及运行组件，后续可使用缓存。</p>
+<section class="search-output" aria-labelledby="results-heading"><div class="results-top"><h2 id="results-heading">相关政策</h2><span id="search-kind"></span></div>
+<p id="search-status" role="status" aria-live="polite">输入一个问题，开始检索历年政策。</p>
+<button id="retry-semantic" type="button" hidden>重试语义检索</button><div id="policy-results"></div></section>
+<aside class="scope"><h2>匹配依据来自哪里？</h2><p>统一检索五机关历史政策目录、各日期政策条目与最新采集数据，并合并重复链接。部分政策只有标题、机关、文号；有已存摘句时一并用于匹配。每条结果标明覆盖范围，条文、适用条件和现行效力请以官方原文为准。</p><p><a href="five-policy-coverage.html">查看历史档案覆盖范围 ↗</a><a href="govcn-policies.html">查看中国政府网最新政策 ↗</a></p></aside>
+</main><footer class="wrap">经济观察 · 搜索结果按相关性排序，相关性不代表政策适用结论。</footer>
+<script type="module" src="policy-search/search.js"></script></body></html>

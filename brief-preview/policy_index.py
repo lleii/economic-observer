@@ -1,0 +1,142 @@
+"""Unify policy directories and dated editions without executing archived HTML."""
+from collections import Counter
+from datetime import datetime, timezone
+import hashlib
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import shutil
+import unicodedata
+from urllib.parse import urlsplit, urlunsplit
+
+
+class Catalog(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.inside = False
+        self.parts = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'script' and dict(attrs).get('id') == 'policy-catalog-data':
+            self.inside = True
+
+    def handle_endtag(self, tag):
+        if tag == 'script':
+            self.inside = False
+
+    def handle_data(self, data):
+        if self.inside:
+            self.parts.append(data)
+
+
+def official(url):
+    try:
+        p = urlsplit(url)
+        return p.scheme in ('http', 'https') and not p.username and not p.password and (
+            p.hostname == 'gov.cn' or (p.hostname or '').endswith('.gov.cn'))
+    except ValueError:
+        return False
+
+
+def url_key(url):
+    p = urlsplit(url)
+    return p.hostname.lower(), p.path.rstrip('/'), p.query
+
+
+def clean(value):
+    return re.sub(r'\s+', ' ', str(value or '')).strip()
+
+
+def read(path):
+    return json.loads(path.read_text(encoding='utf-8-sig'))
+
+
+def collect(root):
+    rows = []
+    archive = root / 'site-archive/five-policy-coverage.html'
+    if archive.exists():
+        parser = Catalog()
+        parser.feed(archive.read_text(encoding='utf-8'))
+        rows.extend((x, '五机关历史政策档案', None) for x in json.loads(''.join(parser.parts))['documents'])
+    for name in ('govcn-policy-index.json', 'miit-policy-additions.json', 'candidates.json', 'items.json'):
+        path = root / 'data' / name
+        if path.exists():
+            rows.extend((x, name, None) for x in read(path) if official(x.get('url', '')))
+    for folder in ('reading-editions', 'editions'):
+        for path in sorted((root / folder).glob('*.json')):
+            issue = read(path)
+            items = issue.get('items', issue.get('selected', []) + issue.get('support', []))
+            rows.extend((x, '每日政策归档', issue.get('date')) for x in items if official(x.get('url', '')))
+
+    records, urls, titles = [], {}, {}
+    for row, origin, edition in rows:
+        title, url = clean(row.get('title')), clean(row.get('url'))
+        if not title or not official(url):
+            continue
+        day = clean(row.get('published'))
+        if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', day):
+            day = ''
+        normalized = re.sub(r'[\s《》「」“”"\u3000]+', '', unicodedata.normalize('NFKC', title))
+        title_key = (normalized, day)
+        key = url_key(url)
+        record = urls.get(key) or titles.get(title_key)
+        if record is None:
+            record = dict(id=hashlib.sha256((normalized + '|' + day).encode()).hexdigest()[:20],
+                          title=title, published=day, publisher='', number='', sources=[],
+                          urls=[], excerpts=[], editions=[], origins=[], keywords=[])
+            records.append(record)
+        urls[key] = record
+        titles[title_key] = record
+        if url not in record['urls']:
+            record['urls'].append(urlunsplit(urlsplit(url)._replace(fragment='')))
+        publisher = clean(row.get('publisher') or row.get('byline'))
+        if publisher and (not record['publisher'] or record['publisher'] == '中国政府网'):
+            record['publisher'] = publisher
+        number = clean(row.get('number') or row.get('document_number'))
+        if number:
+            record['number'] = number
+        sources = row.get('sources') or [row.get('source', '')]
+        for source in sources:
+            source = clean(source)
+            if source and source not in record['sources']:
+                record['sources'].append(source)
+        excerpt = clean(row.get('summary') or row.get('takeaway') or row.get('core'))
+        if excerpt and excerpt != '暂未提取' and excerpt not in record['excerpts']:
+            record['excerpts'].append(excerpt[:600])
+        if edition and edition not in record['editions']:
+            record['editions'].append(edition)
+        if origin not in record['origins']:
+            record['origins'].append(origin)
+        for keyword in row.get('tags', row.get('keywords', [])):
+            if keyword not in record['keywords']:
+                record['keywords'].append(keyword)
+    for record in records:
+        record['publisher'] = record['publisher'] or '、'.join(record['sources']) or '发文机关待核'
+        record['url'] = record['urls'][0]
+        record['excerpt'] = max(record.pop('excerpts'), key=len, default='')
+        record['scope'] = '标题、目录信息及已存摘句' if record['excerpt'] else '标题及目录信息'
+        record['text'] = '。'.join(filter(None, [record['title'], record['publisher'], record['number'],
+                                                ' '.join(record['keywords']), record['excerpt']]))[:1200]
+        record['text_hash'] = hashlib.sha256(record['text'].encode()).hexdigest()
+    records.sort(key=lambda x: (x['published'], x['title']), reverse=True)
+    if len({x['id'] for x in records}) != len(records):
+        raise ValueError('Duplicate policy identifiers')
+    return records
+
+
+def build(root, output):
+    records = collect(root)
+    assets = output / 'policy-search'
+    assets.mkdir(parents=True, exist_ok=True)
+    corpus_hash = hashlib.sha256(json.dumps([(r['id'], r['text_hash']) for r in records]).encode()).hexdigest()
+    payload = dict(version=1, corpus_hash=corpus_hash, updated=datetime.now(timezone.utc).isoformat(),
+                   count=len(records), records=records)
+    (assets / 'policies.json').write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    source = root / 'policy-search'
+    for name in ('search.js', 'semantic-worker.js', 'ranking.mjs', 'style.css'):
+        shutil.copyfile(source / name, assets / name)
+    template = (source / 'index.html').read_text(encoding='utf-8')
+    (output / 'policy-search.html').write_text(template.replace('__POLICY_COUNT__', f'{len(records):,}'), encoding='utf-8')
+    print(f'Unified {len(records)} policies; {sum(bool(r["excerpt"]) for r in records)} with stored excerpts')
+    return payload

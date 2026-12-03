@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import unicodedata
 from urllib.parse import urlsplit
+from policy_index import build as build_policy_index
 
 ROOT = Path(__file__).resolve().parent
 ANCHOR = re.compile(r"[a-z][a-z0-9-]*")
@@ -399,6 +400,7 @@ def main():
     build_govcn_catalog(args.output, style)
     build_reading(args.output, legacy)
     build_archive(args.output, style)
+    build_policy_index(ROOT.parent, args.output)
 
 
 def legacy_reading(issue):

@@ -23,6 +23,10 @@
 
 ## 构建与归档
 
+- 搜索栏的「智能找历年政策」连接 `policy-search.html`。构建时把五机关历史目录、各日期政策及最新候选数据合并去重为一个政策库，并用固定版本的中文 BGE 模型生成语义向量。浏览器本地编码问题，结合语义相似度和文本匹配排序，可按年份、机关筛选；不需要 API 密钥，也不会把问题发送给第三方。模型与运行库由网站自行托管。
+- 语义搜索当前检索标题、机关、文号和已经保存的摘句；未保存全文的政策会明确标为目录信息，不能据此声称条文匹配或现行有效。相关性排序不构成政策适用判断。模型加载失败时会明确回退为关键词匹配，并提供重试入口。
+- GitHub Pages 构建在原有步骤后运行 `python policy-search/build_semantic.py --output public`，复用 `.semantic-cache/` 中的模型和文本向量。新增或变化的政策自动进入下一次索引。手动构建语义搜索前安装 `requirements-search.txt`。
+
 - 历史日历和期号选择使用统一阅读布局。各期的原刊快照通过「查看原刊」入口保留。
 
 运行 `python brief-preview/build.py --issues editions --output public`，打开 `public/index.html`。Pages 工作流部署阅读期刊与不可覆盖的日期快照。历史采集数据保存在 `data/items.json`。具体步骤见 [部署指南](DEPLOY_GUIDE.md)。

@@ -29,6 +29,9 @@ on:
       - 'miit_policy.py'
       - 'sources.yaml'
       - 'source-policy.json'
+      - 'brief-preview/policy_index.py'
+      - 'policy-search/**'
+      - 'requirements-search.txt'
       - '.github/workflows/daily.yml'
 
 permissions: {}
@@ -112,6 +115,18 @@ jobs:
           mkdir -p public
           cp site-archive/*.html public/
           python brief-preview/build.py --issues editions --output public
+      - name: 安装中文语义索引运行组件
+        run: pip install -r requirements-search.txt
+      - name: 缓存语义模型及政策向量
+        uses: actions/cache@v4
+        with:
+          path: .semantic-cache
+          key: policy-semantic-bge-v1-${{ runner.os }}-${{ github.run_id }}
+          restore-keys: policy-semantic-bge-v1-${{ runner.os }}-
+      - name: 更新历年政策语义索引
+        run: python policy-search/build_semantic.py --output public
+      - name: 检查语义排序与筛选
+        run: node --test policy-search/ranking.test.mjs
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public

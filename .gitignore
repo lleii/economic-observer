@@ -4,6 +4,7 @@ __pycache__/
 *.pyc
 /.crawler-progress.json
 /.crawler-progress-*.tmp
+/.semantic-cache/
 
 /public/
 /index.html
