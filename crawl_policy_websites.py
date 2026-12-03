@@ -76,6 +76,15 @@ def article_date(soup, url, listed=''):
     return '', '缺少可核日期'
 
 
+def document_link(path, host=''):
+    # PBC uses /YYYYMMDD.../index.html for documents as well as index.html for channels.
+    if re.search(r'/20\d{6}\d*/index\.html?$', path):
+        return True
+    if (host == 'pbc.gov.cn' or host.endswith('.pbc.gov.cn')) and re.search(r'/(?:\d{7,}|[a-f0-9]{32})/index\.html?$', path):
+        return True
+    return path.endswith(FORMATS + ('.pdf',)) and not re.search(r'index(?:_\d+)?\.', path)
+
+
 def save(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     temporary = path.with_suffix('.json.tmp')
@@ -95,6 +104,18 @@ def harvest(agency, seconds, page_budget, retry_network=False):
                      seen=[], errors={}, pages=0, channels=[], requires_adapter=[])
     records = {r['url']: r for r in json.loads(records_path.read_text(encoding='utf-8'))} if records_path.exists() else {}
     seen, queued = set(state['seen']), {x['url'] for x in state['pending']}
+    if agency['domains'][0] == 'pbc.gov.cn' and state.get('link_parser_revision', 0) < 2:
+        for channel in state['channels']:
+            seen.discard(channel)
+            if channel not in queued:
+                state['pending'].append(dict(url=channel, kind='list', depth=0))
+                queued.add(channel)
+        state['link_parser_revision'] = 2
+    # New archive entry points must be applied to existing checkpoints too.
+    for seed in agency['website_seeds']:
+        if seed not in seen and seed not in queued:
+            state['pending'].append(dict(url=seed, kind='hub' if urlsplit(seed).path in ('', '/') else 'list', depth=0))
+            queued.add(seed)
     if retry_network:
         for failed, reason in list(state['errors'].items()):
             if re.search(r'NameResolutionError|Read timed out|Network is unreachable|502|Temporary failure', reason):
@@ -136,10 +157,12 @@ def harvest(agency, seconds, page_budget, retry_network=False):
                 if not allowed(response.url, agency['domains']):
                     raise ValueError('跳转离开批准的官网域名')
                 if 'application/pdf' in response.headers.get('Content-Type', ''):
-                    if task.get('listed', '') >= '2015-01-01' and task.get('title'):
-                        records[url] = dict(title=task['title'], published=task['listed'], url=url, source=name,
+                    # Upload paths often contain migration dates; PDF policy dates need a dated directory row.
+                    published, basis = task.get('listed', ''), '官网目录日期'
+                    if published >= '2015-01-01' and task.get('title'):
+                        records[url] = dict(title=task['title'], published=published, url=url, source=name,
                                             sources=[name], publisher=name, type='政策文件', source_rule='official_website',
-                                            verification='官网目录日期；PDF全文尚未提取')
+                                            verification=basis + '；PDF全文尚未提取')
                     response.close()
                     continue
                 raw = bytearray()
@@ -200,8 +223,8 @@ def harvest(agency, seconds, page_budget, retry_network=False):
                     path = urlsplit(target).path.lower()
                     row = anchor.find_parent('li') or anchor.find_parent('tr')
                     listed = stamp(row.get_text(' ', strip=True)) if row else ''
-                    is_document = kind == 'list' and DOCUMENT.search(label) and len(label) >= 8 and not re.search(r'index(?:_\d+)?\.', path)
-                    if is_document and (path.endswith(FORMATS) or path.endswith('.pdf')):
+                    is_document = kind == 'list' and DOCUMENT.search(label) and len(label) >= 8 and document_link(path, urlsplit(target).hostname or '')
+                    if is_document:
                         if not listed or listed >= '2015-01-01':
                             enqueue(target, 'article', title=label, listed=listed)
                             found_articles += 1
@@ -242,6 +265,11 @@ def main():
     selected = [a for a in agencies if not args.only or a['name'] in args.only]
     with ThreadPoolExecutor(max_workers=6) as pool:
         states = list(pool.map(lambda a: harvest(a, args.seconds_per_agency, args.pages_per_agency, args.retry_network_errors), selected))
+    for agency in selected:
+        if agency['domains'][0] == 'mohurd.gov.cn':
+            from policy_website_adapters import harvest_mohurd
+            adapted = harvest_mohurd(ROOT, agency, args.seconds_per_agency)
+            states = [adapted if s['name'] == agency['name'] else s for s in states]
     path = ROOT / 'data/policy-web-progress.json'
     previous = {x['name']: x for x in json.loads(path.read_text(encoding='utf-8'))} if path.exists() else {}
     previous.update({x['name']: x for x in states})

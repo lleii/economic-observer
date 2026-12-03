@@ -37,6 +37,7 @@ on:
       - 'miit_policy.py'
       - 'backfill_policies.py'
       - 'crawl_policy_websites.py'
+      - 'policy_website_adapters.py'
       - 'data/policy-web-*/**'
       - 'data/policy-history-*.json'
       - 'sources.yaml'
