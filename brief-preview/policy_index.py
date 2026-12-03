@@ -64,6 +64,8 @@ def collect(root):
         path = root / 'data' / name
         if path.exists():
             rows.extend((x, name, None) for x in read(path) if official(x.get('url', '')))
+    for path in sorted((root / 'data/policy-web-records').glob('*.json')):
+        rows.extend((x, '部门官网历史栏目', None) for x in read(path) if official(x.get('url', '')))
     for folder in ('reading-editions', 'editions'):
         for path in sorted((root / folder).glob('*.json')):
             issue = read(path)
@@ -141,11 +143,15 @@ def build(root, output):
         empty = [k.split('/')[-1] for k, v in completed.items() if not v['records']]
         state = '有失败年份待重试' if failures else '已检查文件库目录' if completed else '尚未完成目录补录'
         agencies.append(dict(agency, records=len(matches), checked_years=len(completed), empty_years=empty, errors=failures))
+        web_path = root / 'data/policy-web-checkpoints' / f'{name}.json'
+        web = read(web_path) if web_path.exists() else {}
+        website_state = web.get('coverage_status', '官网历史栏目尚未完成检查')
+        website_summary = f'官网补采：{web.get("records", 0)} 条；2015年：{web.get("year_2015", 0)} 条；待检查分页：{web.get("pending_count", 0)}；{website_state}'
         cards.append('<article class="result"><h2>' + escape(name) + '</h2><p>统一库记录：' + str(len(matches)) +
-                     ' 条 · 已检查 ' + str(len(completed)) + ' 个年份 · ' + state + '</p><p>目录返回零条的年份：' +
+                     ' 条 · 已检查 ' + str(len(completed)) + ' 个年份 · ' + state + '</p><p>' + escape(website_summary) + '</p><p>目录返回零条的年份：' +
                      escape('、'.join(empty) or '无／尚未检查') + '</p>' +
                      ('<p>失败详情：' + escape(str(failures)) + '</p>' if failures else '') + '</article>')
-    coverage = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>26个组成部门政策覆盖｜经济观察</title><link rel="stylesheet" href="policy-search/style.css"><main class="wrap"><a href="policy-search.html">返回智能政策搜索</a><h1>国务院26个组成部门</h1><p>按2015年起逐年检查官方文件库目录。零条表示目录没有返回记录，不表示该部门没有政策；目录覆盖与政策全文核验各自标明。</p><p><a href="' + escape(registry.get('source', ''), quote=True) + '">部门名单依据：国发〔2023〕5号</a></p>' + ''.join(cards) + '</main></html>'
+    coverage = '<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>26个组成部门政策覆盖｜经济观察</title><link rel="stylesheet" href="policy-search/style.css"><main class="wrap"><a href="policy-search.html">返回智能政策搜索</a><h1>国务院26个组成部门</h1><p>验收目标：每个部门的政策追溯至2015年，并核查前身机构档案。文件库目录检查、官网补采和全文核验分别列示；文件库查完不等于官网历史覆盖完成。</p><p><a href="' + escape(registry.get('source', ''), quote=True) + '">部门名单依据：国发〔2023〕5号</a></p>' + ''.join(cards) + '</main></html>'
     (output / 'policy-agencies.html').write_text(coverage, encoding='utf-8')
     assets = output / 'policy-search'
     assets.mkdir(parents=True, exist_ok=True)

@@ -11,6 +11,10 @@ on:
         description: 补录2015年以来的26个组成部门及已有来源政策目录
         type: boolean
         default: false
+      websites:
+        description: 按26个部门官网补采2015年以来历史政策
+        type: boolean
+        default: false
   schedule:
     # UTC 23:00 = 北京时间次日 07:00
     - cron: '0 23 * * *'
@@ -32,6 +36,8 @@ on:
       - 'govcn_policy.py'
       - 'miit_policy.py'
       - 'backfill_policies.py'
+      - 'crawl_policy_websites.py'
+      - 'data/policy-web-*/**'
       - 'data/policy-history-*.json'
       - 'sources.yaml'
       - 'policy-agencies.json'
@@ -49,7 +55,7 @@ concurrency:
 
 jobs:
   collect:
-    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.collect == true || inputs.backfill == true)
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.collect == true || inputs.backfill == true || inputs.websites == true)
     runs-on: ubuntu-latest
     timeout-minutes: 90
     outputs:
@@ -90,6 +96,25 @@ jobs:
         run: |
           echo "Historical backfill incomplete; checkpoint saved for retry."
           exit 1
+      - name: 按部门官网补采2015年以来政策
+        if: github.event_name == 'schedule' || inputs.websites == true
+        run: |
+          if [ "${{ inputs.websites }}" = "true" ]; then
+            python crawl_policy_websites.py --seconds-per-agency 180
+          else
+            python crawl_policy_websites.py --seconds-per-agency 45
+          fi
+      - name: 保存官网补采及未完成项目
+        if: github.event_name == 'schedule' || inputs.websites == true
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/policy-web-*
+          if ! git diff --cached --quiet; then
+            git commit -m "Index official department policy archives with explicit coverage gaps"
+            git pull --rebase
+            git push
+          fi
       - name: 更新待审候选材料
         run: python main.py --candidate-pool --days 30
       - name: 生成今日阅读
