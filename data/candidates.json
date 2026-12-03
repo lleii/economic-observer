@@ -372,6 +372,22 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "成本下行技术迭代，新型储能迈向新周期",
+    "published": "2026-12-03",
+    "source": "经济日报",
+    "byline": "经济日报新闻客户端",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261203_3319011.shtml",
+    "tags": [
+      "企业创新",
+      "算力"
+    ],
+    "type": "新闻动态",
+    "summary": "随着AIDC算力配套、风光大基地、风储光储一体化等新场景不断涌现，落后产能加速出清，行业正走向集约化高质量发展。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "并购审查将设绿色通道，集成电路、商业航天等新赛道受益",
     "published": "2026-12-03",
     "source": "经济日报",
@@ -383,6 +399,23 @@
     ],
     "type": "新闻动态",
     "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "央行将进一步完善人工智能企业融资支持体系",
+    "published": "2026-12-03",
+    "source": "经济日报",
+    "byline": "经济日报新闻客户端",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261203_3319009.shtml",
+    "tags": [
+      "人工智能",
+      "企业创新",
+      "产业经济"
+    ],
+    "type": "新闻动态",
+    "summary": "稳妥推进人工智能在金融领域的应用，包括在辅助开展货币政策形势分析，金融风险识别，金融监管服务等领域的应用。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -501,6 +534,22 @@
     ],
     "type": "新闻动态",
     "summary": "各地立足“土特产”，强龙头、补链条、兴业态，农业产业强镇、现代农业产业园、优势特色产业集群项目梯次推进。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "从“跨城”到“同城”，成都都市圈建设提速",
+    "published": "2026-12-03",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/03/content_30194376.html",
+    "tags": [
+      "供应链",
+      "产业链"
+    ],
+    "type": "新闻动态",
+    "summary": "目前，成都都市圈产业协同模式已培育形成新型显示、轨道交通、航空装备、新能源汽车等9条重点产业链，产业总规模突破1.2万亿元。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -733,6 +782,24 @@
     ],
     "type": "新闻动态",
     "summary": "《咬文嚼字》主编黄安靖分析，人工智能正在快速推动产业创新和变革，正在深刻改变人类的生产生活甚至思维方式。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "2026“人工智能+”产业生态大会聚焦培育规模应用新范式",
+    "published": "2026-12-03",
+    "source": "经济日报",
+    "byline": "经济日报新闻客户端",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261203_3319013.shtml",
+    "tags": [
+      "人工智能",
+      "智能经济",
+      "算力",
+      "数字经济"
+    ],
+    "type": "新闻动态",
+    "summary": "中国互联网协会理事长、世界数据组织秘书长杨杰指出，互联网正加速迈向智能互联网新阶段，数据、算力、模型、智能体、终端、网络深度协同，推动智能经济加快成型。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
