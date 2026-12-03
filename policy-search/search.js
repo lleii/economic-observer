@@ -19,7 +19,7 @@ async function loadCorpus() {
     for (const value of [...new Set(corpus.records.map(x => x.published.slice(0, 4)).filter(Boolean))].sort().reverse()) {
       year.add(new Option(value + ' 年', value));
     }
-    for (const value of [...new Set(corpus.records.flatMap(x => x.sources))].filter(Boolean).sort()) {
+    for (const value of [...new Set([...corpus.records.flatMap(x => x.sources), ...(corpus.agencies || []).map(x => x.name)])].filter(Boolean).sort()) {
       publisher.add(new Option(value, value));
     }
     return corpus;

@@ -8,7 +8,7 @@ on:
         type: boolean
         default: false
       backfill:
-        description: 补录2015年以来的机关政策目录（含国家知识产权局）
+        description: 补录2015年以来的26个组成部门及已有来源政策目录
         type: boolean
         default: false
   schedule:
@@ -34,6 +34,7 @@ on:
       - 'backfill_policies.py'
       - 'data/policy-history-*.json'
       - 'sources.yaml'
+      - 'policy-agencies.json'
       - 'source-policy.json'
       - 'brief-preview/policy_index.py'
       - 'policy-search/**'
@@ -50,7 +51,7 @@ jobs:
   collect:
     if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.collect == true || inputs.backfill == true)
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 90
     outputs:
       commit: ${{ steps.save.outputs.commit }}
     concurrency:

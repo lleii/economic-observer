@@ -91,7 +91,9 @@ def inspect(session, item, tagging):
         paragraphs = [line for line in paragraphs if len(line) >= 20]
         if item.get('source_rule') in ('miit_library', 'department_library'):
             agency = item['source']
-            enriched['department_verified'] = agency in item.get('publisher', '') or department_signature(body, agency)
+            aliases = {'人力资源和社会保障部': ('人力资源社会保障部',), '国家卫生健康委员会': ('国家卫生健康委', '国家卫健委'), '国家民族事务委员会': ('国家民委',)}
+            names = (agency, *aliases.get(agency, ()))
+            enriched['department_verified'] = any(name in item.get('publisher', '') or department_signature(body, name) for name in names)
         enriched.update(detail_status='原文已核验', tags=tagging(item['title'], paragraphs), summary=summarize(paragraphs),
                         evidence_status='正文已提取' if paragraphs else '正文待核')
     except (requests.RequestException, ValueError) as error:

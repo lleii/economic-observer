@@ -12,7 +12,7 @@ from urllib3.util.retry import Retry
 from miit_policy import read_department_index
 
 ROOT = Path(__file__).resolve().parent
-AGENCIES = ('中央网信办', '工业和信息化部', '国家发展改革委', '市场监管总局', '国家知识产权局')
+AGENCIES = tuple(dict.fromkeys([a['name'] for a in json.loads((ROOT / 'policy-agencies.json').read_text(encoding='utf-8'))['agencies']] + ['中央网信办', '市场监管总局', '国家知识产权局']))
 
 
 def write(path, value):
@@ -33,7 +33,7 @@ def main():
     progress = ROOT / 'data/policy-history-progress.json'
     records = {r['url']: r for r in json.loads(output.read_text(encoding='utf-8'))} if output.exists() else {}
     state = json.loads(progress.read_text(encoding='utf-8')) if progress.exists() else {'completed': {}, 'errors': {}}
-    state.update(updated=now.isoformat(), from_year=args.from_year, through_year=now.year,
+    state.update(updated=now.isoformat(), from_year=args.from_year, through_year=now.year, agencies=list(AGENCIES),
                  scope='国务院政策文件库机关分类目录；不表示已读取全部政策全文')
     with requests.Session() as session:
         session.headers['User-Agent'] = 'Mozilla/5.0 (compatible; EconResearchDaily/1.0)'

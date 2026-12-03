@@ -1,0 +1,111 @@
+{
+  "scope": "国务院26个组成部门",
+  "source": "https://app.www.gov.cn/govdata/gov/202303/20/498124/article.html",
+  "from_year": 2015,
+  "agencies": [
+    {
+      "name": "外交部",
+      "library_name": "外交部"
+    },
+    {
+      "name": "国防部",
+      "library_name": "国防部"
+    },
+    {
+      "name": "国家发展改革委",
+      "library_name": "国家发展和改革委员会"
+    },
+    {
+      "name": "教育部",
+      "library_name": "教育部"
+    },
+    {
+      "name": "科学技术部",
+      "library_name": "科学技术部"
+    },
+    {
+      "name": "工业和信息化部",
+      "library_name": "工业和信息化部"
+    },
+    {
+      "name": "国家民族事务委员会",
+      "library_name": "国家民族事务委员会"
+    },
+    {
+      "name": "公安部",
+      "library_name": "公安部"
+    },
+    {
+      "name": "国家安全部",
+      "library_name": "国家安全部"
+    },
+    {
+      "name": "民政部",
+      "library_name": "民政部"
+    },
+    {
+      "name": "司法部",
+      "library_name": "司法部"
+    },
+    {
+      "name": "财政部",
+      "library_name": "财政部"
+    },
+    {
+      "name": "人力资源和社会保障部",
+      "library_name": "人力资源和社会保障部"
+    },
+    {
+      "name": "自然资源部",
+      "library_name": "自然资源部"
+    },
+    {
+      "name": "生态环境部",
+      "library_name": "生态环境部"
+    },
+    {
+      "name": "住房和城乡建设部",
+      "library_name": "住房和城乡建设部"
+    },
+    {
+      "name": "交通运输部",
+      "library_name": "交通运输部"
+    },
+    {
+      "name": "水利部",
+      "library_name": "水利部"
+    },
+    {
+      "name": "农业农村部",
+      "library_name": "农业农村部"
+    },
+    {
+      "name": "商务部",
+      "library_name": "商务部"
+    },
+    {
+      "name": "文化和旅游部",
+      "library_name": "文化和旅游部"
+    },
+    {
+      "name": "国家卫生健康委员会",
+      "library_name": "国家卫生健康委员会"
+    },
+    {
+      "name": "退役军人事务部",
+      "library_name": "退役军人事务部"
+    },
+    {
+      "name": "应急管理部",
+      "library_name": "应急管理部"
+    },
+    {
+      "name": "中国人民银行",
+      "library_name": "中国人民银行"
+    },
+    {
+      "name": "审计署",
+      "library_name": "审计署"
+    }
+  ]
+}

@@ -62,6 +62,127 @@ sources:
     department_library: true
     type: 政策文件
 
+  - name: 外交部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 国防部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 教育部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 科学技术部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 国家民族事务委员会
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 公安部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 国家安全部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 民政部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 司法部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 财政部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 人力资源和社会保障部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 自然资源部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 生态环境部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 住房和城乡建设部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 交通运输部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 水利部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 农业农村部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 商务部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 文化和旅游部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 国家卫生健康委员会
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 退役军人事务部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 应急管理部
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 中国人民银行
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+  - name: 审计署
+    url: https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary
+    domain: gov.cn
+    department_library: true
+    type: 政策文件
+
 topics:
   数字经济: [数字经济, 数智经济, 智能经济, 数字产业, 数字贸易]
   数据要素: [数据要素, 数据产权, 数据交易, 数据流通, 公共数据, 数据资源, 高质量数据集, 数据集]
