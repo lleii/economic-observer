@@ -36,7 +36,7 @@ def main():
                     raise ValueError('page exceeded diagnostic size limit')
             filename = hashlib.sha256(url.encode()).hexdigest()[:16] + '.html'
             (args.output / filename).write_bytes(raw)
-            soup = BeautifulSoup(raw, 'html.parser')
+            soup = BeautifulSoup(bytes(raw), 'html.parser')
             item.update(file=filename, anchors=len(soup.select('a[href]')),
                         scripts=[s.get('src') for s in soup.select('script[src]')],
                         frames=[s.get('src') for s in soup.select('iframe[src]')])
