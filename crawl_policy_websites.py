@@ -14,8 +14,8 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parent
-POLICY = re.compile(r'政策|法规|规章|规范性文件|文件发布|公报|行政许可|政府信息公开|政务公开|通知公告|政策文件|^(?:通知|通报|决定|公告|函|意见|其他文件|总局令|信息公开目录历史数据)$')
-DOCUMENT = re.compile(r'关于|通知|办法|意见|规定|方案|条例|决定|细则|公告|令[（(第]|规划|指导|标准|批复|核准|名单|目录|清单|准则|规则|规程|制度|要点|计划|措施|指引')
+POLICY = re.compile(r'政策|法规|规章|规范性文件|文件发布|公报|行政许可|政府信息公开|政务公开|通知公告|政策文件|^(?:通知|通报|决定|公告|函|意见|其他文件|总局令|白皮书|信息公开目录历史数据)$')
+DOCUMENT = re.compile(r'关于|通知|办法|意见|规定|方案|条例|决定|细则|公告|令[（(第]|规划|指导|标准|批复|核准|名单|目录|清单|准则|规则|规程|制度|要点|计划|措施|指引|战略|白皮书')
 STAMP = re.compile(r'(?<!\d)(20\d{2})[年./-](\d{1,2})[月./-](\d{1,2})(?:日)?')
 FORMATS = ('.html', '.htm', '.shtml', '.shtm', '.jsp')
 
@@ -126,7 +126,7 @@ def harvest(agency, seconds, page_budget, retry_network=False):
         seeds = agency['website_seeds'] + [f'https://www.{d}/' for d in agency['domains'][1:]]
         state = dict(name=name, pending=[dict(url=u, kind='hub' if urlsplit(u).path in ('', '/') else 'list', depth=0) for u in seeds],
                      seen=[], errors={}, pages=0, channels=[], requires_adapter=[])
-    records = {r['url']: r for r in json.loads(records_path.read_text(encoding='utf-8'))} if records_path.exists() else {}
+    records = {r.get('document_key', r['url']): r for r in json.loads(records_path.read_text(encoding='utf-8'))} if records_path.exists() else {}
     seen, queued = set(state['seen']), {x['url'] for x in state['pending']}
     if state.get('directory_parser_revision', 0) < 1:
         for channel in state['channels']:
@@ -214,6 +214,9 @@ def harvest(agency, seconds, page_budget, retry_network=False):
                 if re.search(r'验证码|访问验证|安全验证|访问过于频繁', soup.get_text(' ', strip=True)[:1800]):
                     raise ValueError('官网验证或访问限制，未绕过')
                 state['pages'] += 1
+                declared_title = soup.select_one('meta[name="ArticleTitle"], meta[name="articletitle"]')
+                if declared_title and DOCUMENT.search(declared_title.get('content', '')):
+                    kind = 'article'
                 if kind == 'article':
                     title_node = soup.select_one('meta[name="ArticleTitle"], meta[name="articletitle"], h1, .article h2, #title')
                     title = (title_node.get('content') or title_node.get_text(' ', strip=True)) if title_node else task.get('title', '')
@@ -226,7 +229,10 @@ def harvest(agency, seconds, page_budget, retry_network=False):
                         if restricted and not re.search(restricted, title):
                             continue
                         publisher = next((n for n in agency.get('predecessors', []) if n in title), '')
-                        publisher = publisher or ('历史发文机关待核' if published < '2018-01-01' and agency.get('predecessors') else name)
+                        declared_source = soup.select_one('meta[name="ContentSource"], meta[name="contentsource"]')
+                        if not publisher and declared_source and declared_source.get('content', '').strip() in [name] + agency.get('predecessors', []):
+                            publisher = declared_source['content'].strip()
+                        publisher = publisher or ('历史发文机关待核' if published < '2018-01-01' and agency.get('predecessors') else '发文机关待核')
                         records[url] = dict(title=title, published=published, url=url, source=name, sources=[name],
                                             publisher=publisher, type='政策解读' if re.search(r'解读|答记者问|问答', title) else '政策文件', source_rule='official_website',
                                             verification=basis + '；已读取官网页面，未声明全文或效力核验')
@@ -315,10 +321,15 @@ def main():
             from policy_website_adapters import harvest_mnr
             adapted = harvest_mnr(ROOT, agency, args.seconds_per_agency)
             states = [adapted if s['name'] == agency['name'] else s for s in states]
+        if agency['domains'][0] == 'miit.gov.cn':
+            from policy_website_adapters import harvest_miit
+            adapted = harvest_miit(ROOT, agency, args.seconds_per_agency)
+            states = [adapted if s['name'] == agency['name'] else s for s in states]
     path = ROOT / 'data/policy-web-progress.json'
     previous = {x['name']: x for x in json.loads(path.read_text(encoding='utf-8'))} if path.exists() else {}
     previous.update({x['name']: x for x in states})
-    save(path, [previous[a['name']] for a in agencies if a['name'] in previous])
+    fields = ('name','updated','pages','records','year_2015','pending_count','coverage_status','official_archive_years','official_archive_error')
+    save(path, [{k: previous[a['name']][k] for k in fields if k in previous[a['name']]} for a in agencies if a['name'] in previous])
 
 
 if __name__ == '__main__':

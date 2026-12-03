@@ -23,7 +23,11 @@
       ],
       "predecessors": [],
       "website_seeds": [
-        "https://www.mod.gov.cn/"
+        "https://www.mod.gov.cn/",
+        "http://www.mod.gov.cn/",
+        "http://www.mod.gov.cn/gfbw/fgwx/index.html",
+        "http://www.mod.gov.cn/gfbw/fgwx/flfg/index.html",
+        "http://www.mod.gov.cn/gfbw/fgwx/bps/index.html"
       ]
     },
     {
@@ -86,7 +90,12 @@
       ],
       "predecessors": [],
       "website_seeds": [
-        "https://www.neac.gov.cn/"
+        "https://www.neac.gov.cn/",
+        "https://www.neac.gov.cn/seac/xxgk/zcfb/index.shtml",
+        "https://www.neac.gov.cn/seac/xxgk/tzgsgg/index.shtml",
+        "https://www.neac.gov.cn/seac/xxgk/tzgsgg/index_9.shtml",
+        "https://www.neac.gov.cn/seac/xxgk/tzgg/index.shtml",
+        "https://www.neac.gov.cn/seac/c103593/xxgk_gzlist.shtml"
       ]
     },
     {
@@ -295,7 +304,9 @@
       ],
       "website_seeds": [
         "https://www.mva.gov.cn/",
-        "https://www.mca.gov.cn/"
+        "https://www.mca.gov.cn/",
+        "https://www.mva.gov.cn/fuwu/xxfw/jxaz/jdlx/",
+        "https://www.mva.gov.cn/fuwu/xxfw/jxaz/jdlx/201807/t20180719_13348.html"
       ],
       "legacy_filters": {
         "mca.gov.cn": "优抚|退役|安置|抚恤|军休|军人|烈士|拥军"

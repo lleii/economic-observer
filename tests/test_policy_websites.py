@@ -1,10 +1,43 @@
 import unittest
 from bs4 import BeautifulSoup
 from crawl_policy_websites import allowed, article_date, pagination, document_link, directory_date, directory_record
-from policy_website_adapters import unit_directory, mnr_directory
+from policy_website_adapters import unit_directory, mnr_directory, miit_result
+from collect_policy_gazettes import toc_entries, signature_date, regulation_date
+from collect_gov_gazettes import promulgation_date, title_agencies
 
 
 class WebsiteArchiveTests(unittest.TestCase):
+    def test_gov_gazette_uses_signature_not_approval_or_effective_date(self):
+        soup=BeautifulSoup('<div><p>2015年11月6日批准，自2016年3月1日起施行。</p><p style="text-align:right">部长 王毅 2015年11月19日</p></div>','html.parser')
+        self.assertEqual(promulgation_date(soup.div),'2015-11-19')
+
+    def test_gov_gazette_issuer_matches_title_prefix_not_policy_subject(self):
+        a={'name':'人力资源和社会保障部','library_name':'人力资源和社会保障部','domains':['mohrss.gov.cn']}
+        self.assertEqual(title_agencies('人力资源社会保障部关于管理的通知',[a])[0],[a['name']])
+        self.assertEqual(title_agencies('财政部关于人力资源社会保障部预算的通知',[a])[0],[])
+
+    def test_regulation_uses_promulgation_instead_of_effective_date(self):
+        self.assertEqual(regulation_date('领事认证办法（2015年11月19日中华人民共和国外交部令第2号公布，自2016年3月1日起施行）', '领事认证办法','外交部'),'2015-11-19')
+
+    def test_miit_timestamp_and_grouped_results_use_official_date(self):
+        payload = {'code':'200','success':True,'data':{'searchResult':{'total':1,'dataResults':[
+            {'groupData':[{'pkValue':'abc','data':{'title':'工业和信息化部关于管理的通知',
+              'url':'/art/2020/policy.html','createdate':'0','deploytime':'1451552260000'}}]}]}}}
+        rows,total,count=miit_result(payload,2015)
+        self.assertEqual((total,count),(1,1))
+        self.assertEqual(rows[0]['published'],'2015-12-31')
+        with self.assertRaises(ValueError):
+            miit_result(payload,2020)
+
+    def test_gazette_date_requires_unique_issuer_signature(self):
+        self.assertEqual(signature_date('正文提到2015年1月1日\n农业部\n2015年7月31日'), '2015-07-31')
+        self.assertEqual(signature_date('农业部2015年7月31日\n农业部2015年8月1日'), '')
+        self.assertEqual(signature_date('2015年1月1日'), '')
+
+    def test_wrapped_gazette_toc_keeps_title_and_printed_page(self):
+        rows = toc_entries(['农业部关于印发管理办法', '的通知 ／14'])
+        self.assertEqual(rows, [{'title': '农业部关于印发管理办法的通知', 'page': 14}])
+
     def test_mnr_uses_directory_date_instead_of_migration_url_date(self):
         html = '''<p>找到相关结果约1条</p><table><tr><td>2015-001</td><td>
           <a href="http://g.mnr.gov.cn/201701/t20170123_1428943.html">国土资源部关于管理的通知</a>

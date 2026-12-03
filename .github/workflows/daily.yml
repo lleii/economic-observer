@@ -38,6 +38,12 @@ on:
       - 'backfill_policies.py'
       - 'crawl_policy_websites.py'
       - 'policy_website_adapters.py'
+      - 'collect_policy_gazettes.py'
+      - 'collect_gov_gazettes.py'
+      - 'policy-gazettes.json'
+      - 'data/policy-gazette-progress.json'
+      - 'data/policy-gov-gazette-*.json'
+      - 'requirements.txt'
       - 'data/policy-web-*/**'
       - 'data/policy-history-*.json'
       - 'sources.yaml'
@@ -105,12 +111,25 @@ jobs:
           else
             python crawl_policy_websites.py --seconds-per-agency 45 --retry-network-errors
           fi
+      - name: 补录可核验的官方公报政策
+        if: github.event_name == 'schedule' || inputs.websites == true
+        run: python collect_policy_gazettes.py
+      - name: 从国务院公报补充部门历史政策
+        if: github.event_name == 'schedule' || inputs.websites == true
+        run: |
+          if [ "${{ inputs.websites }}" = "true" ]; then
+            python collect_gov_gazettes.py --seconds 180
+          else
+            python collect_gov_gazettes.py --seconds 45
+          fi
       - name: 保存官网补采及未完成项目
         if: github.event_name == 'schedule' || inputs.websites == true
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add data/policy-web-*
+          if [ -f data/policy-gazette-progress.json ]; then git add data/policy-gazette-progress.json; fi
+          if [ -f data/policy-gov-gazette-index.json ]; then git add data/policy-gov-gazette-*.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Index official department policy archives with explicit coverage gaps"
             git pull --rebase

@@ -1,0 +1,44 @@
+[
+  {
+    "agency": "水利部",
+    "publisher": "水利部",
+    "url": "https://slqjd.mwr.gov.cn/upload/2020/03-15/00-11-490020276353242.pdf",
+    "year": 2015,
+    "layout": "water",
+    "toc_pages": [
+      0
+    ],
+    "page_offset": 1
+  },
+  {
+    "agency": "农业农村部",
+    "publisher": "农业部",
+    "url": "https://www.moa.gov.cn/nybgb/2015/ba/201712/P020220412329042607461.pdf",
+    "year": 2015,
+    "layout": "agriculture",
+    "toc_pages": [
+      0,
+      1
+    ],
+    "page_offset": -1
+  },
+  {
+    "agency": "国家卫生健康委员会",
+    "publisher": "国家卫生计生委",
+    "url": "https://www.nhc.gov.cn/bgt/2015dyq/201506/500a94f9cb6f4ef482c9e156d1bee6a4/files/1745207251457_29532.pdf",
+    "year": 2015,
+    "layout": "health",
+    "toc_pages": [
+      0
+    ],
+    "page_offset": 1
+  },
+  {
+    "agency": "外交部",
+    "publisher": "外交部",
+    "title": "领事认证办法",
+    "url": "https://www.fmprc.gov.cn/web/wjb_673085/zfxxgk_674865/zcfg/gz/201511/P020211229323708622732.pdf",
+    "year": 2015,
+    "layout": "regulation"
+  }
+]

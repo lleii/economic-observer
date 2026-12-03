@@ -6,9 +6,108 @@ import math
 import re
 import time
 from urllib.parse import urljoin, urlsplit, parse_qs
+from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 import requests
+
+
+def miit_result(payload, year):
+    from crawl_policy_websites import allowed
+    if str(payload.get('code')) != '200' or payload.get('success') is not True:
+        raise ValueError('工信部检索未返回成功结果')
+    bucket = payload['data']['searchResult']
+    groups = bucket.get('dataResults') or []
+    records = []
+    def day(value):
+        if not value or int(value) <= 0:
+            return ''
+        return datetime.fromtimestamp(int(value)/1000, ZoneInfo('Asia/Shanghai')).date().isoformat()
+    for group in groups:
+        variants = group.get('groupData') or [group]
+        for variant in variants:
+            row = variant['data']
+            publication = day(row.get('deploytime'))
+            if not publication.startswith(str(year)):
+                raise ValueError('工信部接口未应用请求年份过滤')
+            title = BeautifulSoup(row.get('title') or row.get('title_text') or '', 'html.parser').get_text(' ', strip=True)
+            url = urljoin('https://www.miit.gov.cn/', row['url'])
+            if not title or not allowed(url, ['miit.gov.cn']):
+                raise ValueError('工信部检索标题或原文域名无效')
+            published = day(row.get('createdate')) or publication
+            if published < '2015-01-01':
+                continue
+            key = 'miit-' + (variant.get('pkValue') or hashlib.sha256(url.encode()).hexdigest())
+            records.append(dict(title=title, url=url, document_key=key, published=published,
+                                publication_date=publication, number=row.get('filenumbername') or '',
+                                publisher=row.get('publishgroupname') or '工业和信息化部',
+                                source='工业和信息化部', sources=['工业和信息化部'], type='政策文件', source_rule='official_website',
+                                verification='工信部官网文件发布检索：发文日期优先，缺失时采用官网发布日期；未逐篇核验全文或效力'))
+    return records, int(bucket['total']), len(groups)
+
+
+def harvest_miit(root, agency, seconds):
+    from crawl_policy_websites import save
+    name = agency['name']
+    path = root / 'data/policy-web-checkpoints' / f'{name}.json'
+    record_path = root / 'data/policy-web-records' / f'{name}.json'
+    state = json.loads(path.read_text(encoding='utf-8'))
+    rows = {r.get('document_key', r['url']): r for r in json.loads(record_path.read_text(encoding='utf-8'))}
+    partitions = state.setdefault('official_archive_years', {})
+    deadline = time.monotonic() + seconds
+    base = 'https://www.miit.gov.cn/search-front-server/'
+    try:
+        with requests.Session() as session:
+            session.headers.update({'User-Agent':'Mozilla/5.0 (compatible; EconResearchDaily/1.0; public-policy-index)',
+                                    'Referer':'https://www.miit.gov.cn/search/zcwjk.html?category=183&websiteid=110000000000000'})
+            response = session.get(base + 'api/structure/list-category', params=dict(websiteid='110000000000000', searchid=183), timeout=(6,20))
+            response.raise_for_status()
+            categories = response.json()['data']['categories']
+            category = next(c['iid'] for c in categories if c['name'].strip() == '文件发布')
+            for year in range(2015, datetime.now().year + 1):
+                part = partitions.setdefault(str(year), dict(next_page=1, checked_pages=0, read_rows=0, records=0))
+                today = datetime.now().date().isoformat()
+                if year == datetime.now().year and part.get('directory_checked') and part.get('checked_at') != today:
+                    part.update(next_page=1, checked_pages=0, read_rows=0, records=0, directory_checked=False)
+                if part.get('directory_checked'):
+                    continue
+                while time.monotonic() < deadline:
+                    page = part['next_page']
+                    params = dict(websiteid='110000000000000', scope='basic', q='', pg=30, cateid=category,
+                                  pos='title_text,infocontent,titlepy', begin=f'{year}-01-01', end=f'{year}-12-31',
+                                  dateField='deploytime', group='distinct', level=6, p=page,
+                                  sortFields='[{"name":"deploytime","type":"desc"}]',
+                                  selectFields='title,title_text,url,deploytime,createdate,publishtime,filenumbername,publishgroupname')
+                    time.sleep(.4)
+                    response = session.get(base + 'api/search/info', params=params, timeout=(6,20))
+                    response.raise_for_status()
+                    docs, total, read_rows = miit_result(response.json(), year)
+                    if total != part.get('total', total) or read_rows != min(30, max(0, total-(page-1)*30)):
+                        raise ValueError('工信部目录总数变化或本页条数不完整')
+                    digest = hashlib.sha256(json.dumps([d['document_key'] for d in docs]).encode()).hexdigest()
+                    if page > 1 and docs and digest == part.get('last_page_digest'):
+                        raise ValueError('工信部检索重复返回同一页')
+                    rows.update({d['document_key']:d for d in docs})
+                    pages = max(1, math.ceil(total/30))
+                    part.update(total=total, pages=pages, checked_pages=page, next_page=page+1,
+                                read_rows=part['read_rows']+read_rows, records=part['records']+len(docs),
+                                last_page_digest=digest, checked_at=today, directory_checked=page>=pages)
+                    save(path,state)
+                    save(record_path,list(rows.values()))
+                    if part['directory_checked']:
+                        print(f'miit/{year}: checked {page} pages; {part["records"]} policy entries',flush=True)
+                        break
+                if time.monotonic() >= deadline:
+                    break
+    except (requests.RequestException, ValueError, KeyError, TypeError, StopIteration) as error:
+        state['official_archive_error'] = str(error)
+    else:
+        state.pop('official_archive_error',None)
+    state.update(records=len(rows),year_2015=sum(r['published'].startswith('2015') for r in rows.values()),
+                 updated=datetime.now().astimezone().isoformat(),coverage_status='官网文件发布目录逐年核查中；完整性仍需核验')
+    save(path,state)
+    save(record_path,sorted(rows.values(),key=lambda r:r['published'],reverse=True))
+    return state
 
 
 def mnr_directory(html, year):
@@ -53,7 +152,7 @@ def harvest_mnr(root, agency, seconds):
     path = root / 'data/policy-web-checkpoints' / f'{name}.json'
     record_path = root / 'data/policy-web-records' / f'{name}.json'
     state = json.loads(path.read_text(encoding='utf-8'))
-    rows = {r['url']: r for r in json.loads(record_path.read_text(encoding='utf-8'))}
+    rows = {r.get('document_key', r['url']): r for r in json.loads(record_path.read_text(encoding='utf-8'))}
     partitions = state.setdefault('official_archive_years', {})
     deadline = time.monotonic() + seconds
     selections = [(year, '168669') for year in range(2015, 2019)] + [(year, '216640') for year in range(2018, datetime.now().year + 1)]
@@ -142,7 +241,7 @@ def harvest_mohurd(root, agency, seconds):
     path = root / 'data/policy-web-checkpoints' / f'{name}.json'
     record_path = root / 'data/policy-web-records' / f'{name}.json'
     state = json.loads(path.read_text(encoding='utf-8'))
-    rows = {r['url']: r for r in json.loads(record_path.read_text(encoding='utf-8'))}
+    rows = {r.get('document_key', r['url']): r for r in json.loads(record_path.read_text(encoding='utf-8'))}
     partitions = state.setdefault('official_archive_years', {})
     entry = 'https://www.mohurd.gov.cn/gongkai/zc/wjk/index.html'
     deadline = time.monotonic() + seconds

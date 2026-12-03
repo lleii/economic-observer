@@ -2,3 +2,4 @@ requests>=2.32,<3
 beautifulsoup4>=4.12,<5
 PyYAML>=6,<7
 tzdata>=2025.2
+PyMuPDF>=1.26,<2

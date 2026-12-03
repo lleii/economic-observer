@@ -60,7 +60,7 @@ def collect(root):
         parser = Catalog()
         parser.feed(archive.read_text(encoding='utf-8'))
         rows.extend((x, '五机关历史政策档案', None) for x in json.loads(''.join(parser.parts))['documents'])
-    for name in ('govcn-policy-index.json', 'miit-policy-additions.json', 'policy-history-index.json', 'candidates.json', 'items.json'):
+    for name in ('govcn-policy-index.json', 'miit-policy-additions.json', 'policy-history-index.json', 'policy-gov-gazette-index.json', 'candidates.json', 'items.json'):
         path = root / 'data' / name
         if path.exists():
             rows.extend((x, name, None) for x in read(path) if official(x.get('url', '')))
@@ -82,17 +82,22 @@ def collect(root):
             day = ''
         normalized = re.sub(r'[\s《》「」“”"\u3000]+', '', unicodedata.normalize('NFKC', title))
         title_key = (normalized, day)
-        key = url_key(url)
-        record = urls.get(key) or titles.get(title_key)
+        is_pdf = urlsplit(url).path.lower().endswith('.pdf')
+        key = url_key(url) + ((normalized,) if is_pdf else ())
+        document_key = clean(row.get('document_key'))
+        record = urls.get(key) or (titles.get(title_key) if not document_key else None)
         if record is None:
-            record = dict(id=hashlib.sha256((normalized + '|' + day).encode()).hexdigest()[:20],
+            record = dict(id=hashlib.sha256((normalized + '|' + day + ('|' + document_key if document_key else '')).encode()).hexdigest()[:20],
                           title=title, published=day, publisher='', number='', sources=[],
                           urls=[], excerpts=[], editions=[], origins=[], keywords=[])
             records.append(record)
         urls[key] = record
-        titles[title_key] = record
+        if not document_key:
+            titles[title_key] = record
         if url not in record['urls']:
-            record['urls'].append(urlunsplit(urlsplit(url)._replace(fragment='')))
+            fragment = urlsplit(url).fragment
+            fragment = fragment if is_pdf and re.fullmatch(r'page=[1-9]\d*', fragment) else ''
+            record['urls'].append(urlunsplit(urlsplit(url)._replace(fragment=fragment)))
         publisher = clean(row.get('publisher') or row.get('byline'))
         if publisher and (not record['publisher'] or record['publisher'] == '中国政府网'):
             record['publisher'] = publisher
@@ -134,6 +139,8 @@ def build(root, output):
     agencies = []
     progress_path = root / 'data/policy-history-progress.json'
     progress = read(progress_path) if progress_path.exists() else {'completed': {}, 'errors': {}}
+    gazette_path = root / 'data/policy-gazette-progress.json'
+    gazettes = read(gazette_path) if gazette_path.exists() else {}
     cards = []
     years = list(range(registry.get('from_year', 2015), datetime.now(timezone.utc).year + 1))
     coverage_rows = []
@@ -154,6 +161,14 @@ def build(root, output):
         web = read(web_path) if web_path.exists() else {}
         website_state = web.get('coverage_status', '官网历史栏目尚未完成检查')
         issue_counts = []
+        gov_gazette_count=sum('policy-gov-gazette-index.json' in r['origins'] for r in matches)
+        if gov_gazette_count:
+            issue_counts.append(f'国务院公报收录 {gov_gazette_count} 条')
+        gazette_matches = [g for g in gazettes.values() if g.get('agency') == name]
+        if gazette_matches:
+            issue_counts.append('官方公报：已核验 ' + str(sum(g.get('records', 0) for g in gazette_matches)) +
+                                ' 篇；待定位或核验日期 ' + str(sum(len(g.get('unresolved', [])) for g in gazette_matches)) +
+                                ' 项；公报访问失败 ' + str(sum(bool(g.get('error')) for g in gazette_matches)) + ' 项')
         if web.get('errors'):
             issue_counts.append(f"访问失败 {len(web['errors'])} 页")
         if web.get('requires_adapter'):

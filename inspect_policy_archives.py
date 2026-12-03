@@ -51,7 +51,8 @@ def main():
                         continue
                     asset = dict(url=target)
                     try:
-                        with requests.get(target, timeout=(6, 15), stream=True) as script:
+                        with requests.get(target, timeout=(6, 15), stream=True,
+                                          headers={'User-Agent': 'Mozilla/5.0 (compatible; EconResearchDaily/1.0; public-policy-index)', 'Referer': url}) as script:
                             script.raise_for_status()
                             if not allowed(script.url, agency['domains']):
                                 raise ValueError('script redirect left approved domains')

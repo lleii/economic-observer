@@ -10,6 +10,27 @@ SPEC.loader.exec_module(index)
 
 
 class PolicyIndexTests(unittest.TestCase):
+    def test_distinct_official_identifiers_keep_generic_announcements_separate(self):
+        with TemporaryDirectory() as directory:
+            root=Path(directory)
+            (root/'data').mkdir()
+            rows=[dict(title='中华人民共和国工业和信息化部公告',published='2015-01-02',url=f'https://www.miit.gov.cn/{n}.html',document_key=n) for n in ['a','b']]
+            (root/'data/items.json').write_text(json.dumps(rows),encoding='utf-8')
+            records=index.collect(root)
+            self.assertEqual(len(records),2)
+            self.assertEqual(len({r['id'] for r in records}),2)
+
+    def test_different_documents_in_same_gazette_remain_separate(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            (root / 'data').mkdir()
+            rows = [dict(title='水利部关于管理的通知', published='2015-01-02', url='https://www.mwr.gov.cn/gazette.pdf#page=3'),
+                    dict(title='水利部关于建设的通知', published='2015-01-02', url='https://www.mwr.gov.cn/gazette.pdf#page=3')]
+            (root / 'data/items.json').write_text(json.dumps(rows), encoding='utf-8')
+            records = index.collect(root)
+            self.assertEqual(len(records), 2)
+            self.assertTrue(all(r['url'].endswith('#page=3') for r in records))
+
     def test_archive_and_new_dates_unified_and_metadata_enriched(self):
         with TemporaryDirectory() as directory:
             root = Path(directory)
