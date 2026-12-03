@@ -7,6 +7,10 @@ on:
         description: 采集并生成今日阅读后发布
         type: boolean
         default: false
+      backfill:
+        description: 补录2015年以来的机关政策目录（含国家知识产权局）
+        type: boolean
+        default: false
   schedule:
     # UTC 23:00 = 北京时间次日 07:00
     - cron: '0 23 * * *'
@@ -27,6 +31,8 @@ on:
       - 'main.py'
       - 'govcn_policy.py'
       - 'miit_policy.py'
+      - 'backfill_policies.py'
+      - 'data/policy-history-*.json'
       - 'sources.yaml'
       - 'source-policy.json'
       - 'brief-preview/policy_index.py'
@@ -42,7 +48,7 @@ concurrency:
 
 jobs:
   collect:
-    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.collect == true)
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.collect == true || inputs.backfill == true)
     runs-on: ubuntu-latest
     timeout-minutes: 40
     outputs:
@@ -62,6 +68,27 @@ jobs:
       - run: pip install -r requirements.txt
       - name: 检查自动发布规则
         run: python -m unittest discover -s tests -v
+      - name: 补录历史政策目录
+        if: inputs.backfill == true
+        id: history
+        continue-on-error: true
+        run: python backfill_policies.py --from-year 2015
+      - name: 保存历史补录断点
+        if: inputs.backfill == true
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/policy-history-*.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Backfill policy directories from 2015 including CNIPA"
+            git pull --rebase
+            git push
+          fi
+      - name: 检查历史补录结果
+        if: inputs.backfill == true && steps.history.outcome == 'failure'
+        run: |
+          echo "Historical backfill incomplete; checkpoint saved for retry."
+          exit 1
       - name: 更新待审候选材料
         run: python main.py --candidate-pool --days 30
       - name: 生成今日阅读

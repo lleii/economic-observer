@@ -89,7 +89,7 @@ def inspect(session, item, tagging):
         if body and not paragraphs:
             paragraphs = [plain(line) for line in body.get_text('\n', strip=True).splitlines()]
         paragraphs = [line for line in paragraphs if len(line) >= 20]
-        if item.get('source_rule') == 'miit_library':
+        if item.get('source_rule') in ('miit_library', 'department_library'):
             agency = item['source']
             enriched['department_verified'] = agency in item.get('publisher', '') or department_signature(body, agency)
         enriched.update(detail_status='原文已核验', tags=tagging(item['title'], paragraphs), summary=summarize(paragraphs),

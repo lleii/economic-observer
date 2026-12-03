@@ -60,11 +60,11 @@ def reading_item(row, day, policy, sources):
         return None
     domain = configured["domain"]
     allowed = host == domain or host.endswith("." + domain)
-    if configured.get("govcn_latest") or configured.get("miit_library") or configured.get("ndrc_orders"):
+    if configured.get("govcn_latest") or configured.get("miit_library") or configured.get("ndrc_orders") or configured.get("department_library"):
         allowed = host == "gov.cn" or host.endswith(".gov.cn")
     if not allowed:
         return None
-    if row.get("source_rule") == "miit_library" and row.get("department_verified") is not True:
+    if row.get("source_rule") in ("miit_library", "department_library") and row.get("department_verified") is not True:
         return None
     material = day - timedelta(days=1)
     window = max(1, int(policy.get("recent_supplement_window_days", 7)))

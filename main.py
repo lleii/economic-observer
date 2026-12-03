@@ -344,7 +344,32 @@ def collect_miit(source, topics, today, days, existing, limit, candidate_pool, r
     return items, status
 
 
+def collect_department(source, topics, today, days, existing, candidate_pool, report):
+    cutoff = today - timedelta(days=days)
+    status = dict(source=source['name'], lists=0, links=0, checked=0, dated=0, body=0, accepted=0, warnings=[])
+    try:
+        with requests.Session() as session:
+            rows, scope = read_department_index(session, range(cutoff.year, today.year + 1), report, source=source['name'])
+        status.update(lists=scope['pages'], links=len(rows))
+        selected = [{**row, 'source_rule': 'department_library'} for row in rows
+                    if cutoff <= date.fromisoformat(row['published']) <= today and
+                    not (row['url'] in existing and existing[row['url']].get('evidence_status') == '正文已提取')]
+        inspected = inspect_index(selected, lambda title, body: keywords(title, body, topics), report)
+        items = [row for row in inspected if row.get('department_verified')]
+        status.update(checked=len(selected), dated=len(items), body=sum(row['evidence_status'] == '正文已提取' for row in items), accepted=len(items))
+        status['warnings'].extend(row.pop('diagnostic') for row in inspected if 'diagnostic' in row)
+        if candidate_pool:
+            for row in items:
+                row.update(candidate_channel='政策文件待核', editorial_status='待复核')
+        return items, status
+    except (requests.RequestException, ValueError, KeyError, TypeError) as error:
+        status['warnings'].append(str(error))
+        return [], status
+
+
 def collect(source, topics, today, days, existing, limit, candidate_pool=False, report=None):
+    if source.get('department_library'):
+        return collect_department(source, topics, today, days, existing, candidate_pool, report)
     if source.get('miit_library'):
         return collect_miit(source, topics, today, days, existing, limit, candidate_pool, report)
     status = {"source": source["name"], "lists": 0, "links": 0, "checked": 0,
@@ -505,6 +530,8 @@ def main():
 def item_matches_source(item, source):
     if item["source"] != source["name"]:
         return False
+    if source.get('department_library'):
+        return item.get('source_rule') == 'department_library' and official_url(item['url'])
     if source.get("govcn_latest"):
         return item.get("source_rule") == "govcn_latest" and official_url(item["url"])
     if source.get('miit_library') and item.get('source_rule') == 'miit_library':

@@ -59,7 +59,7 @@ def collect(root):
         parser = Catalog()
         parser.feed(archive.read_text(encoding='utf-8'))
         rows.extend((x, '五机关历史政策档案', None) for x in json.loads(''.join(parser.parts))['documents'])
-    for name in ('govcn-policy-index.json', 'miit-policy-additions.json', 'candidates.json', 'items.json'):
+    for name in ('govcn-policy-index.json', 'miit-policy-additions.json', 'policy-history-index.json', 'candidates.json', 'items.json'):
         path = root / 'data' / name
         if path.exists():
             rows.extend((x, name, None) for x in read(path) if official(x.get('url', '')))

@@ -56,6 +56,12 @@ sources:
     body: '#con_con p, .TRS_Editor p, .article-content p'
     type: 政策解读
 
+  - name: 国家知识产权局
+    url: https://www.cnipa.gov.cn/
+    domain: cnipa.gov.cn
+    department_library: true
+    type: 政策文件
+
 topics:
   数字经济: [数字经济, 数智经济, 智能经济, 数字产业, 数字贸易]
   数据要素: [数据要素, 数据产权, 数据交易, 数据流通, 公共数据, 数据资源, 高质量数据集, 数据集]

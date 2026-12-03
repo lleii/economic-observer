@@ -10,13 +10,14 @@ from govcn_policy import official_url, plain
 
 
 SOURCE = '工业和信息化部'
+ALIASES = {'中央网信办': '国家互联网信息办公室', '国家发展改革委': '国家发展和改革委员会', '市场监管总局': '国家市场监督管理总局'}
 API = 'https://sousuo.www.gov.cn/search-gov/data'
 LIBRARY = 'https://sousuo.www.gov.cn/zcwjk/policyDocumentLibrary?t=zhengcelibrary_bm'
 PAGE_SIZE = 50
 BOOK_TITLE = re.compile(r'《[^《》]+》')
 
 
-def read_department_index(session, years, report=None):
+def read_department_index(session, years, report=None, source=SOURCE):
     years = tuple(years)
     items = {}
     pages_read = 0
@@ -27,9 +28,9 @@ def read_department_index(session, years, report=None):
         total = None
         rows_read = 0
         while page <= pages:
-            params = dict(t='zhengcelibrary_bm', bmfl=SOURCE, bmpubyear=str(year), q='', p=page, n=PAGE_SIZE)
+            params = dict(t='zhengcelibrary_bm', bmfl=ALIASES.get(source, source), bmpubyear=str(year), q='', p=page, n=PAGE_SIZE)
             if report:
-                report('读取工信部分类', f'{year} 年第 {page} / {pages} 页', LIBRARY, position, len(years))
+                report('读取政策文件库分类', f'{year} 年第 {page} / {pages} 页', LIBRARY, position, len(years))
             response = session.get(API, params=params, timeout=(8, 20))
             response.raise_for_status()
             if not official_url(response.url):
@@ -56,7 +57,7 @@ def read_department_index(session, years, report=None):
                 agency = plain(row.get('puborg') or '')
                 if published.year != year or not title or not official_url(url):
                     raise ValueError(f'政策文件库工信部分类数据不一致：{url}')
-                items.setdefault(url, dict(title=title, published=published.isoformat(), source=SOURCE, url=url,
+                items.setdefault(url, dict(title=title, published=published.isoformat(), source=source, url=url,
                                            type='政策文件', source_rule='miit_library', publisher=agency,
                                            document_number=plain(row.get('pcode') or '')))
             pages_read += 1
