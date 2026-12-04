@@ -199,7 +199,7 @@ jobs:
       - name: 更新历年政策语义索引
         run: python policy-search/build_semantic.py --output public
       - name: 检查语义排序与筛选
-        run: node --test policy-search/ranking.test.mjs
+        run: node --test policy-search/*.test.mjs
       - uses: actions/upload-pages-artifact@v4
         with:
           path: public

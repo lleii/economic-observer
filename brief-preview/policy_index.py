@@ -196,8 +196,9 @@ def build(root, output):
                    count=len(records), agencies=agencies, records=records)
     (assets / 'policies.json').write_text(json.dumps(payload, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
     source = root / 'policy-search'
-    for name in ('search.js', 'semantic-worker.js', 'ranking.mjs', 'style.css'):
+    for name in ('search.js', 'semantic-worker.js', 'ranking.mjs', 'style.css', 'file-variables.mjs', 'variable-upload.js', 'variables-worker.js'):
         shutil.copyfile(source / name, assets / name)
+    shutil.copytree(source / 'vendor', assets / 'vendor', dirs_exist_ok=True)
     template = (source / 'index.html').read_text(encoding='utf-8')
     (output / 'policy-search.html').write_text(template.replace('__POLICY_COUNT__', f'{len(records):,}'), encoding='utf-8')
     print(f'Unified {len(records)} policies; {sum(bool(r["excerpt"]) for r in records)} with stored excerpts')

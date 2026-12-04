@@ -52,21 +52,34 @@ async function initialize() {
   return corpus;
 }
 
-self.onmessage = async event => {
-  const request = event.data;
-  if (request.type !== 'search') return;
-  try {
-    if (!initializing) initializing = initialize().catch(error => { initializing = null; throw error; });
-    await initializing;
-    notify('正在理解问题，并与历年政策匹配…');
-    const embedding = await extractor(manifest.query_prefix + request.query, {
-      pooling: manifest.pooling, normalize: true, truncation: true, max_length: manifest.max_length
-    });
-    const results = rank(request.query, corpus.records, { ...request.filters,
-      vector: embedding.data, vectors, norms, dimensions: manifest.dimensions,
-      minSimilarity: manifest.minimum_similarity });
-    self.postMessage({ type: 'results', id: request.id, results, count: corpus.count });
-  } catch (error) {
-    self.postMessage({ type: 'error', id: request.id, message: String(error.message || error) });
+let pending, running = false, latestId;
+async function drain() {
+  running = true;
+  while (pending) {
+    const request = pending;
+    pending = null;
+    try {
+      if (!initializing) initializing = initialize().catch(error => { initializing = null; throw error; });
+      await initializing;
+      if (request.id !== latestId) continue;
+      notify('正在理解问题，并与历年政策匹配…');
+      const embedding = await extractor(manifest.query_prefix + (request.semanticQuery || request.query), {
+        pooling: manifest.pooling, normalize: true, truncation: true, max_length: manifest.max_length
+      });
+      if (request.id !== latestId) continue;
+      const results = rank(request.query, corpus.records, { ...request.filters,
+        vector: embedding.data, vectors, norms, dimensions: manifest.dimensions,
+        minSimilarity: manifest.minimum_similarity });
+      self.postMessage({ type: 'results', id: request.id, results, count: corpus.count });
+    } catch (error) {
+      if (request.id === latestId) self.postMessage({ type: 'error', id: request.id, message: String(error.message || error) });
+    }
   }
+  running = false;
+}
+self.onmessage = event => {
+  if (event.data.type !== 'search') return;
+  pending = event.data;
+  latestId = pending.id;
+  if (!running) drain();
 };

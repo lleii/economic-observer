@@ -1,9 +1,12 @@
 import { rank } from './ranking.mjs';
+import { setupVariableUpload } from './variable-upload.js';
 
 const $ = id => document.getElementById(id);
 const form = $('search-form'), question = $('policy-question'), status = $('search-status');
 const mode = $('search-mode'), year = $('search-year'), publisher = $('search-publisher');
 let corpusPromise, corpus, worker, requestId = 0, timer;
+let activeKey = '';
+const resultCache = new Map();
 
 const make = (tag, text, className) => {
   const node = document.createElement(tag);
@@ -30,6 +33,10 @@ async function loadCorpus() {
 function display(results, semantic, message = '') {
   clearTimeout(timer);
   $('search-submit').disabled = false;
+  if (semantic && activeKey) {
+    resultCache.delete(activeKey); resultCache.set(activeKey, results);
+    if (resultCache.size > 64) resultCache.delete(resultCache.keys().next().value);
+  }
   $('search-kind').textContent = semantic ? '语义理解 + 文本匹配' : '关键词匹配';
   $('retry-semantic').hidden = semantic || mode.value !== 'semantic';
   status.textContent = message || `已在 ${corpus.count.toLocaleString()} 条历年政策档案中检索，展示相关性最高的 ${results.length} 条。`;
@@ -70,37 +77,44 @@ function fallback(message) {
 
 function getWorker() {
   if (!worker) {
-    worker = new Worker(new URL('./semantic-worker.js', import.meta.url), { type: 'module' });
-    worker.onmessage = event => {
+    const instance = new Worker(new URL('./semantic-worker.js', import.meta.url), { type: 'module' });
+    worker = instance;
+    instance.onmessage = event => {
+      if (worker !== instance) return;
       const data = event.data;
       if (data.type === 'status') { if ($('search-submit').disabled) status.textContent = data.text; return; }
       if (data.id !== requestId) return;
       if (data.type === 'results') display(data.results, true);
       if (data.type === 'error') { worker.terminate(); worker = null; fallback('语义模块暂未就绪：' + data.message + '。'); }
     };
-    worker.onerror = () => { worker.terminate(); worker = null; fallback('浏览器未能加载语义模块。'); };
+    instance.onerror = () => { if (worker !== instance) return; worker.terminate(); worker = null; fallback('浏览器未能加载语义模块。'); };
   }
   return worker;
 }
 
-async function search() {
+async function search({ updateAddress = true, variableContext = false } = {}) {
   const query = question.value.trim();
   if (!query) { question.focus(); return; }
   const id = ++requestId;
   clearTimeout(timer);
   $('search-submit').disabled = true;
   status.textContent = '正在载入政策库…';
-  const address = new URL(location.href);
-  address.searchParams.delete('q');
-  address.hash = new URLSearchParams({ q: query }).toString();
-  history.replaceState(null, '', address);
+  if (updateAddress) {
+    const address = new URL(location.href);
+    address.searchParams.delete('q');
+    address.hash = new URLSearchParams({ q: query }).toString();
+    history.replaceState(null, '', address);
+  }
   try {
     await loadCorpus();
     if (id !== requestId) return;
     const filters = { year: year.value, publisher: publisher.value };
     if (mode.value === 'keyword') { display(rank(query, corpus.records, filters), false); return; }
+    const semanticQuery = variableContext && /[\p{Script=Han}]/u.test(query) ? `有哪些与${query}相关的政策？` : query;
+    activeKey = JSON.stringify([query, semanticQuery, filters, corpus.corpus_hash]);
+    if (resultCache.has(activeKey)) { display(resultCache.get(activeKey), true); return; }
     $('policy-results').replaceChildren();
-    getWorker().postMessage({ type: 'search', id, query, filters });
+    getWorker().postMessage({ type: 'search', id, query, semanticQuery, filters });
     timer = setTimeout(() => {
       if (id !== requestId) return;
       worker?.terminate(); worker = null; fallback('语义模型加载超时。');
@@ -111,9 +125,25 @@ async function search() {
   }
 }
 
-form.addEventListener('submit', event => { event.preventDefault(); search(); });
-$('retry-semantic').onclick = () => { mode.value = 'semantic'; search(); };
-for (const select of [mode, year, publisher]) select.onchange = () => { if (question.value.trim()) search(); };
-for (const example of document.querySelectorAll('[data-query]')) example.onclick = () => { question.value = example.dataset.query; search(); };
+const uploads = setupVariableUpload({
+  onSelect(variable, query) {
+    question.value = query;
+    $('results-heading').textContent = `${variable.name} · 匹配政策`;
+    search({ updateAddress: false, variableContext: true });
+  },
+  onReset() {
+    requestId++; clearTimeout(timer); activeKey = '';
+    $('search-submit').disabled = false; $('retry-semantic').hidden = true;
+    question.value = ''; $('results-heading').textContent = '相关政策';
+    $('policy-results').replaceChildren(); $('search-kind').textContent = '';
+    status.textContent = '点击一个变量查看匹配，或直接输入问题搜索。';
+  }
+});
+function manualSearch() { uploads.clearSelection(); $('results-heading').textContent = '相关政策'; search(); }
+question.addEventListener('input', () => { if (uploads.hasSelection()) { uploads.clearSelection(); $('results-heading').textContent = '相关政策'; } });
+form.addEventListener('submit', event => { event.preventDefault(); manualSearch(); });
+$('retry-semantic').onclick = () => { mode.value = 'semantic'; search({ updateAddress: !uploads.hasSelection(), variableContext: uploads.hasSelection() }); };
+for (const select of [mode, year, publisher]) select.onchange = () => { if (question.value.trim()) search({ updateAddress: !uploads.hasSelection(), variableContext: uploads.hasSelection() }); };
+for (const example of document.querySelectorAll('[data-query]')) example.onclick = () => { question.value = example.dataset.query; manualSearch(); };
 const query = new URLSearchParams(location.hash.slice(1)).get('q') || new URLSearchParams(location.search).get('q');
 if (query) { question.value = query.slice(0, 400); search(); }
