@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T05:59:02.890140+08:00",
-  "total": 889,
+  "updated": "2026-12-04T19:26:40.074496+08:00",
+  "total": 897,
   "sources": [
     {
       "source": "人民日报",
@@ -8,20 +8,20 @@
       "links": 265,
       "checked": 75,
       "dated": 75,
-      "body": 72,
-      "accepted": 12,
+      "body": 69,
+      "accepted": 4,
       "other_origin": 0,
       "warnings": []
     },
     {
       "source": "经济日报",
       "lists": 2,
-      "links": 75,
-      "checked": 69,
-      "dated": 6,
+      "links": 76,
+      "checked": 73,
+      "dated": 8,
       "body": 6,
       "accepted": 1,
-      "other_origin": 63,
+      "other_origin": 65,
       "warnings": []
     },
     {
@@ -30,8 +30,8 @@
       "links": 195,
       "checked": 75,
       "dated": 75,
-      "body": 74,
-      "accepted": 18,
+      "body": 73,
+      "accepted": 4,
       "other_origin": 0,
       "warnings": []
     },
@@ -61,16 +61,16 @@
     {
       "source": "国家发展改革委",
       "lists": 10,
-      "links": 229,
-      "checked": 73,
-      "dated": 72,
-      "body": 61,
-      "accepted": 0,
+      "links": 233,
+      "checked": 77,
+      "dated": 76,
+      "body": 63,
+      "accepted": 4,
       "other_origin": 0,
       "warnings": [],
       "expected_lists": 10,
-      "order_links": 157,
-      "related_links": 72,
+      "order_links": 159,
+      "related_links": 74,
       "missing_date": [
         "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/200507/t20050707_960566.html"
       ]

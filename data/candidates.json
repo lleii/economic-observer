@@ -113,6 +113,22 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "科技兴农守护大国粮仓",
+    "published": "2026-12-04",
+    "source": "经济日报",
+    "byline": "经济日报新闻客户端",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261204_3320185.shtml",
+    "tags": [
+      "企业创新",
+      "人工智能"
+    ],
+    "type": "新闻动态",
+    "summary": "会上介绍，目前我国农业科技创新整体水平迈入世界第一方阵，农业科技进步贡献率超过64%。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "硬科技团队的闯关“三部曲”",
     "published": "2026-12-04",
     "source": "光明日报",
@@ -172,6 +188,24 @@
     ],
     "type": "新闻动态",
     "summary": "金正恩参观考察了天津市规划展览馆、天津港、古文化街和有关企业，听取情况介绍，实地了解中国在基础设施建设、城市规划、公共文化设施、民生产业发展等方面的做法和经验。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "浙江省杭州市萧山区党湾镇 争当高质量发展“综合素养优等生”",
+    "published": "2026-12-04",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/04/content_30194613.html",
+    "tags": [
+      "企业创新",
+      "产业经济",
+      "人工智能",
+      "供应链"
+    ],
+    "type": "新闻动态",
+    "summary": "不断丰富共富载体，打造“1+4+N”共富工坊产业链矩阵，“稻虾共养”共富工坊入选市级示范案例。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -263,6 +297,62 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "国家能源局有关负责同志就《能源行业行政处罚案件违法所得认定办法》答记者问",
+    "published": "2026-12-04",
+    "source": "国家发展改革委",
+    "byline": "国家发展改革委",
+    "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261204_1410406.html",
+    "tags": [],
+    "type": "政策解读",
+    "summary": "为便于各有关方面准确理解和把握政策内容，国家能源局有关负责同志就《办法》相关问题回答了记者提问。",
+    "source_rule": "ndrc_orders",
+    "related_policies": [
+      {
+        "title": "《能源行业行政处罚案件违法所得认定办法》 2026年第51号令",
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409264.html"
+      }
+    ],
+    "candidate_channel": "相关解读待核",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "国家能源局有关负责同志就《电网公平开放监管办法》答记者问",
+    "published": "2026-12-04",
+    "source": "国家发展改革委",
+    "byline": "国家发展改革委",
+    "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261204_1410407.html",
+    "tags": [],
+    "type": "政策解读",
+    "summary": "为便于各有关方面准确理解和把握政策内容，国家能源局有关负责同志就《监管办法》相关内容回答了记者提问。",
+    "source_rule": "ndrc_orders",
+    "related_policies": [
+      {
+        "title": "《电网公平开放监管办法》 2026年第52号令",
+        "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html"
+      }
+    ],
+    "candidate_channel": "相关解读待核",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "四川省红原县 以绿色发展描绘现代化新图景",
+    "published": "2026-12-04",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/04/content_30194530.html",
+    "tags": [
+      "产业经济",
+      "供应链"
+    ],
+    "type": "新闻动态",
+    "summary": "立足牦牛资源优势，红原县以产业链思维推动传统畜牧业转型升级，逐步构建起涵盖饲草繁育、良种选育、生态养殖、精深加工、市场销售的全产业链发展格局。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "兰州石化职业技术大学：厚植工匠育人沃土 共育石化技能英才",
     "published": "2026-12-04",
     "source": "光明日报",
@@ -275,6 +365,22 @@
     ],
     "type": "新闻动态",
     "summary": "团队坚持需求导向，立足石化产业痛点开展科研攻关，践行“把论文写在车间装置上”的科研理念，推动科技创新服务产业提质增效。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "何梁何利基金评选委员会通告",
+    "published": "2026-12-04",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/04/content_30194622.html",
+    "tags": [
+      "企业创新",
+      "技术创新"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -345,6 +451,36 @@
     "summary": "学院党委深化产学研合作，积极推动新技术、新产品转化落地，为山西铝镁新材料产业升级发展提供了有力支撑。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "《能源行业行政处罚案件违法所得认定办法》 2026年第51号令",
+    "published": "2026-12-04",
+    "source": "国家发展改革委",
+    "byline": "国家发展改革委",
+    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409264.html",
+    "tags": [],
+    "type": "政策文件",
+    "summary": "暂未提取",
+    "source_rule": "ndrc_orders",
+    "related_policies": [],
+    "candidate_channel": "政策文件待核",
+    "evidence_status": "正文待核",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "《电网公平开放监管办法》 2026年第52号令",
+    "published": "2026-12-04",
+    "source": "国家发展改革委",
+    "byline": "国家发展改革委",
+    "url": "https://www.ndrc.gov.cn/xxgk/zcfb/fzggwl/202612/t20261204_1409265.html",
+    "tags": [],
+    "type": "政策文件",
+    "summary": "暂未提取",
+    "source_rule": "ndrc_orders",
+    "related_policies": [],
+    "candidate_channel": "政策文件待核",
+    "evidence_status": "正文待核",
     "editorial_status": "待复核"
   },
   {
