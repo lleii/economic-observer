@@ -4,7 +4,7 @@ export function setupVariableUpload({ onSelect, onReset }) {
   const $ = id => document.getElementById(id);
   const fileInput = $('variable-file'), status = $('upload-status'), tablist = $('variable-tabs');
   const controls = $('variable-controls'), selection = $('variable-selection'), sheet = $('variable-sheet');
-  let parser, timeout, revision = 0, selectedFile, data, variables = [], selected = null, page = 0;
+  let parser, timeout, revision = 0, selectedFile, data, variables = [], selected = null, page = 0, currentSheet = 0;
   const meanings = new Map(), pageSize = 100;
   const node = (tag, text) => { const element = document.createElement(tag); element.textContent = text; return element; };
   const filtered = () => {
@@ -50,12 +50,20 @@ export function setupVariableUpload({ onSelect, onReset }) {
     $('variables-next').disabled = page + 1 >= pages;
   }
   function useSheet(index = 0) {
+    if (data.type === 'excel') {
+      index = Math.max(0, Math.min(index, data.sheets.length - 1));
+      currentSheet = index; sheet.value = String(index);
+      $('sheet-prev').disabled = index === 0;
+      $('sheet-next').disabled = index === data.sheets.length - 1;
+      $('sheet-position').textContent = `第 ${index + 1} / ${data.sheets.length} 张表`;
+    }
     variables = data.type === 'excel' ? data.sheets[index].variables : data.variables;
     meanings.clear(); page = 0; $('variable-filter').value = ''; clearSelection(); onReset();
     controls.hidden = variables.length === 0;
     render();
     const blanks = data.type === 'excel' ? data.sheets[index].blanks : 0;
-    status.textContent = variables.length ? `${selectedFile.name} · 已提取 ${variables.length} 个变量${blanks ? `，忽略 ${blanks} 个空表头` : ''}。点击变量查看政策匹配。` :
+    const overview = data.type === 'excel' ? `${selectedFile.name} · 已读取全部 ${data.sheets.length} 张表，共 ${data.sheets.reduce((n,s) => n+s.variables.length,0)} 个变量；当前「${data.sheets[index].name}」` : selectedFile.name;
+    status.textContent = variables.length ? `${overview} · 已提取 ${variables.length} 个变量${blanks ? `，忽略 ${blanks} 个空表头` : ''}。点击变量查看政策匹配。` :
       data.type === 'excel' ? '这个工作表的第一行没有可用表头。请切换工作表，或把变量名移到第一行后重试。' : 'DTA 文件中没有变量。';
   }
   function parse(file) {
@@ -76,7 +84,7 @@ export function setupVariableUpload({ onSelect, onReset }) {
       clearTimeout(timeout); parser.terminate(); parser = null; data = event.data.result;
       $('encoding-control').hidden = data.type !== 'dta' || data.version >= 118;
       if (data.type === 'excel') {
-        sheet.replaceChildren(...data.sheets.map((s, index) => new Option(s.name, index)));
+        sheet.replaceChildren(...data.sheets.map((s, index) => new Option(`${s.name}（${s.variables.length} 个变量）`, index)));
         $('sheet-control').hidden = data.sheets.length < 2;
         if (!data.sheets.length) { status.textContent = 'Excel 中没有可读取的工作表'; return; }
       }
@@ -88,6 +96,8 @@ export function setupVariableUpload({ onSelect, onReset }) {
   }
   fileInput.onchange = () => { const file = fileInput.files[0]; if (file) parse(file); };
   sheet.onchange = () => useSheet(Number(sheet.value));
+  $('sheet-prev').onclick = () => useSheet(currentSheet - 1);
+  $('sheet-next').onclick = () => useSheet(currentSheet + 1);
   $('variable-encoding').onchange = () => { if (selectedFile) parse(selectedFile); };
   $('variable-filter').oninput = () => { page = 0; render(); };
   $('variables-prev').onclick = () => { page--; render(); tablist.firstChild?.focus(); };

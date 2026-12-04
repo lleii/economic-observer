@@ -12,10 +12,10 @@
 <div class="examples"><span>试着问</span><button type="button" data-query="工厂想用机器人替代重复劳动，有哪些支持政策？">工厂如何智能化改造</button><button type="button" data-query="企业把数据提供给别人使用，怎样保障收益和安全？">数据如何合规流通</button><button type="button" data-query="中小企业研发新产品可以获得哪些支持？">中小企业创新支持</button></div>
 <p class="privacy">语义模型在你的浏览器内运行，问题不会发送给第三方。首次使用需加载约 24 MB 模型及运行组件，后续可使用缓存。</p>
 <section class="variable-upload" aria-labelledby="upload-heading">
-<div class="upload-heading"><div><h2 id="upload-heading">从数据变量找政策</h2><p>Excel 读取第一行表头；DTA 读取变量名和变量标签。点击变量，显示它的相关政策。</p></div><button id="variable-remove" type="button" hidden>移除文件</button></div>
+<div class="upload-heading"><div><h2 id="upload-heading">从数据变量找政策</h2><p>Excel 读取每张工作表的第一行表头，支持翻页选表；DTA 读取变量名和变量标签。点击变量，显示它的相关政策。</p></div><button id="variable-remove" type="button" hidden>移除文件</button></div>
 <label class="file-picker" for="variable-file">选择 Excel 或 DTA 文件<input id="variable-file" type="file" accept=".xlsx,.xls,.dta"></label>
 <p class="privacy">文件只在本机浏览器内解析，不上传服务器。Excel 支持 .xlsx、.xls，最大 25 MB，不执行公式或宏；DTA 仅读取变量描述，不读取观测值。</p>
-<div class="upload-options"><label id="sheet-control" hidden>工作表 <select id="variable-sheet"></select></label><label id="encoding-control" hidden>旧版 DTA 中文编码 <select id="variable-encoding"><option value="auto">自动识别</option><option value="gb18030">GB18030 / GBK</option><option value="utf-8">UTF-8</option><option value="windows-1252">西文 Windows-1252</option></select></label></div>
+<div class="upload-options"><div id="sheet-control" class="sheet-navigation" hidden><label>工作表 <select id="variable-sheet"></select></label><span id="sheet-position"></span><button id="sheet-prev" type="button">上一表</button><button id="sheet-next" type="button">下一表</button></div><label id="encoding-control" hidden>旧版 DTA 中文编码 <select id="variable-encoding"><option value="auto">自动识别</option><option value="gb18030">GB18030 / GBK</option><option value="utf-8">UTF-8</option><option value="windows-1252">西文 Windows-1252</option></select></label></div>
 <p id="upload-status" role="status" aria-live="polite">选择文件，提取变量后逐个匹配政策。</p>
 <div id="variable-controls" hidden><div class="variable-tools"><label for="variable-filter" class="sr-only">筛选变量</label><input id="variable-filter" type="search" placeholder="筛选变量名或标签"><span id="variable-page"></span><button id="variables-prev" type="button" aria-label="上一页变量">上一页</button><button id="variables-next" type="button" aria-label="下一页变量">下一页</button></div>
 <div id="variable-tabs" role="tablist" aria-label="待匹配变量"></div><p id="variable-empty" hidden>没有符合筛选的变量，试试其他名称。</p></div>
