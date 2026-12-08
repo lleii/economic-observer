@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-07T11:57:28.148078+08:00",
+  "updated": "2026-12-08T14:26:50.933117+08:00",
   "total": 1000,
   "sources": [
     {
       "source": "人民日报",
       "lists": 3,
-      "links": 177,
+      "links": 214,
       "checked": 75,
       "dated": 75,
-      "body": 66,
+      "body": 68,
       "accepted": 24,
       "other_origin": 0,
       "warnings": []
@@ -16,34 +16,34 @@
     {
       "source": "经济日报",
       "lists": 2,
-      "links": 78,
+      "links": 84,
       "checked": 75,
-      "dated": 2,
-      "body": 2,
+      "dated": 4,
+      "body": 4,
       "accepted": 1,
-      "other_origin": 73,
+      "other_origin": 71,
       "warnings": []
     },
     {
       "source": "光明日报",
       "lists": 3,
-      "links": 160,
+      "links": 171,
       "checked": 75,
       "dated": 75,
-      "body": 74,
-      "accepted": 19,
+      "body": 75,
+      "accepted": 26,
       "other_origin": 0,
       "warnings": []
     },
     {
       "source": "求是",
       "lists": 1,
-      "links": 95,
+      "links": 93,
       "checked": 75,
-      "dated": 34,
-      "body": 34,
-      "accepted": 1,
-      "other_origin": 41,
+      "dated": 36,
+      "body": 36,
+      "accepted": 0,
+      "other_origin": 39,
       "warnings": []
     },
     {
@@ -132,11 +132,11 @@
     {
       "source": "教育部",
       "lists": 1,
-      "links": 37,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "links": 38,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "warnings": []
     },
     {
