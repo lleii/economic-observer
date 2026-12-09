@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T09:23:40.642857+08:00",
+  "updated": "2026-12-09T15:26:35.280259+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,20 +8,20 @@
       "links": 269,
       "checked": 75,
       "dated": 75,
-      "body": 70,
-      "accepted": 24,
+      "body": 66,
+      "accepted": 9,
       "other_origin": 0,
       "warnings": []
     },
     {
       "source": "经济日报",
       "lists": 2,
-      "links": 82,
+      "links": 84,
       "checked": 75,
-      "dated": 1,
-      "body": 1,
-      "accepted": 1,
-      "other_origin": 74,
+      "dated": 8,
+      "body": 8,
+      "accepted": 4,
+      "other_origin": 67,
       "warnings": []
     },
     {
@@ -31,29 +31,29 @@
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 23,
+      "accepted": 14,
       "other_origin": 0,
       "warnings": []
     },
     {
       "source": "求是",
       "lists": 1,
-      "links": 91,
+      "links": 93,
       "checked": 75,
-      "dated": 39,
-      "body": 39,
-      "accepted": 4,
-      "other_origin": 36,
+      "dated": 37,
+      "body": 37,
+      "accepted": 6,
+      "other_origin": 38,
       "warnings": []
     },
     {
       "source": "中国政府网",
       "lists": 1,
       "links": 1119,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "checked": 3,
+      "dated": 3,
+      "body": 3,
+      "accepted": 3,
       "other_origin": 0,
       "warnings": [],
       "unverified": 0
@@ -103,20 +103,20 @@
       "source": "国家知识产权局",
       "lists": 1,
       "links": 15,
-      "checked": 2,
-      "dated": 2,
-      "body": 2,
-      "accepted": 2,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "warnings": []
     },
     {
       "source": "外交部",
       "lists": 1,
       "links": 3,
-      "checked": 1,
-      "dated": 1,
-      "body": 1,
-      "accepted": 1,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "warnings": []
     },
     {
@@ -133,10 +133,10 @@
       "source": "教育部",
       "lists": 1,
       "links": 38,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "warnings": []
     },
     {
@@ -163,10 +163,10 @@
       "source": "公安部",
       "lists": 1,
       "links": 18,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "warnings": []
     },
     {
@@ -193,16 +193,6 @@
       "source": "司法部",
       "lists": 1,
       "links": 7,
-      "checked": 2,
-      "dated": 2,
-      "body": 2,
-      "accepted": 2,
-      "warnings": []
-    },
-    {
-      "source": "财政部",
-      "lists": 2,
-      "links": 73,
       "checked": 0,
       "dated": 0,
       "body": 0,
@@ -210,9 +200,9 @@
       "warnings": []
     },
     {
-      "source": "人力资源和社会保障部",
-      "lists": 1,
-      "links": 34,
+      "source": "财政部",
+      "lists": 2,
+      "links": 73,
       "checked": 1,
       "dated": 1,
       "body": 1,
@@ -220,13 +210,23 @@
       "warnings": []
     },
     {
+      "source": "人力资源和社会保障部",
+      "lists": 1,
+      "links": 34,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
+      "warnings": []
+    },
+    {
       "source": "自然资源部",
       "lists": 1,
       "links": 34,
-      "checked": 1,
-      "dated": 1,
-      "body": 1,
-      "accepted": 1,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "warnings": []
     },
     {
@@ -243,7 +243,7 @@
       "source": "住房和城乡建设部",
       "lists": 1,
       "links": 29,
-      "checked": 0,
+      "checked": 1,
       "dated": 0,
       "body": 0,
       "accepted": 0,
@@ -253,10 +253,10 @@
       "source": "交通运输部",
       "lists": 1,
       "links": 35,
-      "checked": 1,
-      "dated": 1,
-      "body": 1,
-      "accepted": 1,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "warnings": []
     },
     {
@@ -273,26 +273,6 @@
       "source": "农业农村部",
       "lists": 1,
       "links": 43,
-      "checked": 2,
-      "dated": 2,
-      "body": 2,
-      "accepted": 2,
-      "warnings": []
-    },
-    {
-      "source": "商务部",
-      "lists": 1,
-      "links": 50,
-      "checked": 2,
-      "dated": 2,
-      "body": 2,
-      "accepted": 2,
-      "warnings": []
-    },
-    {
-      "source": "文化和旅游部",
-      "lists": 1,
-      "links": 34,
       "checked": 1,
       "dated": 1,
       "body": 1,
@@ -300,13 +280,33 @@
       "warnings": []
     },
     {
+      "source": "商务部",
+      "lists": 1,
+      "links": 50,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
+      "warnings": []
+    },
+    {
+      "source": "文化和旅游部",
+      "lists": 1,
+      "links": 34,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
+      "warnings": []
+    },
+    {
       "source": "国家卫生健康委员会",
       "lists": 1,
       "links": 39,
-      "checked": 2,
-      "dated": 2,
-      "body": 2,
-      "accepted": 2,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "warnings": []
     },
     {
@@ -333,10 +333,10 @@
       "source": "中国人民银行",
       "lists": 1,
       "links": 27,
-      "checked": 1,
-      "dated": 1,
-      "body": 1,
-      "accepted": 1,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "warnings": []
     },
     {
