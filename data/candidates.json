@@ -146,6 +146,22 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "美丽中国行 | 一声猿啼 一簇源火",
+    "published": "2026-12-11",
+    "source": "求是",
+    "byline": "求是网",
+    "url": "https://www.qstheory.cn/20261211/5a92de96bf9a40f1bb22e5c417a22020/c.html",
+    "tags": [
+      "智能技术",
+      "机器人"
+    ],
+    "type": "观点评论",
+    "summary": "这台橘红色的水下机器人刚完成第1000潜次作业，机械手和脐带缆上还留着海水的痕迹。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "第五届京津冀自贸试验区联席活动举办",
     "published": "2026-12-11",
     "source": "光明日报",
@@ -244,6 +260,24 @@
     ],
     "type": "新闻动态",
     "summary": "强化科技创新支撑引领作用，提升原始创新能力，加快关键核心技术攻关，推进科技创新和产业创新深度融合，培育发展新质生产力，支撑经济持续向新向优向好发展。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "推动AI向善、合作共赢",
+    "published": "2026-12-11",
+    "source": "经济日报",
+    "byline": "经济日报新闻客户端",
+    "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261211_3327680.shtml",
+    "tags": [
+      "人工智能",
+      "智能技术",
+      "人工智能治理",
+      "数据要素"
+    ],
+    "type": "新闻动态",
+    "summary": "国际电信联盟（ITU）电信标准化局局长尾上诚藏表示，本次大会召开于一个关键时点：各国政府、主要企业和顶尖研究者对人工智能安全治理的重视程度正在快速上升。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -600,6 +634,24 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "促进网络平台健康规范发展五项建议",
+    "published": "2026-12-11",
+    "source": "求是",
+    "byline": "求是网",
+    "url": "https://www.qstheory.cn/20261211/141edcc19e7f4317bf10267a77f60534/c.html",
+    "tags": [
+      "数据治理",
+      "人工智能",
+      "人工智能治理",
+      "企业创新"
+    ],
+    "type": "观点评论",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "体制机制创新为新质生产力发展注入持续动力（专题深思）",
     "published": "2026-12-11",
     "source": "人民日报",
@@ -680,6 +732,22 @@
     ],
     "type": "新闻动态",
     "summary": "依托完备产业体系和超大规模市场，中国持续为全球供应链稳定提供支撑，让开放红利惠及各方。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "从现实出发，向星辰落笔",
+    "published": "2026-12-11",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195883.html",
+    "tags": [
+      "人工智能",
+      "数字技术"
+    ],
+    "type": "新闻动态",
+    "summary": "当今世界，以人工智能、数字技术、生物技术为代表的高新技术日新月异，深刻塑造社会结构与个体生活。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -16777,72 +16845,6 @@
     ],
     "type": "新闻动态",
     "summary": "全球能源安全面临严峻挑战，三国可以加强沟通和协调，共同维护能源产业链供应链稳定畅通，维护全球能源市场安全稳定。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "习近平主持中俄美元首会晤",
-    "published": "2026-11-20",
-    "source": "人民日报",
-    "byline": "人民日报",
-    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/20/content_30192213.html",
-    "tags": [
-      "供应链",
-      "人工智能",
-      "人工智能治理"
-    ],
-    "type": "新闻动态",
-    "summary": "全球能源安全面临严峻挑战，三国可以加强沟通和协调，共同维护能源产业链供应链稳定畅通，维护全球能源市场安全稳定。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "习近平主持中俄美元首会晤",
-    "published": "2026-11-20",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/20/content_30782.html",
-    "tags": [
-      "供应链",
-      "人工智能",
-      "人工智能治理"
-    ],
-    "type": "新闻动态",
-    "summary": "全球能源安全面临严峻挑战，三国可以加强沟通和协调，共同维护能源产业链供应链稳定畅通，维护全球能源市场安全稳定。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "之江潮涌 改革向新",
-    "published": "2026-11-20",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/20/content_30746.html",
-    "tags": [
-      "供应链",
-      "产业链"
-    ],
-    "type": "新闻动态",
-    "summary": "依托金义综合保税区运营的浙江双重供应链物流园区，把海量小订单“聚零为整、集拼成柜”，提供一站式服务。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "义乌市场，商户用上大模型",
-    "published": "2026-11-20",
-    "source": "人民日报",
-    "byline": "人民日报",
-    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/20/content_30192246.html",
-    "tags": [
-      "人工智能",
-      "供应链"
-    ],
-    "type": "新闻动态",
-    "summary": "客户要民族风的饰品，钟敏把设计元素发给AI（人工智能），草图很快生成，打样周期缩短一半。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
