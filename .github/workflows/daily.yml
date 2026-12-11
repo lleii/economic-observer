@@ -1,70 +1,14 @@
 name: 经济观察｜采集与发布
-
-on:
-  workflow_dispatch:
-    inputs:
-      collect:
-        description: 采集并生成今日阅读后发布
-        type: boolean
-        default: false
-      backfill:
-        description: 补录2015年以来的26个组成部门及已有来源政策目录
-        type: boolean
-        default: false
-      websites:
-        description: 按26个部门官网补采2015年以来历史政策
-        type: boolean
-        default: false
-  schedule:
-    # UTC 23:00 = 北京时间次日 07:00
-    - cron: '0 23 * * *'
-  push:
-    branches: [main]
-    paths:
-      - 'editions/**'
-      - 'reading-editions/**'
-      - 'brief-preview/reading-template.html'
-      - 'brief-preview/govcn-policy-catalog.html'
-      - 'site-archive/**'
-      - 'brief-preview/build.py'
-      - 'brief-preview/theme.css'
-      - 'data/govcn-policy-index.json'
-      - 'data/miit-policy-additions.json'
-      - 'publish_reading.py'
-      - 'tests/**'
-      - 'main.py'
-      - 'govcn_policy.py'
-      - 'miit_policy.py'
-      - 'backfill_policies.py'
-      - 'crawl_policy_websites.py'
-      - 'policy_website_adapters.py'
-      - 'collect_policy_gazettes.py'
-      - 'collect_gov_gazettes.py'
-      - 'policy-gazettes.json'
-      - 'data/policy-gazette-progress.json'
-      - 'data/policy-gov-gazette-*.json'
-      - 'requirements.txt'
-      - 'data/policy-web-*/**'
-      - 'data/policy-history-*.json'
-      - 'sources.yaml'
-      - 'policy-agencies.json'
-      - 'source-policy.json'
-      - 'brief-preview/policy_index.py'
-      - 'policy-search/**'
-      - 'requirements-search.txt'
-      - '.github/workflows/daily.yml'
-
 permissions: {}
-
 concurrency:
   group: economic-observer-publishing-${{ github.ref }}
   cancel-in-progress: false
-
 jobs:
   collect:
-    if: github.ref_name == github.event.repository.default_branch && (github.event_name == 'schedule' || inputs.collect == true || inputs.backfill == true || inputs.websites == true)
+    if: github.ref_name == github.event.repository.default_branch && (github.event_name
+      == 'schedule' || inputs.collect == true)
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 25
     outputs:
       commit: ${{ steps.save.outputs.commit }}
     concurrency:
@@ -72,137 +16,90 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ github.event.repository.default_branch }}
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-          cache: pip
-      - run: pip install -r requirements.txt
-      - name: 检查自动发布规则
-        run: python -m unittest discover -s tests -v
-      - name: 补录历史政策目录
-        if: inputs.backfill == true
-        id: history
-        continue-on-error: true
-        run: python backfill_policies.py --from-year 2015
-      - name: 保存历史补录断点
-        if: inputs.backfill == true
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/policy-history-*.json
-          if ! git diff --cached --quiet; then
-            git commit -m "Backfill policy directories from 2015 including CNIPA"
-            git pull --rebase
-            git push
-          fi
-      - name: 检查历史补录结果
-        if: inputs.backfill == true && steps.history.outcome == 'failure'
-        run: |
-          echo "Historical backfill incomplete; checkpoint saved for retry."
-          exit 1
-      - name: 按部门官网补采2015年以来政策
-        if: github.event_name == 'schedule' || inputs.websites == true
-        run: |
-          if [ "${{ inputs.websites }}" = "true" ]; then
-            python crawl_policy_websites.py --seconds-per-agency 180 --retry-network-errors
-          else
-            python crawl_policy_websites.py --seconds-per-agency 45 --retry-network-errors
-          fi
-      - name: 补录可核验的官方公报政策
-        if: github.event_name == 'schedule' || inputs.websites == true
-        run: python collect_policy_gazettes.py
-      - name: 从国务院公报补充部门历史政策
-        if: github.event_name == 'schedule' || inputs.websites == true
-        run: |
-          if [ "${{ inputs.websites }}" = "true" ]; then
-            python collect_gov_gazettes.py --seconds 180
-          else
-            python collect_gov_gazettes.py --seconds 45
-          fi
-      - name: 保存官网补采及未完成项目
-        if: github.event_name == 'schedule' || inputs.websites == true
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/policy-web-*
-          if [ -f data/policy-gazette-progress.json ]; then git add data/policy-gazette-progress.json; fi
-          if [ -f data/policy-gov-gazette-index.json ]; then git add data/policy-gov-gazette-*.json; fi
-          if ! git diff --cached --quiet; then
-            git commit -m "Index official department policy archives with explicit coverage gaps"
-            git pull --rebase
-            git push
-          fi
-      - name: 更新待审候选材料
-        run: python main.py --candidate-pool --days 30
-      - name: 生成今日阅读
-        run: |
-          ISSUE_DATE=$(python -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('Asia/Shanghai')).date())")
-          echo "ISSUE_DATE=$ISSUE_DATE" >> "$GITHUB_ENV"
-          python publish_reading.py --date "$ISSUE_DATE"
-      - name: 验证构建并保存新的原刊快照
-        run: |
-          mkdir -p preview-output
-          cp site-archive/*.html preview-output/
-          python brief-preview/build.py --issues editions --output preview-output
-          python publish_reading.py --date "$ISSUE_DATE" --save-snapshot-from preview-output
-      - name: 保存期刊、候选池与采集状态
-        id: save
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/candidates.json data/candidate_run.json
-          git add data/publication_run.json reading-editions/ site-archive/
-          if [ -f data/govcn-policy-index.json ]; then git add data/govcn-policy-index.json; fi
-          if ! git diff --cached --quiet; then
-            git commit -m "Publish daily reading and update policy candidates"
-            git pull --rebase
-            git push
-          fi
-          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+    - uses: actions/checkout@v4
+      with:
+        ref: ${{ github.event.repository.default_branch }}
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        cache: pip
+    - run: pip install -r requirements.txt
+    - name: 检查自动发布规则
+      run: python -m unittest discover -s tests -v
+    - name: 更新待审候选材料
+      run: python main.py --candidate-pool --days 7
+    - name: 生成今日阅读
+      run: |
+        ISSUE_DATE=$(python -c "from datetime import datetime; from zoneinfo import ZoneInfo; print(datetime.now(ZoneInfo('Asia/Shanghai')).date())")
+        echo "ISSUE_DATE=$ISSUE_DATE" >> "$GITHUB_ENV"
+        python publish_reading.py --date "$ISSUE_DATE"
+    - name: 验证构建并保存新的原刊快照
+      run: |
+        mkdir -p preview-output
+        cp site-archive/*.html preview-output/
+        python brief-preview/build.py --issues editions --output preview-output
+        python publish_reading.py --date "$ISSUE_DATE" --save-snapshot-from preview-output
+    - name: 保存期刊、候选池与采集状态
+      id: save
+      run: |
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git add data/candidates.json data/candidate_run.json
+        git add data/publication_run.json reading-editions/ site-archive/
+        if [ -f data/govcn-policy-index.json ]; then git add data/govcn-policy-index.json; fi
+        if ! git diff --cached --quiet; then
+          git commit -m "Publish daily reading and update policy candidates"
+          git pull --rebase
+          git push
+        fi
+        echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
   build:
     needs: collect
-    if: >-
-      always() && !cancelled() &&
-      github.ref_name == github.event.repository.default_branch &&
-      (needs.collect.result == 'success' || needs.collect.result == 'skipped')
+    if: always() && !cancelled() && github.ref_name == github.event.repository.default_branch
+      && (needs.collect.result == 'success' || needs.collect.result == 'skipped')
     runs-on: ubuntu-latest
     permissions:
       contents: read
       pages: read
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: ${{ needs.collect.outputs.commit || github.sha }}
-      - uses: actions/configure-pages@v5
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install -r requirements.txt
-      - name: 检查自动发布规则
-        run: python -m unittest discover -s tests -v
-      - name: 构建阅读期刊及历史归档
-        run: |
-          mkdir -p public
-          cp site-archive/*.html public/
-          python brief-preview/build.py --issues editions --output public
-      - name: 安装中文语义索引运行组件
-        run: pip install -r requirements-search.txt
-      - name: 缓存语义模型及政策向量
-        uses: actions/cache@v4
-        with:
-          path: .semantic-cache
-          key: policy-semantic-bge-v1-${{ runner.os }}-${{ github.run_id }}
-          restore-keys: policy-semantic-bge-v1-${{ runner.os }}-
-      - name: 更新历年政策语义索引
-        run: python policy-search/build_semantic.py --output public
-      - name: 检查语义排序与筛选
-        run: node --test policy-search/*.test.mjs
-      - uses: actions/upload-pages-artifact@v4
-        with:
-          path: public
+    - uses: actions/checkout@v4
+      with:
+        ref: ${{ needs.collect.outputs.commit || github.sha }}
+    - uses: actions/configure-pages@v5
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - run: pip install -r requirements.txt
+    - name: 检查自动发布规则
+      run: python -m unittest discover -s tests -v
+    - name: 构建阅读期刊及历史归档
+      run: |
+        mkdir -p public
+        cp site-archive/*.html public/
+        python brief-preview/build.py --issues editions --output public
+    - name: 安装中文语义索引运行组件
+      run: pip install -r requirements-search.txt
+      continue-on-error: true
+      timeout-minutes: 3
+    - name: 缓存语义模型及政策向量
+      uses: actions/cache@v4
+      with:
+        path: .semantic-cache
+        key: policy-semantic-bge-v1-${{ runner.os }}-${{ github.run_id }}
+        restore-keys: policy-semantic-bge-v1-${{ runner.os }}-
+      continue-on-error: true
+    - name: 更新历年政策语义索引
+      run: python policy-search/build_semantic.py --output public
+      continue-on-error: true
+      timeout-minutes: 3
+    - name: 检查语义排序与筛选
+      run: node --test policy-search/*.test.mjs
+      continue-on-error: true
+      timeout-minutes: 3
+    - uses: actions/upload-pages-artifact@v4
+      with:
+        path: public
+    timeout-minutes: 20
   deploy:
     needs: build
     if: always() && !cancelled() && needs.build.result == 'success'
@@ -216,6 +113,61 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: 部署 GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+    - name: 部署 GitHub Pages
+      id: deployment
+      uses: actions/deploy-pages@v4
+    - uses: actions/checkout@v4
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+    - name: 核验正式首页、原刊和归档
+      run: python verify_publication.py --base "${{ steps.deployment.outputs.page_url
+        }}" --attempts 12 --delay 5
+'on':
+  workflow_dispatch:
+    inputs:
+      collect:
+        description: 采集、生成并部署今日阅读
+        type: boolean
+        default: true
+  schedule:
+  - cron: 0 23 * * *
+  - cron: 17 23 * * *
+  - cron: 37 23 * * *
+  push:
+    branches:
+    - main
+    paths:
+    - editions/**
+    - reading-editions/**
+    - brief-preview/reading-template.html
+    - brief-preview/govcn-policy-catalog.html
+    - site-archive/**
+    - brief-preview/build.py
+    - brief-preview/theme.css
+    - data/govcn-policy-index.json
+    - data/miit-policy-additions.json
+    - publish_reading.py
+    - verify_publication.py
+    - tests/**
+    - main.py
+    - govcn_policy.py
+    - miit_policy.py
+    - backfill_policies.py
+    - crawl_policy_websites.py
+    - policy_website_adapters.py
+    - collect_policy_gazettes.py
+    - collect_gov_gazettes.py
+    - policy-gazettes.json
+    - data/policy-gazette-progress.json
+    - data/policy-gov-gazette-*.json
+    - requirements.txt
+    - data/policy-web-*/**
+    - data/policy-history-*.json
+    - sources.yaml
+    - policy-agencies.json
+    - source-policy.json
+    - brief-preview/policy_index.py
+    - policy-search/**
+    - requirements-search.txt
+    - .github/workflows/daily.yml

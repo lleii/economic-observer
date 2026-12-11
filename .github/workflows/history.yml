@@ -1,0 +1,86 @@
+name: 经济观察｜历史政策维护（独立运行）
+'on':
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: 补录2015年以来的26个组成部门及已有来源政策目录
+        type: boolean
+        default: false
+      websites:
+        description: 按26个部门官网补采2015年以来历史政策
+        type: boolean
+        default: false
+permissions: {}
+jobs:
+  history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: write
+    concurrency:
+      group: economic-observer-history
+      cancel-in-progress: false
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        ref: ${{ github.event.repository.default_branch }}
+    - uses: actions/setup-python@v5
+      with:
+        python-version: '3.12'
+        cache: pip
+    - run: pip install -r requirements.txt
+    - name: 检查自动发布规则
+      run: python -m unittest discover -s tests -v
+    - name: 补录历史政策目录
+      if: inputs.backfill == true
+      id: history
+      continue-on-error: true
+      run: python backfill_policies.py --from-year 2015
+    - name: 保存历史补录断点
+      if: inputs.backfill == true
+      run: |
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git add data/policy-history-*.json
+        if ! git diff --cached --quiet; then
+          git commit -m "Backfill policy directories from 2015 including CNIPA"
+          git pull --rebase
+          git push
+        fi
+    - name: 检查历史补录结果
+      if: inputs.backfill == true && steps.history.outcome == 'failure'
+      run: |
+        echo "Historical backfill incomplete; checkpoint saved for retry."
+        exit 1
+    - name: 按部门官网补采2015年以来政策
+      if: inputs.websites == true
+      run: |
+        if [ "${{ inputs.websites }}" = "true" ]; then
+          python crawl_policy_websites.py --seconds-per-agency 180 --retry-network-errors
+        else
+          python crawl_policy_websites.py --seconds-per-agency 45 --retry-network-errors
+        fi
+    - name: 补录可核验的官方公报政策
+      if: inputs.websites == true
+      run: python collect_policy_gazettes.py
+    - name: 从国务院公报补充部门历史政策
+      if: inputs.websites == true
+      run: |
+        if [ "${{ inputs.websites }}" = "true" ]; then
+          python collect_gov_gazettes.py --seconds 180
+        else
+          python collect_gov_gazettes.py --seconds 45
+        fi
+    - name: 保存官网补采及未完成项目
+      if: inputs.websites == true
+      run: |
+        git config user.name 'github-actions[bot]'
+        git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+        git add data/policy-web-*
+        if [ -f data/policy-gazette-progress.json ]; then git add data/policy-gazette-progress.json; fi
+        if [ -f data/policy-gov-gazette-index.json ]; then git add data/policy-gov-gazette-*.json; fi
+        if ! git diff --cached --quiet; then
+          git commit -m "Index official department policy archives with explicit coverage gaps"
+          git pull --rebase
+          git push
+        fi
