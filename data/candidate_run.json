@@ -1,29 +1,27 @@
 {
-  "updated": "2026-12-12T20:02:44.433035+08:00",
+  "updated": "2026-12-12T20:21:54.697373+08:00",
   "total": 1000,
   "sources": [
     {
       "source": "人民日报",
       "lists": 3,
-      "links": 230,
+      "links": 231,
       "checked": 75,
       "dated": 75,
       "body": 71,
       "accepted": 9,
       "other_origin": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='paper.people.com.cn', port=443): Read timed out. (read timeout=15)"
-      ]
+      "warnings": []
     },
     {
       "source": "经济日报",
       "lists": 2,
       "links": 87,
       "checked": 75,
-      "dated": 3,
-      "body": 2,
-      "accepted": 1,
-      "other_origin": 72,
+      "dated": 2,
+      "body": 1,
+      "accepted": 0,
+      "other_origin": 73,
       "warnings": []
     },
     {
@@ -33,7 +31,7 @@
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 10,
+      "accepted": 9,
       "other_origin": 0,
       "warnings": []
     },
