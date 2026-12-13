@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T18:02:54.615291+08:00",
+  "updated": "2026-12-13T18:15:07.443645+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,10 +8,12 @@
       "links": 183,
       "checked": 75,
       "dated": 75,
-      "body": 68,
+      "body": 67,
       "accepted": 9,
       "other_origin": 0,
-      "warnings": []
+      "warnings": [
+        "HTTPSConnectionPool(host='paper.people.com.cn', port=443): Read timed out. (read timeout=15)"
+      ]
     },
     {
       "source": "经济日报",
@@ -88,14 +90,16 @@
     },
     {
       "source": "工业和信息化部",
-      "lists": 4,
+      "lists": 3,
       "links": 95,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
       "other_origin": 0,
-      "warnings": [],
+      "warnings": [
+        "HTTPSConnectionPool(host='www.miit.gov.cn', port=443): Read timed out. (read timeout=8)"
+      ],
       "library_pages": 2,
       "department_unverified": 0
     },
