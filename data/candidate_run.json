@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T18:51:21.027767+08:00",
+  "updated": "2026-12-14T18:59:21.401424+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,10 +8,12 @@
       "links": 181,
       "checked": 75,
       "dated": 75,
-      "body": 65,
-      "accepted": 15,
+      "body": 63,
+      "accepted": 11,
       "other_origin": 0,
-      "warnings": []
+      "warnings": [
+        "HTTPSConnectionPool(host='paper.people.com.cn', port=443): Read timed out. (read timeout=15)"
+      ]
     },
     {
       "source": "经济日报",
