@@ -84,6 +84,22 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "荠香漫沃野 富民兴城乡 河南虞城以荠菜产业赋能乡村全面振兴",
+    "published": "2026-12-14",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196142.html",
+    "tags": [
+      "产业经济",
+      "供应链"
+    ],
+    "type": "新闻动态",
+    "summary": "随着荠菜种植规模持续扩大、产业链条不断完善，传统品种产量偏低、品质参差不齐的产业发展短板逐步显现，制约产业升级与高质量发展。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "芯片间有条“光速通道”",
     "published": "2026-12-14",
     "source": "光明日报",
@@ -695,6 +711,38 @@
     ],
     "type": "观点评论",
     "summary": "深圳的科创资源加快与珠江西岸的制造业资源对接，中山雄厚的制造业基础也强化了深圳研发的韧性与底气，形成科创赋能制造、制造反哺科创的正向循环。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "为“六张网”建设搭好金融“资金桥”（财经茶座）",
+    "published": "2026-12-14",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196140.html",
+    "tags": [
+      "算力",
+      "企业创新"
+    ],
+    "type": "新闻动态",
+    "summary": "中央经济工作会议提出，引导金融机构加大对科技创新、“六张网”建设、民营和中小微企业、服务消费等领域的支持力度。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "中原小城宠物产业名气大（财经深一度·宝藏小城的出口生意经）",
+    "published": "2026-12-14",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/14/content_30196139.html",
+    "tags": [
+      "供应链",
+      "产业经济"
+    ],
+    "type": "新闻动态",
+    "summary": "市级领导还牵头挂帅成立产业链推进专班，召陵区组建宠物产业发展服务中心，大力做起宠物食品出海等生意。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -16791,56 +16839,6 @@
     ],
     "type": "观点评论",
     "summary": "从古老的文化遗产到现代都市生活，从传统节日到科技创新，中文让人们有机会走进真实、立体的中国，感受中华文明的悠久历史与当代中国的蓬勃生机。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "【光明时评】“先使用后付费”加快科技成果转化",
-    "published": "2026-11-23",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/23/content_30965.html",
-    "tags": [
-      "企业创新",
-      "成果转化"
-    ],
-    "type": "观点评论",
-    "summary": "从完善科研人员激励、改进成果评价，到推动专利应用、降低企业承接门槛，相关改革逐步向成果转化的供需对接和交易环节深入。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "“田间地头”的文化遗产也要传承保护好",
-    "published": "2026-11-23",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/23/content_30966.html",
-    "tags": [
-      "产业经济",
-      "供应链"
-    ],
-    "type": "观点评论",
-    "summary": "遗产保护与产业发展相辅相成，文化价值转化为经济价值，经济收益反过来支撑保护传承，就能形成良性循环。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "“灵晟”蝉联全球第一，含金量几何？（创新谈）",
-    "published": "2026-11-23",
-    "source": "人民日报",
-    "byline": "人民日报",
-    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/23/content_30192662.html",
-    "tags": [
-      "数字经济",
-      "新质生产力",
-      "供应链",
-      "算力"
-    ],
-    "type": "新闻动态",
-    "summary": "未来还要积极延伸产业链，推动数字经济与实体经济深度融合，不断把算力优势转化为发展优势。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
