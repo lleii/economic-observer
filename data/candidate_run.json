@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:20:04.015839+08:00",
+  "updated": "2026-12-16T00:52:29.101625+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "links": 180,
       "checked": 75,
       "dated": 75,
-      "body": 65,
-      "accepted": 14,
+      "body": 64,
+      "accepted": 8,
       "other_origin": 0,
       "warnings": [
         "404 Client Error: Not Found for url: https://paper.people.com.cn/rmrb/pc/layout/202612/16/node_01.html"
@@ -19,10 +19,10 @@
       "source": "经济日报",
       "lists": 2,
       "links": 86,
-      "checked": 70,
-      "dated": 19,
-      "body": 19,
-      "accepted": 8,
+      "checked": 66,
+      "dated": 15,
+      "body": 15,
+      "accepted": 4,
       "other_origin": 51,
       "warnings": []
     },
@@ -33,7 +33,7 @@
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 14,
+      "accepted": 10,
       "other_origin": 0,
       "warnings": [
         "404 Client Error: Not Found for url: https://epaper.gmw.cn/gmrb/html/layout/202612/16/node_01.html"
@@ -46,7 +46,7 @@
       "checked": 75,
       "dated": 36,
       "body": 36,
-      "accepted": 4,
+      "accepted": 2,
       "other_origin": 39,
       "warnings": []
     },
@@ -54,10 +54,10 @@
       "source": "中国政府网",
       "lists": 1,
       "links": 1121,
-      "checked": 2,
-      "dated": 2,
-      "body": 2,
-      "accepted": 2,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "other_origin": 0,
       "warnings": [],
       "unverified": 0
