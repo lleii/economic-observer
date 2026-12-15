@@ -1,51 +1,49 @@
 {
-  "updated": "2026-12-14T18:59:21.401424+08:00",
+  "updated": "2026-12-15T14:57:06.476211+08:00",
   "total": 1000,
   "sources": [
     {
       "source": "人民日报",
       "lists": 3,
-      "links": 181,
+      "links": 222,
       "checked": 75,
       "dated": 75,
-      "body": 63,
-      "accepted": 11,
+      "body": 69,
+      "accepted": 26,
       "other_origin": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='paper.people.com.cn', port=443): Read timed out. (read timeout=15)"
-      ]
+      "warnings": []
     },
     {
       "source": "经济日报",
       "lists": 2,
-      "links": 87,
+      "links": 89,
       "checked": 75,
-      "dated": 4,
-      "body": 4,
-      "accepted": 0,
-      "other_origin": 71,
+      "dated": 5,
+      "body": 5,
+      "accepted": 3,
+      "other_origin": 70,
       "warnings": []
     },
     {
       "source": "光明日报",
       "lists": 3,
-      "links": 166,
+      "links": 177,
       "checked": 75,
       "dated": 75,
-      "body": 73,
-      "accepted": 8,
+      "body": 75,
+      "accepted": 22,
       "other_origin": 0,
       "warnings": []
     },
     {
       "source": "求是",
       "lists": 1,
-      "links": 91,
+      "links": 92,
       "checked": 75,
-      "dated": 36,
-      "body": 36,
-      "accepted": 3,
-      "other_origin": 39,
+      "dated": 35,
+      "body": 35,
+      "accepted": 4,
+      "other_origin": 40,
       "warnings": []
     },
     {
@@ -91,11 +89,11 @@
     {
       "source": "工业和信息化部",
       "lists": 4,
-      "links": 95,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "links": 96,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "other_origin": 0,
       "warnings": [],
       "library_pages": 2,
@@ -164,11 +162,11 @@
     {
       "source": "公安部",
       "lists": 1,
-      "links": 18,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "links": 19,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "warnings": []
     },
     {
@@ -184,11 +182,11 @@
     {
       "source": "民政部",
       "lists": 1,
-      "links": 30,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "links": 31,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "warnings": []
     },
     {
@@ -204,21 +202,21 @@
     {
       "source": "财政部",
       "lists": 2,
-      "links": 74,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "links": 75,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "warnings": []
     },
     {
       "source": "人力资源和社会保障部",
       "lists": 1,
-      "links": 34,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "links": 35,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "warnings": []
     },
     {
