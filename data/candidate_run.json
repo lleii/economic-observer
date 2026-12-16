@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:13:48.714410+08:00",
+  "updated": "2026-12-16T18:17:53.689815+08:00",
   "total": 1000,
   "sources": [
     {
@@ -9,7 +9,7 @@
       "checked": 75,
       "dated": 75,
       "body": 65,
-      "accepted": 15,
+      "accepted": 14,
       "other_origin": 0,
       "warnings": []
     },
@@ -17,11 +17,11 @@
       "source": "经济日报",
       "lists": 2,
       "links": 88,
-      "checked": 73,
-      "dated": 18,
-      "body": 18,
-      "accepted": 10,
-      "other_origin": 55,
+      "checked": 66,
+      "dated": 12,
+      "body": 12,
+      "accepted": 4,
+      "other_origin": 54,
       "warnings": []
     },
     {
@@ -31,7 +31,7 @@
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 13,
+      "accepted": 10,
       "other_origin": 0,
       "warnings": []
     },
@@ -42,7 +42,7 @@
       "checked": 75,
       "dated": 36,
       "body": 36,
-      "accepted": 5,
+      "accepted": 4,
       "other_origin": 39,
       "warnings": []
     },
