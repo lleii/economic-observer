@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T18:01:53.018762+08:00",
+  "updated": "2026-12-16T18:13:48.714410+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "links": 259,
       "checked": 75,
       "dated": 75,
-      "body": 71,
-      "accepted": 30,
+      "body": 65,
+      "accepted": 15,
       "other_origin": 0,
       "warnings": []
     },
@@ -17,11 +17,11 @@
       "source": "经济日报",
       "lists": 2,
       "links": 88,
-      "checked": 75,
-      "dated": 16,
-      "body": 16,
-      "accepted": 7,
-      "other_origin": 59,
+      "checked": 73,
+      "dated": 18,
+      "body": 18,
+      "accepted": 10,
+      "other_origin": 55,
       "warnings": []
     },
     {
@@ -31,7 +31,7 @@
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 24,
+      "accepted": 13,
       "other_origin": 0,
       "warnings": []
     },
@@ -42,7 +42,7 @@
       "checked": 75,
       "dated": 36,
       "body": 36,
-      "accepted": 9,
+      "accepted": 5,
       "other_origin": 39,
       "warnings": []
     },
@@ -88,17 +88,14 @@
     },
     {
       "source": "工业和信息化部",
-      "lists": 2,
+      "lists": 4,
       "links": 96,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
       "other_origin": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='www.miit.gov.cn', port=443): Max retries exceeded with url: /zwgk/zcjd/index.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.miit.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
-        "HTTPSConnectionPool(host='www.miit.gov.cn', port=443): Max retries exceeded with url: /zwgk/zcwj/wjfb/tz/index.html (Caused by NewConnectionError(\"HTTPSConnection(host='www.miit.gov.cn', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
-      ],
+      "warnings": [],
       "library_pages": 2,
       "department_unverified": 0
     },
