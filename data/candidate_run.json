@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:05:52.730885+08:00",
+  "updated": "2026-12-17T10:56:27.414457+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "links": 286,
       "checked": 75,
       "dated": 75,
-      "body": 72,
-      "accepted": 23,
+      "body": 71,
+      "accepted": 9,
       "other_origin": 0,
       "warnings": []
     },
@@ -20,7 +20,7 @@
       "checked": 75,
       "dated": 2,
       "body": 2,
-      "accepted": 1,
+      "accepted": 0,
       "other_origin": 73,
       "warnings": []
     },
@@ -31,7 +31,7 @@
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 24,
+      "accepted": 11,
       "other_origin": 0,
       "warnings": []
     },
@@ -42,7 +42,7 @@
       "checked": 75,
       "dated": 36,
       "body": 36,
-      "accepted": 6,
+      "accepted": 4,
       "other_origin": 39,
       "warnings": []
     },
@@ -203,20 +203,20 @@
       "source": "财政部",
       "lists": 2,
       "links": 76,
-      "checked": 1,
-      "dated": 1,
-      "body": 1,
-      "accepted": 1,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "warnings": []
     },
     {
       "source": "人力资源和社会保障部",
       "lists": 1,
       "links": 36,
-      "checked": 1,
-      "dated": 1,
-      "body": 1,
-      "accepted": 1,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "warnings": []
     },
     {
@@ -303,10 +303,10 @@
       "source": "国家卫生健康委员会",
       "lists": 1,
       "links": 40,
-      "checked": 1,
-      "dated": 1,
-      "body": 1,
-      "accepted": 1,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "warnings": []
     },
     {
