@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T10:28:35.796145+08:00",
+  "updated": "2026-12-18T10:40:32.438524+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "links": 273,
       "checked": 75,
       "dated": 75,
-      "body": 68,
-      "accepted": 15,
+      "body": 67,
+      "accepted": 12,
       "other_origin": 0,
       "warnings": []
     },
