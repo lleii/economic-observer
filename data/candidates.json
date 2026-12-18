@@ -82,6 +82,42 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "贵州 扩大高水平对外开放 从内陆腹地走向开放前沿",
+    "published": "2026-12-18",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197461.html",
+    "tags": [
+      "供应链",
+      "产业经济",
+      "算力",
+      "数字经济"
+    ],
+    "type": "新闻动态",
+    "summary": "依托不断织密的立体交通网，贵州的新能源汽车、绿色化工、特色农产品等“贵州造”产品高效运出，全省的产业链、供应链嵌入全球市场。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "聚力全链协同 共创美好未来 康师傅携多项成果亮相2026企业家博鳌论坛",
+    "published": "2026-12-18",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197451.html",
+    "tags": [
+      "供应链",
+      "数字化转型",
+      "数字经济",
+      "智能经济"
+    ],
+    "type": "新闻动态",
+    "summary": "康师傅以一只空瓶为支点，带动产业链上下游探索rPET饮料空瓶循环之路，推动可持续实践从工厂末端延伸至产品源头、从单一环节走向全链路闭环。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "职工医保个账资金，能买啥（政策问答·回应关切）",
     "published": "2026-12-18",
     "source": "人民日报",
@@ -109,6 +145,24 @@
     ],
     "type": "新闻动态",
     "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "精准发力，拓宽词元出海新航道（有所思）",
+    "published": "2026-12-18",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197453.html",
+    "tags": [
+      "人工智能",
+      "智能技术",
+      "智能经济",
+      "企业创新"
+    ],
+    "type": "新闻动态",
+    "summary": "近年来，我国积极拥抱人工智能发展，加强人工智能科技创新，智能经济核心产业规模已经超过万亿元人民币。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -291,6 +345,24 @@
     ],
     "type": "新闻动态",
     "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "推动产业提质升级 加快培育壮大新动能",
+    "published": "2026-12-18",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197455.html",
+    "tags": [
+      "人工智能",
+      "智能经济",
+      "供应链",
+      "数字经济"
+    ],
+    "type": "新闻动态",
+    "summary": "里工实业市场部负责人曹煜然认为，具身智能转化为生产力，尚需破解数据、技能泛化等关键课题。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -16755,71 +16827,6 @@
     "byline": "光明日报",
     "url": "https://epaper.gmw.cn/gmrb/html/content/202611/28/content_31471.html",
     "tags": [
-      "人工智能",
-      "产业经济"
-    ],
-    "type": "新闻动态",
-    "summary": "暂未提取",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "这本生命“天书”有什么奥妙（院士讲科普）",
-    "published": "2026-11-28",
-    "source": "人民日报",
-    "byline": "人民日报",
-    "url": "https://paper.people.com.cn/rmrb/pc/content/202611/28/content_30193514.html",
-    "tags": [
-      "人工智能",
-      "智能技术"
-    ],
-    "type": "新闻动态",
-    "summary": "依靠人工智能技术，我们能更好地去理解“天书”背后的“语法和含义”，发展出生物医药的新范式——从海量数据中识别致病机理，理解疾病与衰老，助力新药研发。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "突出党的创新理论在党员、干部教育培训中的主课地位",
-    "published": "2026-11-28",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/28/content_31495.html",
-    "tags": [
-      "企业创新",
-      "成果转化"
-    ],
-    "type": "观点评论",
-    "summary": "要把习近平党建思想作为重点课程，引导学员更好地用科学理论指导党性锻炼实践，使理论学习的过程成为锤炼坚强党性的过程，把理论学习成果转化为增强学员党性的精神营养。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "激活寒旱地 唱响强农歌",
-    "published": "2026-11-28",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/28/content_31496.html",
-    "tags": [
-      "供应链",
-      "产业链"
-    ],
-    "type": "新闻动态",
-    "summary": "30多公里外，在八步沙羊产业链服务中心，记者看到，借助手机申报、系统自动核验，不到3分钟，来自新疆的客商就拿到了动物检疫合格证明。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "法治为跨境经贸护航",
-    "published": "2026-11-28",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202611/28/content_31498.html",
-    "tags": [
-      "算力",
       "人工智能",
       "产业经济"
     ],
