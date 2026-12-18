@@ -1,49 +1,49 @@
 {
-  "updated": "2026-12-17T11:29:20.321370+08:00",
+  "updated": "2026-12-18T09:52:38.523380+08:00",
   "total": 1000,
   "sources": [
     {
       "source": "人民日报",
       "lists": 3,
-      "links": 286,
+      "links": 273,
       "checked": 75,
       "dated": 75,
       "body": 71,
-      "accepted": 8,
+      "accepted": 25,
       "other_origin": 0,
       "warnings": []
     },
     {
       "source": "经济日报",
       "lists": 2,
-      "links": 88,
+      "links": 87,
       "checked": 75,
       "dated": 2,
       "body": 2,
-      "accepted": 0,
+      "accepted": 1,
       "other_origin": 73,
       "warnings": []
     },
     {
       "source": "光明日报",
       "lists": 3,
-      "links": 216,
+      "links": 211,
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 11,
+      "accepted": 27,
       "other_origin": 0,
       "warnings": []
     },
     {
       "source": "求是",
       "lists": 1,
-      "links": 93,
+      "links": 94,
       "checked": 75,
-      "dated": 36,
-      "body": 36,
-      "accepted": 4,
-      "other_origin": 39,
+      "dated": 35,
+      "body": 35,
+      "accepted": 5,
+      "other_origin": 40,
       "warnings": []
     },
     {
