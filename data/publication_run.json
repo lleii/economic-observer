@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-18T10:41:55.445456+08:00",
-  "issue": "2026-12-18",
-  "material": "2026-12-17",
-  "outcome": "already_published",
-  "articles": 50,
+  "updated": "2026-12-19T09:50:23.451789+08:00",
+  "issue": "2026-12-19",
+  "material": "2026-12-18",
+  "outcome": "created",
+  "articles": 58,
   "sections": {
-    "0": 45,
+    "0": 53,
     "1": 5,
     "2": 0
   },
-  "supplements": 5
+  "supplements": 3
 }
