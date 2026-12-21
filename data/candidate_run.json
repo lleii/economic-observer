@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T09:44:02.619318+08:00",
+  "updated": "2026-12-21T10:17:48.149799+08:00",
   "total": 1000,
   "sources": [
     {
@@ -9,7 +9,7 @@
       "checked": 75,
       "dated": 75,
       "body": 66,
-      "accepted": 28,
+      "accepted": 12,
       "other_origin": 0,
       "warnings": []
     },
@@ -30,8 +30,8 @@
       "links": 157,
       "checked": 75,
       "dated": 75,
-      "body": 74,
-      "accepted": 24,
+      "body": 73,
+      "accepted": 8,
       "other_origin": 0,
       "warnings": []
     },
@@ -251,111 +251,93 @@
     },
     {
       "source": "交通运输部",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 37,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "水利部",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 8,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "农业农村部",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 43,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "商务部",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 50,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "文化和旅游部",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 36,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "国家卫生健康委员会",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 41,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "退役军人事务部",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 1,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "应急管理部",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 12,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "中国人民银行",
-      "lists": 0,
-      "links": 0,
+      "lists": 1,
+      "links": 27,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     },
     {
       "source": "审计署",
@@ -365,9 +347,7 @@
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": [
-        "HTTPSConnectionPool(host='sousuo.www.gov.cn', port=443): Read timed out. (read timeout=20)"
-      ]
+      "warnings": []
     }
   ]
 }
