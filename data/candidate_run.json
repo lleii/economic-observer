@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T11:38:08.779458+08:00",
+  "updated": "2026-12-22T11:57:43.634980+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "links": 216,
       "checked": 75,
       "dated": 75,
-      "body": 69,
-      "accepted": 28,
+      "body": 63,
+      "accepted": 13,
       "other_origin": 0,
       "warnings": []
     },
@@ -18,10 +18,10 @@
       "lists": 2,
       "links": 95,
       "checked": 75,
-      "dated": 4,
-      "body": 4,
-      "accepted": 3,
-      "other_origin": 71,
+      "dated": 2,
+      "body": 2,
+      "accepted": 0,
+      "other_origin": 73,
       "warnings": []
     },
     {
@@ -31,7 +31,7 @@
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 21,
+      "accepted": 7,
       "other_origin": 0,
       "warnings": []
     },
@@ -39,10 +39,10 @@
       "source": "求是",
       "lists": 1,
       "links": 91,
-      "checked": 74,
-      "dated": 36,
-      "body": 36,
-      "accepted": 3,
+      "checked": 75,
+      "dated": 37,
+      "body": 37,
+      "accepted": 2,
       "other_origin": 38,
       "warnings": []
     },
