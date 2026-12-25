@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T11:12:21.824591+08:00",
+  "updated": "2026-12-25T11:20:54.343402+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "links": 283,
       "checked": 75,
       "dated": 75,
-      "body": 67,
-      "accepted": 12,
+      "body": 66,
+      "accepted": 11,
       "other_origin": 0,
       "warnings": []
     },
@@ -39,11 +39,11 @@
       "source": "求是",
       "lists": 1,
       "links": 92,
-      "checked": 72,
+      "checked": 73,
       "dated": 35,
       "body": 35,
       "accepted": 0,
-      "other_origin": 37,
+      "other_origin": 38,
       "warnings": []
     },
     {
