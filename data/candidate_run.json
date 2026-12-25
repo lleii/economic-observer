@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-24T11:40:07.610366+08:00",
+  "updated": "2026-12-25T10:51:22.445184+08:00",
   "total": 1000,
   "sources": [
     {
       "source": "人民日报",
       "lists": 3,
-      "links": 291,
+      "links": 283,
       "checked": 75,
       "dated": 75,
-      "body": 69,
-      "accepted": 12,
+      "body": 70,
+      "accepted": 21,
       "other_origin": 0,
       "warnings": []
     },
     {
       "source": "经济日报",
       "lists": 2,
-      "links": 103,
+      "links": 104,
       "checked": 75,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
-      "other_origin": 75,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
+      "other_origin": 74,
       "warnings": []
     },
     {
       "source": "光明日报",
       "lists": 3,
-      "links": 204,
+      "links": 202,
       "checked": 75,
       "dated": 75,
       "body": 75,
-      "accepted": 12,
+      "accepted": 22,
       "other_origin": 0,
       "warnings": []
     },
@@ -39,21 +39,21 @@
       "source": "求是",
       "lists": 1,
       "links": 92,
-      "checked": 74,
-      "dated": 37,
-      "body": 37,
-      "accepted": 0,
+      "checked": 75,
+      "dated": 38,
+      "body": 38,
+      "accepted": 6,
       "other_origin": 37,
       "warnings": []
     },
     {
       "source": "中国政府网",
       "lists": 1,
-      "links": 1122,
-      "checked": 0,
-      "dated": 0,
-      "body": 0,
-      "accepted": 0,
+      "links": 1123,
+      "checked": 1,
+      "dated": 1,
+      "body": 1,
+      "accepted": 1,
       "other_origin": 0,
       "warnings": [],
       "unverified": 0
@@ -88,36 +88,40 @@
     },
     {
       "source": "工业和信息化部",
-      "lists": 4,
-      "links": 100,
+      "lists": 2,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
       "other_origin": 0,
-      "warnings": [],
-      "library_pages": 2,
-      "department_unverified": 0
+      "warnings": [
+        "工信部政策文件库：403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%B7%A5%E4%B8%9A%E5%92%8C%E4%BF%A1%E6%81%AF%E5%8C%96%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "国家知识产权局",
-      "lists": 1,
-      "links": 15,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%9B%BD%E5%AE%B6%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E5%B1%80&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "外交部",
-      "lists": 1,
-      "links": 3,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%A4%96%E4%BA%A4%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "国防部",
@@ -127,47 +131,57 @@
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%9B%BD%E9%98%B2%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "教育部",
-      "lists": 1,
-      "links": 39,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E6%95%99%E8%82%B2%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "科学技术部",
-      "lists": 1,
-      "links": 12,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E7%A7%91%E5%AD%A6%E6%8A%80%E6%9C%AF%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "国家民族事务委员会",
-      "lists": 1,
-      "links": 4,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%9B%BD%E5%AE%B6%E6%B0%91%E6%97%8F%E4%BA%8B%E5%8A%A1%E5%A7%94%E5%91%98%E4%BC%9A&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "公安部",
-      "lists": 1,
-      "links": 20,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%85%AC%E5%AE%89%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "国家安全部",
@@ -177,167 +191,201 @@
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%9B%BD%E5%AE%B6%E5%AE%89%E5%85%A8%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "民政部",
-      "lists": 1,
-      "links": 32,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E6%B0%91%E6%94%BF%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "司法部",
-      "lists": 1,
-      "links": 7,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%8F%B8%E6%B3%95%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "财政部",
-      "lists": 2,
-      "links": 76,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E8%B4%A2%E6%94%BF%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "人力资源和社会保障部",
-      "lists": 1,
-      "links": 36,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E4%BA%BA%E5%8A%9B%E8%B5%84%E6%BA%90%E5%92%8C%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%9A%9C%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "自然资源部",
-      "lists": 1,
-      "links": 36,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E8%87%AA%E7%84%B6%E8%B5%84%E6%BA%90%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "生态环境部",
-      "lists": 1,
-      "links": 27,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "住房和城乡建设部",
-      "lists": 1,
-      "links": 32,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E4%BD%8F%E6%88%BF%E5%92%8C%E5%9F%8E%E4%B9%A1%E5%BB%BA%E8%AE%BE%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "交通运输部",
-      "lists": 1,
-      "links": 38,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E4%BA%A4%E9%80%9A%E8%BF%90%E8%BE%93%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "水利部",
-      "lists": 1,
-      "links": 10,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E6%B0%B4%E5%88%A9%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "农业农村部",
-      "lists": 1,
-      "links": 44,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%86%9C%E4%B8%9A%E5%86%9C%E6%9D%91%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "商务部",
-      "lists": 1,
-      "links": 50,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%95%86%E5%8A%A1%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "文化和旅游部",
-      "lists": 1,
-      "links": 36,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E6%96%87%E5%8C%96%E5%92%8C%E6%97%85%E6%B8%B8%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "国家卫生健康委员会",
-      "lists": 1,
-      "links": 41,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%9B%BD%E5%AE%B6%E5%8D%AB%E7%94%9F%E5%81%A5%E5%BA%B7%E5%A7%94%E5%91%98%E4%BC%9A&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "退役军人事务部",
-      "lists": 1,
-      "links": 1,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E9%80%80%E5%BD%B9%E5%86%9B%E4%BA%BA%E4%BA%8B%E5%8A%A1%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "应急管理部",
-      "lists": 1,
-      "links": 12,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%BA%94%E6%80%A5%E7%AE%A1%E7%90%86%E9%83%A8&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "中国人民银行",
-      "lists": 1,
-      "links": 27,
+      "lists": 0,
+      "links": 0,
       "checked": 0,
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E4%B8%AD%E5%9B%BD%E4%BA%BA%E6%B0%91%E9%93%B6%E8%A1%8C&bmpubyear=2026&q=&p=1&n=50"
+      ]
     },
     {
       "source": "审计署",
@@ -347,7 +395,9 @@
       "dated": 0,
       "body": 0,
       "accepted": 0,
-      "warnings": []
+      "warnings": [
+        "403 Client Error: Forbidden for url: https://sousuo.www.gov.cn/search-gov/data?t=zhengcelibrary_bm&bmfl=%E5%AE%A1%E8%AE%A1%E7%BD%B2&bmpubyear=2026&q=&p=1&n=50"
+      ]
     }
   ]
 }
