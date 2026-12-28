@@ -1,0 +1,657 @@
+{
+  "date": "2026-12-28",
+  "material": "2026-12-27",
+  "status": "自动阅读",
+  "items": [
+    {
+      "title": "2025年全国高校院所科技成果转化总合同金额突破2300亿元",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33955.html",
+      "type": "新闻动态",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "section": 0,
+      "takeaway": "从2025年度情况看，高校院所科技成果转化总体保持活跃，转化规模稳中有升，科技创新与产业创新融合更加紧密。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "“湾区标准”带动三地同频共振",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343302.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "人工智能",
+        "算力",
+        "数字经济",
+        "供应链"
+      ],
+      "section": 0,
+      "takeaway": "《大湾区算力网络总体技术要求》让三地现有的算力中心无需大规模底层改造，就能以标准化方式接入大湾区算力网络，实现算力资源共建共享。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【全力做好2027年经济工作】促进投资止跌回稳",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343278.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "产业经济",
+        "企业创新",
+        "供应链",
+        "新质生产力"
+      ],
+      "section": 0,
+      "takeaway": "总量承压的同时，新动能投资快速增长，投资向科技创新、产业升级、绿色低碳等领域加快集聚。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "【新能源产业探析⑤】“走出去”不能只靠低价",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343280.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "企业创新"
+      ],
+      "section": 0,
+      "takeaway": "有头部企业深耕海外市场发现，海外需要的不仅是中国制造的产品，更需要中国在新能源产业发展历程中积累的技术、经验、人才和系统化制造等软实力。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "世界经济：在多重冲击中寻找增长新动能",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33981.html",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "数字经济",
+        "人工智能"
+      ],
+      "section": 0,
+      "takeaway": "人工智能投资成为推动全球经济增长和国际贸易扩张的重要动力，全球产业链供应链加速调整，区域经济合作和数字贸易的重要性进一步上升。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中国制造强国发展指数跃居全球第三",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33953.html",
+      "type": "新闻动态",
+      "keywords": [
+        "产业经济",
+        "新质生产力",
+        "数字化转型",
+        "供应链"
+      ],
+      "section": 0,
+      "takeaway": "报告指出，中国产业体系完整、产业链健全，是全球唯一拥有联合国产业分类中全部工业门类的国家。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中核工程 聚核能之力 护国泰民安",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200072.html",
+      "type": "新闻动态",
+      "keywords": [
+        "企业创新",
+        "供应链"
+      ],
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。"
+    },
+    {
+      "title": "为世界经济谋增长，中国方案如何作答",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33947.html",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "企业创新",
+        "智能技术"
+      ],
+      "section": 0,
+      "takeaway": "从新能源汽车、锂电池和光伏组件，到成套装备、关键中间品，以及工业机器人和整套数字化方案，中国货架“上新”加快。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "为健康中国建设贡献中医力量",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200046.html",
+      "type": "新闻动态",
+      "keywords": [
+        "人工智能",
+        "大模型"
+      ],
+      "section": 0,
+      "takeaway": "——中国中医科学院广安门医院研发“广医·岐智”中医大模型，基于数百万份病例训练，辅助医生规范书写中医医案，准确率超90%，节省约70%文书书写时间。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "产业援藏 高原“长”出自己的工厂",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343288.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "新质生产力",
+        "产业经济",
+        "供应链"
+      ],
+      "section": 0,
+      "takeaway": "国家级制造业单项冠军企业华鑫电瓷把精密陶瓷车间建上了高原；醴陵华鑫电瓷科技股份有限公司的空心瓷绝缘子产销量连续16年居全球第一位。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "产业链纵向加厚横向补强——广东惠州电子信息产业站上新起点",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343292.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "人工智能",
+        "智能技术"
+      ],
+      "section": 0,
+      "takeaway": "茂佳科技公共事务负责人徐晓如介绍，该企业坚持推动技术创新和产业升级，稳居全球领先的行业地位。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "产教育才",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343307.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "数字化转型",
+        "智能制造"
+      ],
+      "section": 0,
+      "takeaway": "11月17日，浙江省湖州市长兴职教集团雉山校区，学生在参加“智能制造设备技术应用”项目技能比武。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "以赛引才 以才兴产",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33978.html",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "算力"
+      ],
+      "section": 0,
+      "takeaway": "决赛现场还设置项目对接区，选手与产业链企业、投融资机构、园区招商专班同桌而坐，围绕技术合作、资本对接、落地政策开展洽谈。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "前11个月“义新欧”中欧班列进出口超去年全年",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33956.html",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "产业链"
+      ],
+      "section": 0,
+      "takeaway": "从最初的国外优质消费品进口通道，逐步发展成深度嵌入浙江产业链供应链的国际物流通道，主要进口浙江企业生产急需的原材料和中间品。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "四川加力夯实农业农村现代化基础",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200043.html",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "产业经济",
+        "企业创新"
+      ],
+      "section": 0,
+      "takeaway": "随着产业链向高端延伸，我们的本色竹浆纸、可降解餐盒等产品，销往50多个国家和地区。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "国货走红的“烦恼”",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343315.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "智能技术",
+        "供应链"
+      ],
+      "section": 0,
+      "takeaway": "今年前三个季度，全球扫地机器人累计出货约2162.7万台，出货量前五名均为中国品牌，合计拿下全球超七成市场。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "夏布绣出青春模样",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343312.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "产业经济",
+        "产业发展"
+      ],
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。"
+    },
+    {
+      "title": "应用新技术，生产效率提两成（经济新方位·从“0”到“1”，把“1”拉长）",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200052.html",
+      "type": "新闻动态",
+      "keywords": [
+        "企业创新",
+        "智能技术"
+      ],
+      "section": 0,
+      "takeaway": "成果转化时，通过调试参数，研究所开发出高精度焊接处理工艺，不用焊片也能达到同样的焊接效果，大大降低了生产成本。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "引导高层次青年科技人才合理流动",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33977.html",
+      "type": "新闻动态",
+      "keywords": [
+        "数据要素",
+        "数字经济",
+        "人工智能",
+        "企业创新"
+      ],
+      "section": 0,
+      "takeaway": "高层次青年科技人才是国家战略科技力量的“生力军”，在科技创新的重要领域、重点机构、重大项目中发挥着重要作用。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "当年轻人开始怀旧",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343316.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "人工智能",
+        "生成式人工智能"
+      ],
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。"
+    },
+    {
+      "title": "我国粮食流通质效进一步提升",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33959.html",
+      "type": "新闻动态",
+      "keywords": [
+        "产业经济",
+        "人工智能"
+      ],
+      "section": 0,
+      "takeaway": "近年来，我国粮食产业发展势头良好，粮食企业年工业总产值超过4万亿元，1/3以上省份粮食企业年工业总产值超过千亿元。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "打通中试壁垒重在机制发力",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343293.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "新质生产力",
+        "企业创新",
+        "产业经济"
+      ],
+      "section": 0,
+      "takeaway": "这项举措旨在打通企业、高校、科研团队之间的信息壁垒，推动中试资源跨地域对接流动，加快科研成果转化步伐。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "技术再快，也别忘了留条“慢行道”",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343314.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "人工智能",
+        "企业创新"
+      ],
+      "section": 0,
+      "takeaway": "截至2026年上半年，我国生成式人工智能用户规模突破7亿人，全国普及率超50%。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "新时代推进城乡融合发展的理论创新",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343297.shtml",
+      "type": "观点评论",
+      "keywords": [
+        "产业经济",
+        "产业升级"
+      ],
+      "section": 0,
+      "takeaway": "要自觉用普遍联系的、全面系统的、发展变化的观点深刻把握系统性特征，促进城乡在规划布局、要素配置、产业发展、公共服务、生态保护等方面相互融合、协同发展。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "服务下沉一线 效能向上生长",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33957.html",
+      "type": "新闻动态",
+      "keywords": [
+        "数字经济",
+        "数字化转型"
+      ],
+      "section": 0,
+      "takeaway": "针对这一突出问题，兰州市将684户工业和数字经济企业全部纳入走访范围，以“一企一诊一案”开展精准服务，并通过专题培训、供需对接等方式加快转型步伐。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "求是网评论员：增强文艺创新创造活力",
+      "source": "求是",
+      "published": "2026-12-27",
+      "url": "https://www.qstheory.cn/20261227/56ab1a51229c47019600b8218442cd52/c.html",
+      "type": "观点评论",
+      "keywords": [
+        "人工智能",
+        "智能技术"
+      ],
+      "section": 0,
+      "takeaway": "面对人工智能技术对文艺创作、鉴赏、管理等带来的新课题，既不能因噎废食、拒斥技术，也不能放任算法主导审美、技术替代创造。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "澳门各项事业持续进步（濠江在线）",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200082.html",
+      "type": "新闻动态",
+      "keywords": [
+        "产业经济",
+        "供应链"
+      ],
+      "section": 0,
+      "takeaway": "12月中旬，“益安风油精”等7款澳门注册中成药在横琴完成生产，即将销往海外，形成“琴澳研发+澳门注册+横琴生产+海外销售”产业链。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "甘肃筑牢国家西部生态安全屏障",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200044.html",
+      "type": "新闻动态",
+      "keywords": [
+        "产业经济",
+        "产业集群"
+      ],
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。"
+    },
+    {
+      "title": "留住老城记忆 增添生活滋味",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33967.html",
+      "type": "新闻动态",
+      "keywords": [
+        "数字经济",
+        "数字产业"
+      ],
+      "section": 0,
+      "takeaway": "暂未提取",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。"
+    },
+    {
+      "title": "留住记忆 工业遗产才能活起来",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343282.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "产业经济",
+        "智能技术"
+      ],
+      "section": 0,
+      "takeaway": "从服贸会落户到人形机器人数据训练中心落地，首钢园的利用始终与当地现代服务业和高精尖产业发展方向咬合在一起。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200045.html",
+      "type": "新闻动态",
+      "keywords": [
+        "人工智能",
+        "企业创新",
+        "产业经济",
+        "智能技术"
+      ],
+      "section": 0,
+      "takeaway": "商务部商务大数据显示，今年前10月，重点平台智能眼镜销售额增长1倍，外骨骼助力器销售额增长44.4%，具身智能机器人销售额增长25.2%。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "秉持开放精神，凝聚世界经济增长合力（国际论坛）",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200058.html",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "产业经济"
+      ],
+      "section": 0,
+      "takeaway": "墨西哥企业诺玛科抓住中国长期对外开放机遇，依托中国汽车产业集群实现市场多元化、深度嵌入中国车企供应链，推动产线向自动化、高技术方向升级。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "科技赋能文旅 传承历史文脉 锦绣中华科技嘉年华近日已启动",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200073.html",
+      "type": "新闻动态",
+      "keywords": [
+        "智能技术",
+        "人工智能"
+      ],
+      "section": 0,
+      "takeaway": "在AI藏经树装置处，游客可通过人工智能技术在屏幕中实现“一键换装”，体验历朝服饰，并拍照、录像留念。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "精准揭榜 定向牵手（编辑手记）",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200053.html",
+      "type": "新闻动态",
+      "keywords": [
+        "企业创新",
+        "成果转化"
+      ],
+      "section": 0,
+      "takeaway": "从“0”到“1”的原始创新往往依托高校院所，把“1”拉长的成果转化则更多需要企业和社会力量参与，两者须协同推进。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "聚力共筑现代服务业高地",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343304.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "算力",
+        "企业创新",
+        "产业经济",
+        "供应链"
+      ],
+      "section": 0,
+      "takeaway": "《前海规划》发布以来，前海在区域治理、营商环境、科技创新等重要领域和关键环节先行先试，新增全国复制推广制度创新成果23项，累计111项。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "藏千年岭南文脉 记改革开放新声",
+      "source": "光明日报",
+      "published": "2026-12-27",
+      "url": "https://epaper.gmw.cn/gmrb/html/content/202612/27/content_33973.html",
+      "type": "新闻动态",
+      "keywords": [
+        "智能技术",
+        "产业经济"
+      ],
+      "section": 0,
+      "takeaway": "随着技术迭代，一些产品退出使用，博物馆将其中具有代表性的实物保存下来，记录研发与产业发展的过程。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "金观平：快递业站上价值驱动新起点",
+      "source": "经济日报",
+      "published": "2026-12-27",
+      "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261227_3343276.shtml",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "企业创新",
+        "产业经济",
+        "算力"
+      ],
+      "section": 0,
+      "takeaway": "聚焦先进制造、现代农业、算力科创等领域，量身定制供应链解决方案，做强高附加值的专项服务，推动行业向价值链高端跃升。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "香港由治及兴的良好局面进一步巩固（香江在线）",
+      "source": "人民日报",
+      "published": "2026-12-27",
+      "url": "https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200081.html",
+      "type": "新闻动态",
+      "keywords": [
+        "供应链",
+        "算力"
+      ],
+      "section": 0,
+      "takeaway": "11月，香港海运周迎来10周年，全球航运、金融、保险及法律界人士聚首一堂，围绕绿色航运、智慧港口和供应链韧性等议题交换意见。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句"
+    },
+    {
+      "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+      "source": "中国政府网",
+      "published": "2026-12-24",
+      "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
+      "type": "政策文件",
+      "keywords": [],
+      "section": 1,
+      "takeaway": "各地区各部门要认真落实党中央部署要求，统筹做好元旦、春节期间各项工作，确保人民群众度过欢乐平安祥和的节日。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句",
+      "recent_supplement": true,
+      "source_rule": "govcn_latest"
+    },
+    {
+      "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+      "source": "中国政府网",
+      "published": "2026-12-23",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm",
+      "type": "政策文件",
+      "keywords": [],
+      "section": 1,
+      "takeaway": "自然资源部、生态环境部关于报请批准河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的请示收悉。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句",
+      "recent_supplement": true,
+      "source_rule": "govcn_latest"
+    },
+    {
+      "title": "国家发展改革委等部门关于印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》的通知",
+      "source": "水利部",
+      "published": "2026-12-22",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089521.htm",
+      "type": "政策文件",
+      "keywords": [],
+      "section": 1,
+      "takeaway": "《关于完善民营企业参与国家重大项目建设长效机制的实施方案》已经国务院同意，现予印发，请认真贯彻执行。",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "takeaway_kind": "正文摘句",
+      "recent_supplement": true,
+      "source_rule": "department_library",
+      "publisher": "国家发展改革委 科技部 工业和信息化部 自然资源部 住房城乡建设部 交通运输部 水利部 国家能源局",
+      "document_number": "发改投资〔2026〕1766号"
+    },
+    {
+      "title": "国家发展改革委等部门关于印发《节水技术和装备指导目录》的通知",
+      "source": "农业农村部",
+      "published": "2026-12-22",
+      "url": "https://www.gov.cn/zhengce/zhengceku/202612/content_7089518.htm",
+      "type": "政策文件",
+      "keywords": [],
+      "section": 1,
+      "takeaway": "暂未提取",
+      "verification": "自动采集已读取来源正文并核对发布日期；未作人工编辑审阅。",
+      "recent_supplement": true,
+      "source_rule": "department_library",
+      "publisher": "国家发展改革委 水利部 工业和信息化部 住房城乡建设部 农业农村部 市场监管总局",
+      "document_number": "发改环资规〔2026〕1824号"
+    }
+  ]
+}
