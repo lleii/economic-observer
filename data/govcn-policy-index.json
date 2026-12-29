@@ -1,5 +1,45 @@
 [
   {
+    "title": "中共中央办公厅印发《国家哲学社会科学发展“十五五”规划》",
+    "published": "2026-12-28",
+    "url": "https://www.gov.cn/zhengce/202612/content_7089847.htm",
+    "source": "中国政府网",
+    "type": "政策文件",
+    "source_rule": "govcn_latest",
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核",
+    "tags": [
+      "人工智能",
+      "数据要素",
+      "企业创新",
+      "数字化转型"
+    ],
+    "summary": "为推动哲学社会科学高质量发展，依据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》，编制本规划。",
+    "byline": "中国政府网",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取"
+  },
+  {
+    "title": "国务院办公厅关于印发《全民科学素质行动规划纲要实施方案》的通知",
+    "published": "2026-12-28",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+    "source": "中国政府网",
+    "type": "政策文件",
+    "source_rule": "govcn_latest",
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核",
+    "tags": [
+      "人工智能",
+      "企业创新",
+      "产业经济",
+      "新质生产力"
+    ],
+    "summary": "《全民科学素质行动规划纲要实施方案》已经国务院同意，现印发给你们，请结合实际认真贯彻执行。",
+    "byline": "中国政府网",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取"
+  },
+  {
     "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
     "published": "2026-12-24",
     "url": "https://www.gov.cn/zhengce/202612/content_7089648.htm",
