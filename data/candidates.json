@@ -135,6 +135,22 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "绿水青山间的转型足音（大国小家这一年）",
+    "published": "2026-12-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200893.html",
+    "tags": [
+      "人工智能",
+      "大模型"
+    ],
+    "type": "新闻动态",
+    "summary": "新一年，希望运用大数据、人工智能等技术，让园区运行更稳定、更清洁、更高效，进一步挖掘垃圾的资源价值，让更多废弃物转化为可利用资源。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "精准化精细化优化完善“两新”政策（政策解读）",
     "published": "2026-12-30",
     "source": "人民日报",
@@ -576,6 +592,22 @@
     "editorial_status": "待复核"
   },
   {
+    "title": "公告（05-08版中缝）",
+    "published": "2026-12-30",
+    "source": "光明日报",
+    "byline": "光明日报",
+    "url": "https://epaper.gmw.cn/gmrb/html/content/202612/30/content_34245.html",
+    "tags": [
+      "产业经济",
+      "产业发展"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
     "title": "以终身学习体系夯实精神富有之基",
     "published": "2026-12-30",
     "source": "光明日报",
@@ -622,6 +654,22 @@
     ],
     "type": "新闻动态",
     "summary": "目前，京东通过六大运控中心已带动超10万人就业，累计培训超百万人次，直接提供包括智能体训练师、机器人遥操工程师、无人机飞手在内的近20类人工智能相关新岗位。",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "一城雪，四种暖 冬日雪暖阳・圆梦在沈阳",
+    "published": "2026-12-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200889.html",
+    "tags": [
+      "人工智能",
+      "产业经济"
+    ],
+    "type": "新闻动态",
+    "summary": "暂未提取",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
@@ -703,6 +751,22 @@
       "供应链"
     ],
     "type": "观点评论",
+    "summary": "暂未提取",
+    "candidate_channel": "常规待评",
+    "evidence_status": "正文已提取",
+    "editorial_status": "待复核"
+  },
+  {
+    "title": "“China”热词照见开放中国",
+    "published": "2026-12-30",
+    "source": "人民日报",
+    "byline": "人民日报",
+    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200891.html",
+    "tags": [
+      "产业经济",
+      "产业升级"
+    ],
+    "type": "新闻动态",
     "summary": "暂未提取",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
@@ -16745,71 +16809,6 @@
     ],
     "type": "新闻动态",
     "summary": "暂未提取",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "坚定信心、奋发进取，不断续写“两大奇迹”新篇章",
-    "published": "2026-12-11",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32627.html",
-    "tags": [
-      "人工智能",
-      "产业经济"
-    ],
-    "type": "新闻动态",
-    "summary": "暂未提取",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "在实践中培育创新能力",
-    "published": "2026-12-11",
-    "source": "光明日报",
-    "byline": "光明日报",
-    "url": "https://epaper.gmw.cn/gmrb/html/content/202612/11/content_32634.html",
-    "tags": [
-      "人工智能",
-      "生成式人工智能"
-    ],
-    "type": "新闻动态",
-    "summary": "学生做产品，靠的是课程负责人自主研发的一组课程智能体，它们分别承担方向探索、方案生成、需求梳理、产品测试和迭代执行。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "品味一杯咖啡里的中国大市场（人民眼·提振消费）",
-    "published": "2026-12-11",
-    "source": "人民日报",
-    "byline": "人民日报",
-    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195858.html",
-    "tags": [
-      "供应链",
-      "产业经济"
-    ],
-    "type": "新闻动态",
-    "summary": "前不久，国家发展改革委等6部门推出首批136项标志性重大应用场景项目，“咖啡全产业链创新集成应用场景”项目入选。",
-    "candidate_channel": "常规待评",
-    "evidence_status": "正文已提取",
-    "editorial_status": "待复核"
-  },
-  {
-    "title": "向场景深处求创新（人民时评）",
-    "published": "2026-12-11",
-    "source": "人民日报",
-    "byline": "人民日报",
-    "url": "https://paper.people.com.cn/rmrb/pc/content/202612/11/content_30195824.html",
-    "tags": [
-      "企业创新",
-      "供应链",
-      "人工智能"
-    ],
-    "type": "观点评论",
-    "summary": "攻关团队提出导航增强型超宽带自主信号标准，创立了新的技术范式；成功研制国内首款全自主可控“探界100”脉冲定位芯片，进一步提升了产业链自主能力。",
     "candidate_channel": "常规待评",
     "evidence_status": "正文已提取",
     "editorial_status": "待复核"
