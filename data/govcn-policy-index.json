@@ -1,5 +1,38 @@
 [
   {
+    "title": "国务院关于修改和废止部分行政法规的决定",
+    "published": "2026-12-31",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090197.htm",
+    "source": "中国政府网",
+    "type": "政策文件",
+    "source_rule": "govcn_latest",
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核",
+    "tags": [],
+    "summary": "《国务院关于修改和废止部分行政法规的决定》已经2026年12月11日国务院第103次常务会议通过，现予公布，自公布之日起施行。",
+    "byline": "中国政府网",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取"
+  },
+  {
+    "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+    "published": "2026-12-31",
+    "url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm",
+    "source": "中国政府网",
+    "type": "政策文件",
+    "source_rule": "govcn_latest",
+    "candidate_channel": "政策文件待核",
+    "editorial_status": "待复核",
+    "tags": [
+      "人工智能",
+      "数据治理"
+    ],
+    "summary": "根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国务院决定于2027年开展第三次全国污染源普查。",
+    "byline": "中国政府网",
+    "detail_status": "原文已核验",
+    "evidence_status": "正文已提取"
+  },
+  {
     "title": "中华人民共和国反间谍法实施条例",
     "published": "2026-12-30",
     "url": "https://www.gov.cn/zhengce/content/202612/content_7090050.htm",
