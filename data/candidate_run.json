@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T11:26:32.470336+08:00",
+  "updated": "2027-01-01T11:50:34.349112+08:00",
   "total": 1000,
   "sources": [
     {
@@ -9,7 +9,7 @@
       "checked": 75,
       "dated": 75,
       "body": 70,
-      "accepted": 15,
+      "accepted": 8,
       "other_origin": 0,
       "warnings": []
     },
@@ -18,10 +18,10 @@
       "lists": 2,
       "links": 106,
       "checked": 75,
-      "dated": 10,
-      "body": 10,
-      "accepted": 8,
-      "other_origin": 65,
+      "dated": 5,
+      "body": 5,
+      "accepted": 3,
+      "other_origin": 70,
       "warnings": []
     },
     {
@@ -31,7 +31,7 @@
       "checked": 75,
       "dated": 75,
       "body": 74,
-      "accepted": 18,
+      "accepted": 13,
       "other_origin": 0,
       "warnings": []
     },
@@ -42,7 +42,7 @@
       "checked": 75,
       "dated": 35,
       "body": 35,
-      "accepted": 6,
+      "accepted": 2,
       "other_origin": 40,
       "warnings": []
     },
@@ -50,10 +50,10 @@
       "source": "中国政府网",
       "lists": 1,
       "links": 1130,
-      "checked": 2,
-      "dated": 2,
-      "body": 2,
-      "accepted": 2,
+      "checked": 0,
+      "dated": 0,
+      "body": 0,
+      "accepted": 0,
       "other_origin": 0,
       "warnings": [],
       "unverified": 0
