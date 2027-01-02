@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T11:00:40.701141+08:00",
+  "updated": "2027-01-02T11:31:50.351605+08:00",
   "total": 1000,
   "sources": [
     {
@@ -8,8 +8,8 @@
       "links": 163,
       "checked": 75,
       "dated": 75,
-      "body": 66,
-      "accepted": 16,
+      "body": 65,
+      "accepted": 9,
       "other_origin": 0,
       "warnings": []
     },
@@ -18,10 +18,10 @@
       "lists": 2,
       "links": 106,
       "checked": 75,
-      "dated": 15,
-      "body": 13,
-      "accepted": 5,
-      "other_origin": 60,
+      "dated": 10,
+      "body": 8,
+      "accepted": 0,
+      "other_origin": 65,
       "warnings": []
     },
     {
@@ -31,7 +31,7 @@
       "checked": 75,
       "dated": 75,
       "body": 72,
-      "accepted": 15,
+      "accepted": 11,
       "other_origin": 0,
       "warnings": []
     },
