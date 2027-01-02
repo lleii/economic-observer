@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01T11:59:32.006921+08:00",
+  "updated": "2027-01-02T11:00:40.701141+08:00",
   "total": 1000,
   "sources": [
     {
       "source": "人民日报",
       "lists": 3,
-      "links": 205,
+      "links": 163,
       "checked": 75,
       "dated": 75,
-      "body": 70,
-      "accepted": 8,
+      "body": 66,
+      "accepted": 16,
       "other_origin": 0,
       "warnings": []
     },
@@ -18,20 +18,20 @@
       "lists": 2,
       "links": 106,
       "checked": 75,
-      "dated": 5,
-      "body": 5,
-      "accepted": 3,
-      "other_origin": 70,
+      "dated": 15,
+      "body": 13,
+      "accepted": 5,
+      "other_origin": 60,
       "warnings": []
     },
     {
       "source": "光明日报",
       "lists": 3,
-      "links": 177,
+      "links": 135,
       "checked": 75,
       "dated": 75,
-      "body": 74,
-      "accepted": 13,
+      "body": 72,
+      "accepted": 15,
       "other_origin": 0,
       "warnings": []
     },
@@ -40,10 +40,10 @@
       "lists": 1,
       "links": 94,
       "checked": 75,
-      "dated": 35,
-      "body": 35,
+      "dated": 36,
+      "body": 36,
       "accepted": 2,
-      "other_origin": 40,
+      "other_origin": 39,
       "warnings": []
     },
     {
